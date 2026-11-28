@@ -734,7 +734,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 <div class="rpSchoolToday"><div><span class="rpTodayLabel">HEUTE</span><strong id="rpSchoolDate">Dein Schultag</strong><small id="rpSchoolGreeting">Alles Wichtige auf einen Blick.</small></div><div class="rpSchoolStatus"><b id="rpSchoolTasks">0</b><span>offene Aufgaben</span></div><div class="rpSchoolStatus"><b id="rpSchoolExams">0</b><span>kommende Arbeiten</span></div></div>
 <div class="rpSchoolQuick"><button type="button" data-learn-go="4"><span>📋</span><b>Hausaufgaben</b><small>Aufgaben planen</small></button><button type="button" data-learn-go="3"><span>📝</span><b>Klassenarbeiten</b><small>Termine & Vorbereitung</small></button><button type="button" data-learn-go="7"><span>🤖</span><b>KI-Lernhilfe</b><small>Fragen stellen</small></button><button type="button" data-learn-go="12"><span>🗓️</span><b>Lernplan</b><small>Woche organisieren</small></button></div>
 <div class="rpSchoolHint"><b>💡 Dein Lernbereich</b><span>Wähle oben einen Bereich oder nutze die Schnellzugriffe. Deine Lern- und Trainingsdaten bleiben getrennt.</span></div></section>
-<section class="panel"><div class="rpLearnHead"><div><div class="kicker">DEINE SCHULFÄCHER</div><h2>📊 Notenübersicht</h2></div><span class="rpLearnTag">11 Fächer</span></div><p class="tip">Trage einzelne Noten von 1 bis 6 ein. Der Fachschnitt wird aus deinen eingetragenen Noten berechnet.</p><div class="rpGradeForm"><label>Fach<select id="rpGradeSubject"></select></label><label>Note<select id="rpGradeValue"><option value="1">1 · Sehr gut</option><option value="2">2 · Gut</option><option value="3">3 · Befriedigend</option><option value="4">4 · Ausreichend</option><option value="5">5 · Mangelhaft</option><option value="6">6 · Ungenügend</option></select></label><label>Art<select id="rpGradeType"><option>Mündlich</option><option>Schriftlich</option><option>Sonstige</option></select></label><button class="primary" id="rpAddGrade" type="button">＋ Note speichern</button></div><div class="rpTableWrap"><table class="rpGradeTable"><thead><tr><th>Fach</th><th>Noten</th><th>Durchschnitt</th><th>Trend</th><th></th></tr></thead><tbody id="rpGradeRows"></tbody></table></div><p class="tip" id="rpGradeStatus" aria-live="polite">Deine Noten werden nur in diesem Browser gespeichert.</p></section>
+<section class="panel"><div class="rpLearnHead"><div><div class="kicker">DEINE SCHULFÄCHER</div><h2>📊 Notenübersicht</h2></div><span class="rpLearnTag">11 Fächer</span></div><p class="tip">Trage Noten mit Plus und Minus von 1 bis 6 ein. Plus und Minus fließen als Zwischennoten in den Fachschnitt ein.</p><div class="rpGradeForm"><label>Fach<select id="rpGradeSubject"></select></label><label>Note<select id="rpGradeValue"><option value="1">1 · Sehr gut</option><option value="1.3">1−</option><option value="0.7">1+</option><option value="2">2 · Gut</option><option value="2.3">2−</option><option value="1.7">2+</option><option value="3">3 · Befriedigend</option><option value="3.3">3−</option><option value="2.7">3+</option><option value="4">4 · Ausreichend</option><option value="4.3">4−</option><option value="3.7">4+</option><option value="5">5 · Mangelhaft</option><option value="5.3">5−</option><option value="4.7">5+</option><option value="6">6 · Ungenügend</option></select></label><label>Art<select id="rpGradeType"><option>Mündlich</option><option>Schriftlich</option><option>Sonstige</option></select></label><button class="primary" id="rpAddGrade" type="button">＋ Note speichern</button></div><div class="rpTableWrap"><table class="rpGradeTable"><thead><tr><th>Fach</th><th>Noten</th><th>Durchschnitt</th><th>Trend</th><th></th></tr></thead><tbody id="rpGradeRows"></tbody></table></div><p class="tip" id="rpGradeStatus" aria-live="polite">Deine Noten werden nur in diesem Browser gespeichert.</p></section>
 <section class="panel rpXPanel" id="rpGradeInsights"><div class="rpXHead"><div><div class="kicker">GRADE INSIGHTS</div><h2>📈 Deine Noten-Analyse</h2></div><span class="rpLearnTag">Aus deinen Einträgen</span></div><div class="rpInsightGrid"><div class="rpInsightCard"><b id="rpBestSubject">–</b><span>Stärkstes Fach</span></div><div class="rpInsightCard"><b id="rpFocusSubject">–</b><span>Fach zum Üben</span></div><div class="rpInsightCard"><b id="rpOralAverage">–</b><span>Mündlicher Schnitt</span></div><div class="rpInsightCard"><b id="rpWrittenAverage">–</b><span>Schriftlicher Schnitt</span></div></div><h3>Notenverteilung</h3><div id="rpGradeDistribution" class="rpDistribution"></div><p class="tip">Die Analyse ist eine Orientierung auf Basis deiner eingetragenen Noten. Sie ersetzt keine offizielle Zeugnisnote.</p></section>
 
 <section class="panel"><div class="rpLearnHead"><div><div class="kicker">SMART STUDY</div><h2>🎯 Lernziele & Klassenarbeits-Countdown</h2></div><span class="rpLearnTag">Dein Plan</span></div><div class="rpStudyForm"><label>Fach<select id="rpStudySubject"></select></label><label>Klassenarbeit am<input id="rpExamDate" type="date"></label><label>Thema<input id="rpExamTopic" maxlength="80" placeholder="z. B. Gleichungen"></label><button class="primary" id="rpAddExam" type="button">＋ Lernziel hinzufügen</button></div><div id="rpExamList" class="rpExamList"></div></section>
@@ -827,7 +827,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 
 </main>
-<footer>Trainingsvideos lassen sich im Trainingsplan abspielen; beim Start wird eine Verbindung zu YouTube hergestellt. Videos können extern gesperrt sein oder sich ändern. Häkchen bleiben lokal in diesem Browser; andere Personen mit Zugriff auf dein Gerät könnten sie sehen. Sicherung exportieren, wenn du deinen Fortschritt behalten möchtest. <br/><a href="https://www.youtube.com/@oliversjostrom" rel="noopener" target="_blank">Oliver Sjöström – YouTube-Kanal</a><div aria-label="Aktuelle App-Version" class="legend-footer-version" id="royalCurrentVersionFooter">Aktuelle Version: 5.2</div><div id="rp46FooterVersion">👑 RoyalPulse · Version 5.2</div></footer>
+<footer>Trainingsvideos lassen sich im Trainingsplan abspielen; beim Start wird eine Verbindung zu YouTube hergestellt. Videos können extern gesperrt sein oder sich ändern. Häkchen bleiben lokal in diesem Browser; andere Personen mit Zugriff auf dein Gerät könnten sie sehen. Sicherung exportieren, wenn du deinen Fortschritt behalten möchtest. <br/><a href="https://www.youtube.com/@oliversjostrom" rel="noopener" target="_blank">Oliver Sjöström – YouTube-Kanal</a><div aria-label="Aktuelle App-Version" class="legend-footer-version" id="royalCurrentVersionFooter">Aktuelle Version: 5.3</div><div id="rp46FooterVersion">👑 RoyalPulse · Version 5.3</div></footer>
 <script>
 const vids={
  chest:["Brust, Schultern & Bauch – 30 Min","https://www.youtube.com/watch?v=Sv_2w3v1N_k"],
@@ -2270,14 +2270,14 @@ const subjects=['Mathe','Französisch','Deutsch','Englisch','PP','Erdkunde','WiP
 const KEY='royalpulse_learning_v1';let data={grades:[],reports:[],exams:[]};
 try{const saved=JSON.parse(localStorage.getItem(KEY)||'{}');data={...data,...saved};}catch(e){}
 const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const save=()=>localStorage.setItem(KEY,JSON.stringify(data));const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;const fmt=n=>n===null?'–':n.toFixed(2).replace('.',',');
+const save=()=>localStorage.setItem(KEY,JSON.stringify(data));const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;const fmt=n=>n===null?'–':n.toFixed(2).replace('.',',');const gradeLabel=n=>({0.7:'1+',1:'1',1.3:'1−',1.7:'2+',2:'2',2.3:'2−',2.7:'3+',3:'3',3.3:'3−',3.7:'4+',4:'4',4.3:'4−',4.7:'5+',5:'5',5.3:'5−',6:'6'})[Number(n)]??String(n).replace('.',',');
 function values(){const o={};subjects.forEach(s=>o[s]=avg(data.grades.filter(g=>g.subject===s).map(g=>Number(g.grade))));return o}
 function overall(){return avg(data.grades.map(g=>Number(g.grade)))}
 function init(){if(!$('tab-learning'))return;subjects.forEach(s=>{$('rpGradeSubject').add(new Option(s,s));$('rpStudySubject').add(new Option(s,s));});$('rpExamDate').min=new Date().toISOString().slice(0,10);render();}
 function render(){const v=values(),o=overall(),count=subjects.filter(s=>v[s]!==null).length;$('rpLearnAverage').textContent=fmt(o);$('rpLearnSubjects').textContent=count+'/11';$('rpLearnEntries').textContent=data.grades.length;const recent=data.grades.slice(-3).map(g=>Number(g.grade));const trend=recent.length>=2?recent[recent.length-1]-recent[0]:null;$('rpLearnTrend').textContent=trend===null?'–':trend<0?'⬆ Besser':trend>0?'⬇ Üben':'➡ Stabil';
-$('rpGradeRows').innerHTML=subjects.map(s=>{const gs=data.grades.filter(g=>g.subject===s);const a=v[s];const last=gs.length?gs[gs.length-1].grade:null,prev=gs.length>1?gs[gs.length-2].grade:null;let trend='—',cl='rp-same';if(prev!==null){trend=last<prev?'⬆ besser':last>prev?'⬇ schlechter':'➡ gleich';cl=last<prev?'rp-up':last>prev?'rp-down':'rp-same'}return `<tr><td><strong>${s}</strong></td><td>${gs.length?gs.map(g=>g.grade+' <small>('+esc(g.type)+')</small>').join(', '):'–'}</td><td><strong>${fmt(a)}</strong></td><td class="${cl}">${trend}</td><td>${gs.length?`<button class="soft" data-clear-subject="${esc(s)}" type="button">Löschen</button>`:'–'}</td></tr>`}).join('');
+$('rpGradeRows').innerHTML=subjects.map(s=>{const gs=data.grades.filter(g=>g.subject===s);const a=v[s];const last=gs.length?gs[gs.length-1].grade:null,prev=gs.length>1?gs[gs.length-2].grade:null;let trend='—',cl='rp-same';if(prev!==null){trend=last<prev?'⬆ besser':last>prev?'⬇ schlechter':'➡ gleich';cl=last<prev?'rp-up':last>prev?'rp-down':'rp-same'}return `<tr><td><strong>${s}</strong></td><td>${gs.length?gs.map(g=>gradeLabel(g.grade)+' <small>('+esc(g.type)+')</small>').join(', '):'–'}</td><td><strong>${fmt(a)}</strong></td><td class="${cl}">${trend}</td><td>${gs.length?`<button class="soft" data-clear-subject="${esc(s)}" type="button">Löschen</button>`:'–'}</td></tr>`}).join('');
 $('rpGradeRows').querySelectorAll('[data-clear-subject]').forEach(b=>b.onclick=()=>{if(confirm('Alle Noten für '+b.dataset.clearSubject+' löschen?')){data.grades=data.grades.filter(g=>g.subject!==b.dataset.clearSubject);save();render();}});
-const ranked=subjects.map(subject=>({subject,avg:v[subject]})).filter(x=>x.avg!==null).sort((a,b)=>a.avg-b.avg);$('rpBestSubject').textContent=ranked[0]?.subject||'–';$('rpFocusSubject').textContent=ranked.length?ranked[ranked.length-1].subject:'–';const oral=data.grades.filter(g=>g.type==='Mündlich').map(g=>Number(g.grade));const written=data.grades.filter(g=>g.type==='Schriftlich').map(g=>Number(g.grade));$('rpOralAverage').textContent=fmt(avg(oral));$('rpWrittenAverage').textContent=fmt(avg(written));const dist=[1,2,3,4,5,6].map(n=>({n,c:data.grades.filter(g=>Number(g.grade)===n).length}));const max=Math.max(1,...dist.map(x=>x.c));$('rpGradeDistribution').innerHTML=dist.map(x=>`<div class="rpDistRow"><b>${x.n}</b><div class="rpDistTrack"><i style="width:${x.c/max*100}%"></i></div><span>${x.c}</span></div>`).join('');
+const ranked=subjects.map(subject=>({subject,avg:v[subject]})).filter(x=>x.avg!==null).sort((a,b)=>a.avg-b.avg);$('rpBestSubject').textContent=ranked[0]?.subject||'–';$('rpFocusSubject').textContent=ranked.length?ranked[ranked.length-1].subject:'–';const oral=data.grades.filter(g=>g.type==='Mündlich').map(g=>Number(g.grade));const written=data.grades.filter(g=>g.type==='Schriftlich').map(g=>Number(g.grade));$('rpOralAverage').textContent=fmt(avg(oral));$('rpWrittenAverage').textContent=fmt(avg(written));const dist=[['1+',0.7],['1',1],['1−',1.3],['2+',1.7],['2',2],['2−',2.3],['3+',2.7],['3',3],['3−',3.3],['4+',3.7],['4',4],['4−',4.3],['5+',4.7],['5',5],['5−',5.3],['6',6]].map(([n,value])=>({n,c:data.grades.filter(g=>Number(g.grade)===value).length}));const max=Math.max(1,...dist.map(x=>x.c));$('rpGradeDistribution').innerHTML=dist.map(x=>`<div class="rpDistRow"><b>${x.n}</b><div class="rpDistTrack"><i style="width:${x.c/max*100}%"></i></div><span>${x.c}</span></div>`).join('');
 $('rpExamList').innerHTML=data.exams.map(e=>{const days=Math.ceil((new Date(e.date+'T12:00:00')-new Date(new Date().toDateString()))/86400000);return `<div class="rpExam"><span><b>📘 ${esc(e.subject)} – ${esc(e.topic)}</b><small>${esc(e.date)} · ${days<0?'Datum vorbei':days===0?'Heute':`Noch ${days} Tage`}</small></span><button class="warn" data-delete-exam="${e.id}" type="button">Entfernen</button></div>`}).join('')||'<p class="tip">Noch keine Klassenarbeiten eingetragen.</p>';$('rpExamList').querySelectorAll('[data-delete-exam]').forEach(b=>b.onclick=()=>{data.exams=data.exams.filter(e=>e.id!==b.dataset.deleteExam);save();render();});
 }
 $('rpAddGrade').addEventListener('click',()=>{data.grades.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),subject:$('rpGradeSubject').value,grade:Number($('rpGradeValue').value),type:$('rpGradeType').value,date:new Date().toISOString().slice(0,10)});save();render();$('rpGradeStatus').textContent='✅ Note gespeichert. Dein Durchschnitt wurde aktualisiert.';});
@@ -2842,7 +2842,7 @@ $('rpSimStart').addEventListener('click',start);$('rpSimReset').addEventListener
 }
 </style>
 
-</body></html><style id="rp-category-nav-visibility-fix">
+<style id="rp-category-nav-visibility-fix">
 /* In LERNEN darf ausschließlich die Lern-Navigationsleiste sichtbar sein. */
 #rpLearningNav[hidden], main > .tabnav[hidden]{display:none!important}
 #rpLearningNav:not([hidden]), main > .tabnav:not([hidden]){display:flex}
@@ -2996,3 +2996,224 @@ main .rpMemoryCard.open, main .rpMemoryCard.matched{
 }
 main canvas{border:1px solid #42676b!important}
 </style>
+
+<style id="royalpulse-premium-polish">
+/* RoyalPulse 5.3 — cohesive premium interface */
+:root{
+  --rp-bg:#07151b;--rp-surface:#10262e;--rp-surface-2:#15343d;
+  --rp-line:#2c5059;--rp-accent:#83f0ca;--rp-gold:#f2d18a;
+  --rp-text:#f5fbf9;--rp-muted:#b8cbc9;
+  --rp-shadow:0 18px 48px rgba(0,0,0,.22);
+}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{
+  background:
+    radial-gradient(ellipse at 12% 0%,rgba(74,190,159,.13),transparent 34rem),
+    radial-gradient(ellipse at 92% 18%,rgba(213,174,94,.10),transparent 30rem),
+    var(--bg);
+  color:var(--white);letter-spacing:.005em;
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background-image:linear-gradient(rgba(255,255,255,.012) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.012) 1px,transparent 1px);
+  background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 75%);
+}
+header{max-width:1180px;padding-top:clamp(34px,6vw,72px);padding-bottom:30px}
+header .brand{font-size:.72rem;letter-spacing:.17em}
+header .logo{
+  width:42px;height:42px;border-radius:14px;
+  box-shadow:0 0 0 6px rgba(131,240,202,.08),0 8px 24px rgba(0,0,0,.22);
+}
+header h1{max-width:900px;font-size:clamp(2.7rem,8vw,6.1rem);line-height:.91;margin:28px 0 18px}
+header h1 em{background:linear-gradient(100deg,#8af4d1 5%,#f2d18a 55%,#fff0c8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+header .lead{max-width:760px;font-size:clamp(1rem,1.5vw,1.13rem);line-height:1.75}
+main{max-width:1180px;padding-bottom:38px}
+main .panel,.day,.goalcard,.achievement,.mini-card,.rpXPanel,.rpCoachCard{
+  border-radius:20px!important;border-color:var(--line)!important;
+  box-shadow:var(--rp-shadow)!important;
+}
+main .panel{padding:clamp(17px,2.4vw,25px)}
+main .panel h2{font-size:clamp(1.12rem,2vw,1.35rem);letter-spacing:-.025em}
+main .kicker{letter-spacing:.15em;font-size:.69rem}
+main p{line-height:1.65}
+.rpCategorySwitch{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+  margin:8px 0 18px;
+}
+.rpCategory{
+  min-width:0!important;min-height:88px;padding:17px!important;
+  display:flex!important;align-items:center!important;gap:12px!important;
+  text-align:left!important;border:1px solid var(--rp-line)!important;
+  border-radius:18px!important;background:linear-gradient(145deg,#17343c,#0d2229)!important;
+  color:var(--rp-text)!important;box-shadow:0 8px 24px #0002!important;
+  transition:transform .2s,border-color .2s,background .2s!important;
+}
+.rpCategory.active{
+  border-color:var(--rp-accent)!important;
+  background:linear-gradient(140deg,#1d5147,#12332f)!important;
+  box-shadow:0 0 0 1px #83f0ca30,0 12px 30px #0003!important;
+}
+.rpCategoryIcon{font-size:1.65rem;flex:0 0 auto}
+.rpCategory b{display:block;font-size:.92rem;letter-spacing:.06em}
+.rpCategory small{display:block;margin-top:3px;color:#c1d5d1!important;font-size:.74rem;font-weight:500}
+.rpCategoryArrow{margin-left:auto;color:var(--rp-accent);font-size:1.2rem}
+.tabnav,#rpLearningNav,#rpGamesNav{
+  gap:8px!important;padding:12px!important;margin:0 0 18px!important;
+  border:1px solid var(--rp-line)!important;border-radius:16px!important;
+  background:rgba(9,29,35,.94)!important;backdrop-filter:blur(16px);
+  box-shadow:0 10px 28px #0002!important;
+}
+.tabnav button,#rpLearningNav button,#rpGamesNav button{
+  min-height:40px;padding:9px 13px!important;border-radius:11px!important;
+  border:1px solid transparent!important;background:transparent!important;
+  color:#c8d8d5!important;font-size:.82rem!important;font-weight:750!important;
+}
+.tabnav button.active,#rpLearningNav button.active,#rpGamesNav button.active{
+  color:#09251f!important;background:var(--rp-accent)!important;
+  border-color:var(--rp-accent)!important;box-shadow:0 5px 16px #83f0ca25!important;
+}
+button,.button{min-height:42px;transition:transform .16s ease,filter .16s ease,box-shadow .16s ease}
+button:hover,.button:hover{filter:brightness(1.07)}
+button:active{transform:translateY(1px) scale(.99)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,
+summary:focus-visible{outline:3px solid var(--rp-gold)!important;outline-offset:3px}
+main button.primary,.primary{
+  background:linear-gradient(120deg,#8af2cf,#c0f6dd)!important;
+  color:#08251e!important;border:1px solid #a4f5d9!important;
+  box-shadow:0 7px 18px rgba(65,205,158,.16)!important;
+}
+main button.soft,.soft{
+  background:#1b3c44!important;color:#effbf7!important;
+  border:1px solid #42666d!important;
+}
+main button.warn,.warn{
+  background:#44282c!important;color:#ffd2d2!important;border:1px solid #805056!important;
+}
+#coinShortcut,#settingsGear{
+  background:linear-gradient(145deg,#17343c,#0c2229)!important;
+  border:1px solid #55736f!important;box-shadow:0 10px 28px #0005!important;
+}
+#coinShortcut{color:#ffe2a0!important}
+#settingsGear{color:var(--rp-accent)!important}
+#tab-overview .welcome,.todayCard{
+  background:linear-gradient(135deg,#16453d,#102b32 68%,#1d3039)!important;
+  border-color:#4c8978!important;
+}
+#tab-overview .percent{font-size:clamp(2.2rem,4vw,3rem);color:var(--rp-accent)}
+#tab-overview .bar,#tab-overview .progress-track{height:12px;border-radius:99px}
+.stat,.task,.mini-card,.goalcard,.achievement,.day{
+  background:linear-gradient(145deg,#132f37,#0d232a)!important;
+}
+.stat{border-color:#31545b!important}
+.stat b{font-variant-numeric:tabular-nums;color:#f5fbf9}
+.day{padding:19px!important}
+.day h3{letter-spacing:-.015em}
+.day.done{background:linear-gradient(145deg,#174538,#102c30)!important;border-color:#65d9ad!important}
+.number{box-shadow:inset 0 0 0 1px #ffffff0a}
+.task{border-radius:14px!important}
+input:not([type=checkbox]):not([type=radio]),select,textarea{
+  border-radius:12px!important;min-height:43px;
+}
+textarea{min-height:100px}
+footer{max-width:1180px;border-top:1px solid var(--rp-line);line-height:1.7}
+footer a{color:var(--rp-accent)}
+#appLock .lock-inner{
+  box-shadow:0 24px 80px #0008!important;
+  background:linear-gradient(145deg,#16383d,#0b2028)!important;
+}
+#cinemaIntro .intro-name{letter-spacing:.075em}
+#cinemaIntro .intro-credit{opacity:.82}
+#rpGamesNav{top:8px!important}
+#tab-games .rpGameTile{border-radius:17px!important}
+#tab-games .rpGameTile button{width:100%}
+#rpCloudCard,#rpCloudPanel .panel{border-radius:22px}
+@media(max-width:760px){
+  header{padding-top:35px}
+  .rpCategorySwitch{grid-template-columns:1fr}
+  .rpCategory{min-height:72px}
+  .tabnav,#rpLearningNav,#rpGamesNav{position:relative!important;top:auto!important}
+  .tabnav button,#rpLearningNav button,#rpGamesNav button{flex:1 1 auto}
+  #coinShortcut{right:64px}
+}
+@media(max-width:480px){
+  header h1{font-size:clamp(2.45rem,15vw,4rem)}
+  .stats{gap:6px}
+  .stat{padding:9px 3px}
+  .stat b{font-size:1.1rem}
+  main .panel{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+
+
+
+<style id="royalpulse-learning-dark-fix-5-4">
+/* Lernen: einheitliches dunkles RoyalPulse-Design – auch nach Auswahl einer Unterkategorie */
+#rpLearningNav{
+  background:linear-gradient(145deg,#102a32,#0b2028)!important;
+  border:1px solid #31545b!important;border-radius:16px!important;
+  box-shadow:0 10px 28px #0004!important;
+}
+#rpLearningNav button{background:transparent!important;color:#d4e5e1!important;border:1px solid transparent!important}
+#rpLearningNav button:hover{background:#1b3c44!important;color:#fff!important}
+#rpLearningNav button.active{background:linear-gradient(120deg,#83f0ca,#b8f5dc)!important;color:#08251e!important;border-color:#a4f5d9!important;box-shadow:0 5px 16px #83f0ca25!important}
+#tab-learning,
+#tab-learning>.panel,
+#tab-learning .panel,
+#tab-learning .rpLearnHero{
+  color:#edf8f5!important;
+}
+#tab-learning>.panel,#tab-learning .panel{
+  background:linear-gradient(145deg,#132f37,#0d232a)!important;
+  border:1px solid #31545b!important;border-radius:18px!important;
+  box-shadow:0 12px 30px #0003!important;
+}
+#tab-learning .rpLearnHero{
+  background:linear-gradient(135deg,#16453d,#102b32 68%,#1d3039)!important;
+  border:1px solid #4c8978!important;
+}
+#tab-learning .rpLearnHero .tip,
+#tab-learning .rpLearnHero .rpLearnStats span,
+#tab-learning .tip,
+#tab-learning small,
+#tab-learning .rpTaskMeta,
+#tab-learning .rpBadge span{color:#a9c2bd!important}
+#tab-learning .rpLearnStats>div,
+#tab-learning .rpInsightCard,
+#tab-learning .rpCompareCard,
+#tab-learning .rpArchive,
+#tab-learning .rpExam,
+#tab-learning .rpBadge,
+#tab-learning .rpTaskItem,
+#tab-learning .rpFlashcard{
+  background:linear-gradient(145deg,#193a42,#102a32)!important;
+  color:#edf8f5!important;border-color:#365e63!important;
+}
+#tab-learning .rpLearnStats b,
+#tab-learning .rpInsightCard b,
+#tab-learning .rpBadge b,
+#tab-learning .rpCompareCard b{color:#83f0ca!important}
+#tab-learning input:not([type=checkbox]):not([type=radio]),
+#tab-learning select,
+#tab-learning textarea{
+  background:#0a2026!important;color:#edf8f5!important;
+  border:1px solid #42676b!important;color-scheme:dark;
+}
+#tab-learning input::placeholder,#tab-learning textarea::placeholder{color:#91aaa5!important}
+#tab-learning option{background:#102a32!important;color:#edf8f5!important}
+#tab-learning table{color:#edf8f5!important}
+#tab-learning th{color:#a9c2bd!important}
+#tab-learning td{border-color:#31545b!important}
+#tab-learning hr{border-color:#31545b!important}
+#tab-learning .rpDistTrack{background:#25464c!important}
+#tab-learning .rpTaskItem.done{opacity:.62}
+#tab-learning button:not(.primary):not(.warn){color:#eaf7f3}
+@media(max-width:600px){#rpLearningNav{overflow-x:auto!important;flex-wrap:nowrap!important}#rpLearningNav button{flex:0 0 auto!important}}
+</style>
+
+</body>
+</html>
