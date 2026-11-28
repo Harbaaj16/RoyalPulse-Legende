@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <link href="manifest.webmanifest" rel="manifest"/><link href="icons/harbaaj-180.png" rel="apple-touch-icon"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/><meta content="RoyalPulse" name="apple-mobile-web-app-title"/><meta content="#071a20" name="theme-color"/>
-<title>RoyalPulse 4.7</title>
+<title>RoyalPulse 5.3 AI Center</title>
 <style>
 :root{--bg:#071a20;--panel:#102a31;--panel2:#15363e;--line:#2b5057;--mint:#7af0c5;--white:#f3fbf8;--muted:#b8ceca;--yellow:#ffe09a;--red:#ffb9b9}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#12363a 0%,var(--bg) 48%);color:var(--white);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -51,6 +51,23 @@ button,input,select{font:inherit}button,a{touch-action:manipulation}a{color:var(
 
 /* Einstellungen ausschließlich über das runde Zahnrad oben rechts öffnen. */
 #tab-overview button[data-rp310-tab="settings"],#tab-overview button[data-rp36-tab="settings"],#tab-overview button[data-jump="settings"],#tab-overview button[data-tab="settings"]{display:none!important}
+
+/* RoyalPulse Arcade quality upgrade */
+#tab-games .panel{background:linear-gradient(145deg,#fff 0%,#f7f8ff 100%);border:1px solid #dce3f2;box-shadow:0 12px 34px rgba(35,45,85,.09);padding:clamp(16px,3vw,26px)}
+#tab-games .panel h2{letter-spacing:-.025em}
+#rpGamesNav{position:sticky;top:8px;z-index:5;backdrop-filter:blur(14px);background:rgba(245,248,252,.92);box-shadow:0 8px 24px #172b4d12}
+#rpGamesNav button{transition:all .18s ease;font-weight:700}#rpGamesNav button:hover{background:#e8e4fb;transform:translateY(-1px)}
+.rpGameGrid{gap:16px}.rpGameTile{position:relative;overflow:hidden;padding:20px;border-radius:18px;background:linear-gradient(145deg,#fff,#f2f4ff);border:1px solid #e0e5f2;box-shadow:0 7px 20px #26385c0b;transition:transform .2s,box-shadow .2s}.rpGameTile:hover{transform:translateY(-4px);box-shadow:0 14px 28px #26385c18}.rpGameTile:before{content:'';position:absolute;right:-28px;top:-35px;width:100px;height:100px;border-radius:50%;background:#a99af51c}.rpGameTile b{font-size:1.13rem}.rpGameTile p{min-height:44px;line-height:1.5}.rpGameTile button,#tab-games .primary,#tab-games .soft{border-radius:11px;font-weight:750;transition:transform .15s,filter .15s;box-shadow:0 3px 9px #25365712}.rpGameTile button:hover,#tab-games button:hover{filter:brightness(.97);transform:translateY(-1px)}
+#tab-games canvas{border:1px solid #52617e;border-radius:18px!important;box-shadow:0 14px 34px #101b2c35;max-width:100%;}
+.rpMemoryGrid{gap:10px;max-width:520px}.rpMemoryCard{min-height:clamp(66px,12vw,92px);border-radius:16px!important;font-size:clamp(1.45rem,4vw,2rem)!important;font-weight:800;box-shadow:0 5px 12px #3d347018;transition:transform .16s,box-shadow .16s,background .16s}.rpMemoryCard:not(.matched):hover{transform:translateY(-3px);box-shadow:0 9px 18px #3d347026}.rpMemoryCard.open,.rpMemoryCard.matched{background:linear-gradient(145deg,#e5f6ed,#d1f1e0)!important;border-color:#a9dfc1!important}
+.rpQuizOption{padding:14px 16px!important;border-radius:13px!important;font-weight:650!important;transition:transform .15s,box-shadow .15s!important}.rpQuizOption:not(:disabled):hover{transform:translateX(4px);box-shadow:0 5px 14px #25365713}.rpQuizOption:disabled{opacity:1;cursor:default}
+#rpWordScramble{padding:22px 10px;border-radius:16px;background:linear-gradient(135deg,#f0ebff,#e6f4ff);box-shadow:inset 0 0 0 1px #ded7fa;text-shadow:0 2px 0 #fff;letter-spacing:.24em!important}
+#rpWordAnswer{width:min(100%,420px);display:block;margin:12px auto;text-align:center;font-size:1.1rem!important;padding:14px!important}
+#rp2048Grid{box-shadow:0 12px 26px #26385c20,inset 0 2px 5px #fff8}
+#rp2048Grid>div{box-shadow:0 3px 8px #26385c16;transition:transform .12s,filter .12s;border:1px solid #ffffff80}
+#rpSnakeStatus,#rpPongStatus,#rp2048Score{font-size:1.08rem;padding:10px 14px;border-radius:12px;background:#f0edff;text-align:center;max-width:480px;margin:12px auto;color:#49368c}
+@media(max-width:520px){.rpGameGrid{grid-template-columns:1fr 1fr}.rpGameTile{padding:14px}.rpGameTile p{min-height:65px}.rpMemoryGrid{gap:6px}.rpMemoryCard{min-height:62px}}
+
 </style><style>
 :root{--radius:22px}body{transition:background .25s,color .25s}.panel{border-radius:var(--radius)}body.square{--radius:5px}body.largefont{font-size:18px}body.xlfont{font-size:20px}body.nomotion *,body.nomotion *::before{animation:none!important;transition:none!important}.themeGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;margin:15px 0 25px}.themeChoice{min-height:105px;border:2px solid var(--line);border-radius:18px;display:flex;flex-direction:column;align-items:flex-start;justify-content:end;color:white;padding:15px;gap:8px}.themeChoice.selected{outline:3px solid var(--mint);outline-offset:2px}.themeChoice span{font-size:24px}.settinglabel{display:grid;gap:6px;min-width:150px;font-weight:700}.dailyGoalCard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:17px}.dailyGoalCard h3{margin:4px 0}.dailyGoalCard label{display:flex;gap:12px;align-items:center;padding:10px;margin-top:8px;border-radius:12px;background:#0002}.dailyGoalCard input{width:22px;height:22px;accent-color:var(--mint)}.dailyGoalCard .tip{margin-top:8px}body[data-theme="ocean"]{--bg:#071a20;--panel:#102a31;--panel2:#15363e;--line:#2b5057;--mint:#7af0c5;--white:#f3fbf8;--muted:#b8ceca;background:radial-gradient(ellipse at top right,#12363a,var(--bg) 60%)}body[data-theme="violet"]{--bg:#110d20;--panel:#231c3b;--panel2:#31264b;--line:#564676;--mint:#c4a4ff;--white:#f7f1ff;--muted:#c8bfdd;background:radial-gradient(ellipse at top right,#30234d,var(--bg) 60%)}body[data-theme="blue"]{--bg:#09162c;--panel:#132b4a;--panel2:#1b3c63;--line:#345c89;--mint:#7acbff;--white:#f0f8ff;--muted:#bed5e9;background:radial-gradient(ellipse at top right,#173d75,var(--bg) 60%)}body[data-theme="sunset"]{--bg:#26121b;--panel:#422330;--panel2:#5a2c40;--line:#815068;--mint:#ffba91;--white:#fff5ed;--muted:#ead0d0;background:radial-gradient(ellipse at top right,#703448,var(--bg) 60%)}body[data-theme="forest"]{--bg:#0c1d16;--panel:#1b3527;--panel2:#244733;--line:#466d50;--mint:#b7ec8a;--white:#f5ffec;--muted:#c5dac2;background:radial-gradient(ellipse at top right,#305439,var(--bg) 60%)}body[data-theme="gold"]{--bg:#1b1812;--panel:#322c20;--panel2:#473b28;--line:#776545;--mint:#f5d477;--white:#fff8e7;--muted:#ddd1b2;background:radial-gradient(ellipse at top right,#55462b,var(--bg) 60%)}body[data-theme] .tabnav,body[data-theme] .weeknav{background:var(--bg)}body[data-theme] .panel,body[data-theme] .day,body[data-theme] .goalcard,body[data-theme] .achievement{background:var(--panel)}
 .sundayChoices{padding:13px;border:1px solid var(--line);border-radius:15px;margin:10px 0;background:var(--panel2)}.sundayChoices a{display:block;margin:8px 0;color:var(--mint);font-weight:700}.sundayChoices p{font-size:.85rem;margin:5px 0}</style><style>
@@ -469,7 +486,60 @@ body[data-rp250-theme="whitegold"] .tabnav,body[data-rp250-theme="whitegold"] .w
 .tabnav{display:flex!important;}
 #rp26CleanStatus{font-size:12px!important;opacity:.65!important;margin:6px 0 14px!important}
 </style>
-<style id="rp46-final-no-tiles">#tab-overview :is(.rp330Welcome,.rp330Grid,.rp330Card,.rp330Label,.rp330Help,.rp36Grid,.rp36Secondary,.rp36Heading,.rp36Intro,.rp36Tile,#rp360Home){display:none!important} #rp46Proof{font-size:12px;color:var(--muted);padding:5px 0 12px;opacity:.8}</style></head>
+<style id="rp46-final-no-tiles">#tab-overview :is(.rp330Welcome,.rp330Grid,.rp330Card,.rp330Label,.rp330Help,.rp36Grid,.rp36Secondary,.rp36Heading,.rp36Intro,.rp36Tile,#rp360Home){display:none!important} #rp46Proof{font-size:12px;color:var(--muted);padding:5px 0 12px;opacity:.8}</style><style id="royalpulse-unified-training-theme">
+/* RoyalPulse 6.4 – einheitliches TRAINING-Farbsystem für alle Bereiche */
+#tab-games,
+#tab-games .panel,
+#tab-games .rpGameTile,
+#tab-games .rpMemoryCard,
+#tab-games .rpQuizOption,
+#tab-games .rpGameStatus,
+#tab-games .rpGameTile p,
+#tab-games .tip {
+  color:var(--white)!important;
+}
+#tab-games .panel,
+#tab-games .rpGameTile {
+  background:linear-gradient(145deg,var(--panel2),var(--panel))!important;
+  border:1px solid var(--line)!important;
+  box-shadow:0 10px 28px #0003!important;
+}
+#tab-games input,
+#tab-games select,
+#tab-games textarea {
+  background:#0a2026!important;
+  color:var(--white)!important;
+  border:1px solid var(--line)!important;
+}
+#tab-games .soft,
+#tab-games .rpQuizOption {
+  background:#1e4249!important;
+  color:var(--white)!important;
+  border:1px solid #3b6268!important;
+}
+#tab-games .primary,
+#tab-games .rpMemoryCard {
+  background:var(--mint)!important;
+  color:#06251d!important;
+  border:1px solid var(--mint)!important;
+}
+#tab-games .rpMemoryCard.open,
+#tab-games .rpMemoryCard.matched {
+  background:linear-gradient(145deg,#4edda9,#b4ffe0)!important;
+  color:#06251d!important;
+  border-color:var(--mint)!important;
+}
+#tab-games canvas {border-color:var(--line)!important}
+#tab-games .rpGameStatus {color:var(--mint)!important}
+/* Auch zusätzliche Karten, Felder und Unterbereiche behalten die Trainingsfarben. */
+.tabpage .panel {background:var(--panel)!important;color:var(--white)!important;border-color:var(--line)!important}
+.tabpage .panel p,.tabpage .panel small,.tabpage .panel .tip {color:var(--muted)}
+.tabpage input:not([type=checkbox]):not([type=radio]),
+.tabpage select,.tabpage textarea {
+  background:#0a2026!important;color:var(--white)!important;border-color:var(--line)!important
+}
+</style>
+</head>
 <style>
 /* RoyalPulse 3.0: UI-only Klar-Modus. Bestehende IDs und Funktionen bleiben erhalten. */
 :root{--radius:20px}
@@ -603,7 +673,11 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 <div style="font-size:12px;color:#b8ceca;letter-spacing:.04em;margin-top:12px">erstellt von Harbaaj</div>
 </header>
 <main>
-<nav aria-label="Dashboard Kategorien" class="tabnav"><button class="active" data-tab="overview" type="button">🏠 Startseite</button><button data-tab="calendar" type="button">📅 Trainingsplan</button><button data-tab="achievements" type="button">🏆 Erfolge</button><button data-tab="analytics" type="button">📊 Statistiken</button><button data-tab="goals" type="button">🎯 Meine Ziele</button> <button data-tab="realcalendar" type="button">🗓️ Kalender</button><button data-tab="rewards" type="button">🎁 Belohnungen</button><button data-tab="holidays" type="button">🏖️ Ferien</button></nav><button aria-label="LEGEND-Münzen anzeigen" id="coinShortcut" title="Münzbereich öffnen" type="button">🪙 <span id="coinShortcutCount">0</span></button><button aria-label="Einstellungen öffnen" id="settingsGear" title="Einstellungen öffnen" type="button">⚙️</button>
+<div class="rpCategorySwitch" role="group" aria-label="RoyalPulse Hauptbereiche">
+<button class="rpCategory active" id="rpCategoryTrain" type="button" aria-pressed="true"><span class="rpCategoryIcon">🏋️</span><span><b>TRAINIEREN</b><small>Fitness · Trainingsplan · Erfolge</small></span><span class="rpCategoryArrow">→</span></button>
+<button class="rpCategory" id="rpCategoryLearn" type="button" aria-pressed="false"><span class="rpCategoryIcon">📚</span><span><b>LERNEN</b><small>Schule · Noten · Lernplanung</small></span><span class="rpCategoryArrow">→</span></button>
+</div>
+<nav aria-label="Trainieren – Unterbereiche" class="tabnav"><button class="active" data-tab="overview" type="button">🏠 Startseite</button><button data-tab="calendar" type="button">📅 Trainingsplan</button><button data-tab="achievements" type="button">🏆 Erfolge</button><button data-tab="analytics" type="button">📊 Statistiken</button><button data-tab="goals" type="button">🎯 Meine Ziele</button> <button data-tab="realcalendar" type="button">🗓️ Kalender</button><button data-tab="rewards" type="button">🎁 Belohnungen</button><button data-tab="holidays" type="button">🏖️ Ferien</button></nav><button aria-label="LEGEND-Münzen anzeigen" id="coinShortcut" title="Münzbereich öffnen" type="button">🪙 <span id="coinShortcutCount">0</span></button><button aria-label="Einstellungen öffnen" id="settingsGear" title="Einstellungen öffnen" type="button">⚙️</button>
 <div class="tabpage" id="tab-overview"><div id="rp46Proof">✓ RoyalPulse 4.6 · Startseite ohne große Kategorienboxen</div><details class="rp330Old"><summary>📋 Weitere Infos zur Startseite anzeigen</summary><section class="panel welcome"><div class="kicker">DEIN PERSÖNLICHER BEREICH</div><h2>Willkommen zurück, Harbaaj! 👋</h2><p class="tip">Dein Weg durch 365 Tage – übersichtlich, in deinem Tempo und mit Platz für Erholung.</p><div class="quicklinks"><button class="soft" data-jump="calendar" type="button">📅 Zum Trainingsplan</button><button class="soft" data-jump="achievements" type="button">🏆 Meine Erfolge</button><button class="soft" data-jump="goals" type="button">🎯 Meine Ziele</button></div></section><div class="heroGrid">
 <section class="panel">
 <div class="bigrow"><div><div class="kicker">Dein Gesamtfortschritt</div><div class="percent" id="pct">0%</div></div><div style="font-size:2.2rem">🏆</div></div>
@@ -655,12 +729,105 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 <label for="journalText">Was lief heute gut?</label><textarea id="journalText" placeholder="Zum Beispiel: Ich hatte Spaß bei der Bewegung oder habe mir Zeit zum Ausruhen genommen." rows="4"></textarea><div class="actions"><button class="primary" id="journalSave">💾 Eintrag speichern</button><button class="soft" id="journalExport">⬇ Journal sichern</button></div><p aria-live="polite" class="tip" id="journalMessage"></p></section>
 <section class="panel"><h2>🗓️ Deine 365-Tage-Übersicht</h2><p class="tip">Grün bedeutet erledigt. Auch Erholungstage zählen.</p><div class="heatmap" id="heatmap"></div><div class="actions"><button class="soft" id="heatmapCalendar">📅 Zum Trainingskalender</button></div></section>
 <section class="panel"><h2>🌱 Deine persönlichen Stärken</h2><p class="tip">Fortschritt kann auch heißen: mehr Spaß an Bewegung, neue Übungen ausprobieren, rechtzeitig Pausen machen oder gut schlafen.</p><div id="journalHistory"></div></section></div>
+<div class="tabpage" hidden id="tab-learning">
+<section class="panel rpLearnHero"><div class="kicker">ROYALPULSE LEARNING PRO · VERSION 5.3</div><h2>📚 Train Your Mind.</h2><p class="tip">Dein Lernbereich: Noten verstehen, Aufgaben organisieren, Themen üben und deinen Fortschritt erkennen.</p><div class="rpLearnStats"><div><b id="rpLearnAverage">–</b><span>Gesamtdurchschnitt</span></div><div><b id="rpLearnSubjects">0/11</b><span>Fächer mit Noten</span></div><div><b id="rpLearnEntries">0</b><span>Noteneinträge</span></div><div><b id="rpLearnTrend">–</b><span>Noten-Trend</span></div></div>
+<div class="rpSchoolToday"><div><span class="rpTodayLabel">HEUTE</span><strong id="rpSchoolDate">Dein Schultag</strong><small id="rpSchoolGreeting">Alles Wichtige auf einen Blick.</small></div><div class="rpSchoolStatus"><b id="rpSchoolTasks">0</b><span>offene Aufgaben</span></div><div class="rpSchoolStatus"><b id="rpSchoolExams">0</b><span>kommende Arbeiten</span></div></div>
+<div class="rpSchoolQuick"><button type="button" data-learn-go="4"><span>📋</span><b>Hausaufgaben</b><small>Aufgaben planen</small></button><button type="button" data-learn-go="3"><span>📝</span><b>Klassenarbeiten</b><small>Termine & Vorbereitung</small></button><button type="button" data-learn-go="7"><span>🤖</span><b>KI-Lernhilfe</b><small>Fragen stellen</small></button><button type="button" data-learn-go="12"><span>🗓️</span><b>Lernplan</b><small>Woche organisieren</small></button></div>
+<div class="rpSchoolHint"><b>💡 Dein Lernbereich</b><span>Wähle oben einen Bereich oder nutze die Schnellzugriffe. Deine Lern- und Trainingsdaten bleiben getrennt.</span></div></section>
+<section class="panel"><div class="rpLearnHead"><div><div class="kicker">DEINE SCHULFÄCHER</div><h2>📊 Notenübersicht</h2></div><span class="rpLearnTag">11 Fächer</span></div><p class="tip">Trage einzelne Noten von 1 bis 6 ein. Der Fachschnitt wird aus deinen eingetragenen Noten berechnet.</p><div class="rpGradeForm"><label>Fach<select id="rpGradeSubject"></select></label><label>Note<select id="rpGradeValue"><option value="1">1 · Sehr gut</option><option value="2">2 · Gut</option><option value="3">3 · Befriedigend</option><option value="4">4 · Ausreichend</option><option value="5">5 · Mangelhaft</option><option value="6">6 · Ungenügend</option></select></label><label>Art<select id="rpGradeType"><option>Mündlich</option><option>Schriftlich</option><option>Sonstige</option></select></label><button class="primary" id="rpAddGrade" type="button">＋ Note speichern</button></div><div class="rpTableWrap"><table class="rpGradeTable"><thead><tr><th>Fach</th><th>Noten</th><th>Durchschnitt</th><th>Trend</th><th></th></tr></thead><tbody id="rpGradeRows"></tbody></table></div><p class="tip" id="rpGradeStatus" aria-live="polite">Deine Noten werden nur in diesem Browser gespeichert.</p></section>
+<section class="panel rpXPanel" id="rpGradeInsights"><div class="rpXHead"><div><div class="kicker">GRADE INSIGHTS</div><h2>📈 Deine Noten-Analyse</h2></div><span class="rpLearnTag">Aus deinen Einträgen</span></div><div class="rpInsightGrid"><div class="rpInsightCard"><b id="rpBestSubject">–</b><span>Stärkstes Fach</span></div><div class="rpInsightCard"><b id="rpFocusSubject">–</b><span>Fach zum Üben</span></div><div class="rpInsightCard"><b id="rpOralAverage">–</b><span>Mündlicher Schnitt</span></div><div class="rpInsightCard"><b id="rpWrittenAverage">–</b><span>Schriftlicher Schnitt</span></div></div><h3>Notenverteilung</h3><div id="rpGradeDistribution" class="rpDistribution"></div><p class="tip">Die Analyse ist eine Orientierung auf Basis deiner eingetragenen Noten. Sie ersetzt keine offizielle Zeugnisnote.</p></section>
+
+<section class="panel"><div class="rpLearnHead"><div><div class="kicker">SMART STUDY</div><h2>🎯 Lernziele & Klassenarbeits-Countdown</h2></div><span class="rpLearnTag">Dein Plan</span></div><div class="rpStudyForm"><label>Fach<select id="rpStudySubject"></select></label><label>Klassenarbeit am<input id="rpExamDate" type="date"></label><label>Thema<input id="rpExamTopic" maxlength="80" placeholder="z. B. Gleichungen"></label><button class="primary" id="rpAddExam" type="button">＋ Lernziel hinzufügen</button></div><div id="rpExamList" class="rpExamList"></div></section>
+
+
+<section class="panel" id="rpHomeworkPanel"><div class="rpLearnHead"><div><div class="kicker">SMART HOMEWORK</div><h2>📋 Hausaufgaben & Aufgabenplaner</h2></div><span class="rpLearnTag">Deine To-dos</span></div><div class="rpExtraForm"><label>Fach<select id="rpTaskSubject"></select></label><label>Aufgabe<input id="rpTaskText" maxlength="120" placeholder="z. B. Seite 42 Nr. 3–5"></label><label>Fällig am<input id="rpTaskDate" type="date"></label><button class="primary" id="rpTaskAdd" type="button">＋ Aufgabe hinzufügen</button></div><div id="rpTaskList"></div><p class="tip">Deine Aufgaben bleiben lokal auf diesem Gerät gespeichert.</p></section>
+<section class="panel" id="rpFocusPanel"><div class="kicker">FOCUS MODE</div><h2>⏱️ Lern-Fokus-Timer</h2><p class="tip">Arbeite konzentriert und mache danach eine Pause. Du kannst die Zeit jederzeit anpassen.</p><div class="rpFocusClock" id="rpFocusClock">25:00</div><div class="rpExtraForm"><label>Fokuszeit (Min.)<input id="rpFocusMinutes" type="number" min="1" max="90" value="25"></label><label>Pause (Min.)<input id="rpBreakMinutes" type="number" min="1" max="30" value="5"></label><button class="primary" id="rpFocusStart" type="button">▶ Start</button><button class="soft" id="rpFocusPause" type="button">Ⅱ Pause</button><button class="soft" id="rpFocusReset" type="button">↺ Zurücksetzen</button></div><p class="tip" id="rpFocusStatus" aria-live="polite">Bereit für deine nächste Lerneinheit.</p></section>
+<section class="panel" id="rpCardsPanel"><div class="kicker">ACTIVE RECALL</div><h2>🧠 Eigene Karteikarten</h2><p class="tip">Erstelle Frage-Antwort-Karten und teste dich selbst.</p><div class="rpExtraForm"><label>Fach<select id="rpCardSubject"></select></label><label>Frage<input id="rpCardQuestion" maxlength="180" placeholder="Was ist eine Variable?"></label><label>Antwort<input id="rpCardAnswer" maxlength="240" placeholder="Eine Variable ist …"></label><button class="primary" id="rpCardAdd" type="button">＋ Karte speichern</button></div><div class="rpFlashcard" id="rpFlashcard">Noch keine Karteikarten vorhanden.</div><div class="actions"><button class="soft" id="rpCardReveal" type="button">Antwort anzeigen</button><button class="primary" id="rpCardNext" type="button">Nächste Karte →</button></div><p class="tip" id="rpCardStatus" aria-live="polite"></p></section>
+<section class="panel rpAiCenter" id="rpAiPanel"><div class="rpAiTop"><div><div class="kicker">ROYALPULSE · PERSONAL AI</div><h2>🤖 RoyalPulse AI Center</h2><p class="tip">Dein persönlicher Lern-Chat für alle 11 Schulfächer. Stelle Fragen, lass dir Dinge erklären und übe Schritt für Schritt.</p></div><span class="rpAiBadge" id="rpAiConnection">● ChatGPT-Verbindung</span></div><div class="rpAiQuick"><button class="soft" type="button" data-ai-preset="Erkläre mir das Thema einfach und mit einem Beispiel.">📖 Thema erklären</button><button class="soft" type="button" data-ai-preset="Gib mir ein Quiz mit 5 Fragen. Stelle immer nur eine Frage auf einmal.">🧠 Quiz starten</button><button class="soft" type="button" data-ai-preset="Hilf mir bei meiner Aufgabe Schritt für Schritt, ohne sofort die Lösung zu verraten.">✍️ Aufgabe lösen</button><button class="soft" type="button" data-ai-preset="Erstelle einen kurzen Lernplan mit kleinen Lerneinheiten.">🗓️ Lernplan</button><button class="soft" type="button" data-ai-preset="Simuliere eine Klassenarbeit zu meinem Thema. Stelle eine Aufgabe nach der anderen und bewerte meine Antworten am Ende.">📝 Klassenarbeit üben</button><button class="soft" type="button" data-ai-preset="Hilf mir, meine Fehler zu verstehen. Erkläre typische Fehler und gib mir danach eine ähnliche Übungsaufgabe.">🔎 Fehler verstehen</button></div><div class="rpAiChat" id="rpAiChat" role="log" aria-live="polite"><div class="rpAiMessage assistant"><b>RoyalPulse AI</b><p>Hey! 👋 Ich bin dein Lern-Coach. Wähle ein Fach und schreib mir, wobei du Hilfe brauchst. Tippe auf „ChatGPT öffnen“, dann öffnet sich ChatGPT mit deiner Frage.</p></div></div><div class="rpAiComposer"><label>Fach<select id="rpAiSubject"></select></label><label class="rpAiMessageLabel" for="rpAiQuestion">Deine Nachricht</label><textarea id="rpAiQuestion" rows="3" maxlength="1800" placeholder="Frag mich etwas … z. B. Wie löse ich Gleichungen?"></textarea><div class="rpAiActions"><button class="primary" id="rpAiOpen" type="button">💬 ChatGPT öffnen</button><button class="soft" id="rpAiCopy" type="button">📋 Prompt kopieren</button><button class="soft" id="rpAiClear" type="button">🧹 Chat leeren</button></div><p class="tip" id="rpAiStatus" aria-live="polite">ChatGPT wird direkt geöffnet. Du brauchst keinen eigenen KI-Server.</p></div></section>
+
+<section class="panel rpXPanel" id="rpNotebookSection"><div class="rpXHead"><div><div class="kicker">ROYALPULSE NOTEBOOK</div><h2>📒 Digitales Lernheft</h2></div><span class="rpLearnTag">Lokal gespeichert</span></div><p class="tip">Erstelle sortierte Lernzettel und fasse wichtige Inhalte zusammen. Deine Einträge bleiben auf diesem Gerät gespeichert.</p><div class="rpXForm"><label>Fach<select id="rpNoteSubject"></select></label><label>Titel<input id="rpNoteTitle" maxlength="90" placeholder="z. B. Bruchrechnung – Regeln"></label><label class="rpXWide">Inhalt<textarea id="rpNoteBody" rows="5" maxlength="6000" placeholder="Schreibe deine Erklärung, Merksätze oder Beispiele …"></textarea></label><button class="primary" id="rpNoteSave" type="button">＋ Lernzettel speichern</button></div><div id="rpNoteList" class="rpXList"></div></section>
+<section class="panel rpXPanel" id="rpVocabularySection"><div class="rpXHead"><div><div class="kicker">VOCABULARY LAB</div><h2>🔤 Vokabeltrainer</h2></div><span class="rpLearnTag">Karteikarten</span></div><div class="rpXForm"><label>Fach<select id="rpVocabSubject"><option>Englisch</option><option>Französisch</option></select></label><label>Vokabel / Frage<input id="rpVocabFront" maxlength="120" placeholder="z. B. maison"></label><label>Übersetzung / Antwort<input id="rpVocabBack" maxlength="160" placeholder="z. B. Haus"></label><button class="primary" id="rpVocabSave" type="button">＋ Vokabel speichern</button></div><div class="rpVocabCard" id="rpVocabCard">Noch keine Vokabeln gespeichert.</div><div class="actions"><button class="soft" id="rpVocabReveal" type="button">Antwort zeigen</button><button class="primary" id="rpVocabNext" type="button">Nächste Vokabel →</button><button class="soft" id="rpVocabKnown" type="button">✓ Gewusst</button></div><p class="tip" id="rpVocabStatus" aria-live="polite"></p></section>
+<section class="panel rpXPanel" id="rpKnowledgeSection"><div class="rpXHead"><div><div class="kicker">KNOWLEDGE UNIVERSE</div><h2>🌌 Meine Wissenskarte</h2></div><span class="rpLearnTag">Themen meistern</span></div><p class="tip">Lege Themen an und markiere ehrlich, wie sicher du sie beherrschst. Die Übersicht zeigt deinen Lernstand.</p><div class="rpXForm"><label>Fach<select id="rpTopicSubject"></select></label><label>Thema<input id="rpTopicName" maxlength="100" placeholder="z. B. Gleichungen lösen"></label><label>Status<select id="rpTopicStatus"><option value="new">Nicht begonnen</option><option value="working">In Bearbeitung</option><option value="good">Gut verstanden</option><option value="mastered">Gemeistert</option></select></label><button class="primary" id="rpTopicSave" type="button">＋ Thema hinzufügen</button></div><div id="rpTopicList" class="rpXList"></div></section>
+<section class="panel rpXPanel" id="rpAnalyticsSection"><div class="rpXHead"><div><div class="kicker">LEARNING ANALYTICS PRO</div><h2>📊 Lernanalyse</h2></div><span class="rpLearnTag">Nur Lern-Daten</span></div><div class="rpXMetrics"><div><b id="rpXNoteCount">0</b><span>Lernzettel</span></div><div><b id="rpXVocabCount">0</b><span>Vokabeln</span></div><div><b id="rpXTopicCount">0</b><span>Themen</span></div><div><b id="rpXMastered">0</b><span>Gemeistert</span></div></div><h3>Dein Lernfortschritt nach Fach</h3><div id="rpXSubjectBars" class="rpXBars"></div><p class="tip">Die Anzeige basiert auf deinen gespeicherten Themen, Lernzetteln und Vokabeln. Sie behauptet keine Leistung, die du nicht selbst dokumentiert hast.</p></section>
+<section class="panel rpXPanel" id="rpPlannerSection"><div class="rpXHead"><div><div class="kicker">SMART STUDY PLANNER</div><h2>🗓️ Mein Lernplan</h2></div><span class="rpLearnTag">Wochenübersicht</span></div><div class="rpXForm"><label>Fach<select id="rpPlanSubject"></select></label><label>Was möchtest du lernen?<input id="rpPlanText" maxlength="120" placeholder="z. B. Französisch-Vokabeln wiederholen"></label><label>Am<input id="rpPlanDate" type="date"></label><button class="primary" id="rpPlanSave" type="button">＋ Lerntermin speichern</button></div><div id="rpPlanList" class="rpXList"></div></section>
+<section class="panel rpXPanel" id="rpPhotoSection">
+ <div class="rpXHead"><div><div class="kicker">ROYALPULSE SCAN & SAVE</div><h2>📷 Fotos & Checklisten</h2></div><span class="rpLearnTag">Deine Schulunterlagen</span></div>
+ <p class="tip">Fotografiere oder lade Checklisten, Arbeitsblätter und Tafelbilder hoch. Die Bilder werden verkleinert und auf diesem Gerät gespeichert. Fotografiere nur eigene Unterlagen oder frage vorher um Erlaubnis.</p>
+ <div class="rpPhotoUpload"><label class="rpPhotoPick" for="rpPhotoInput">📸 Foto aufnehmen oder auswählen<input id="rpPhotoInput" type="file" accept="image/*" capture="environment" multiple></label><div class="rpExtraForm"><label>Fach<select id="rpPhotoSubject"></select></label><label>Bezeichnung<input id="rpPhotoTitle" maxlength="90" placeholder="z. B. Checkliste Biologie"></label></div><p class="tip" id="rpPhotoStatus" role="status">Noch keine Fotos hinzugefügt.</p></div>
+ <div id="rpPhotoGallery" class="rpPhotoGallery"></div>
+</section>
+<section class="panel rpXPanel" id="rpOralSection">
+ <div class="rpXHead"><div><div class="kicker">SPEAKING & ORAL EXAM TRAINER</div><h2>🎤 Mündliche Prüfung</h2></div><span class="rpLearnTag">Üben & vorbereiten</span></div>
+ <p class="tip">Bereite dich auf eine mündliche Prüfung oder ein Referat vor. Erstelle einen Prüfungsplan, übe Antworten laut und nutze die Fragen als Training.</p>
+ <div class="rpExamSim panel" id="rpExamSimulator">
+  <div class="rpXHead"><div><div class="kicker">ROYALPULSE EXAM MODE</div><h3>🎓 Prüfungs-Simulator</h3></div><span class="rpLearnTag">Wie in einer echten Prüfung</span></div>
+  <p class="tip">Wähle dein Fach und Thema. Der Simulator stellt dir nacheinander Fragen. Antworte laut oder schriftlich und bewerte anschließend selbst, wie sicher du warst.</p>
+  <div class="rpExamSimForm">
+   <label>Fach<select id="rpSimSubject"><option>Mathematik</option><option>Deutsch</option><option>Englisch</option><option>Französisch</option><option>Biologie</option><option>Chemie</option><option>Physik</option><option>Geschichte</option><option>Erdkunde</option><option>WiPo</option><option>PP</option><option>Kunst</option></select></label>
+   <label>Thema<input id="rpSimTopic" maxlength="100" placeholder="z. B. Industrialisierung oder Gleichungen"></label>
+   <label>Prüfungsart<select id="rpSimType"><option value="oral">Mündliche Prüfung</option><option value="presentation">Referat / Präsentation</option><option value="explain">Thema erklären</option></select></label>
+  </div>
+  <div class="actions"><button class="primary" id="rpSimStart" type="button">▶ Prüfung starten</button><button class="soft" id="rpSimReset" type="button">↻ Neu starten</button></div>
+  <div class="rpSimStage" id="rpSimStage" hidden>
+   <div class="rpSimTop"><span id="rpSimProgress">Frage 1 von 5</span><span id="rpSimClock">00:00</span></div>
+   <div class="bar"><span id="rpSimBar"></span></div>
+   <h4 id="rpSimQuestion">Deine erste Frage erscheint hier.</h4>
+   <label class="rpSimAnswerLabel" for="rpSimAnswer">Deine Antwort / Stichpunkte</label>
+   <textarea id="rpSimAnswer" rows="4" placeholder="Antworte hier oder erkläre es laut …"></textarea>
+   <div class="actions"><button class="soft" id="rpSimHint" type="button">💡 Antwort-Tipp</button><button class="primary" id="rpSimNext" type="button">Nächste Frage →</button></div>
+   <p class="tip" id="rpSimFeedback" aria-live="polite">Tipp: Erkläre deine Antwort in ganzen Sätzen und nenne ein Beispiel.</p>
+  </div>
+  <div class="rpSimResult" id="rpSimResult" hidden></div>
+ </div>
+
+ <div class="rpExtraForm"><label>Fach<select id="rpOralSubject"></select></label><label>Thema<input id="rpOralTopic" maxlength="120" placeholder="z. B. Industrialisierung"></label><label>Prüfung am<input id="rpOralDate" type="date"></label><button class="primary" id="rpOralCreate" type="button">＋ Prüfung anlegen</button></div>
+ <div class="rpOralPractice"><h3>🗣️ Fragen zum Üben</h3><label>Eigene Frage<input id="rpOralQuestion" maxlength="220" placeholder="z. B. Erkläre die wichtigsten Ursachen …"></label><button class="soft" id="rpOralAddQuestion" type="button">＋ Frage speichern</button><div id="rpOralQuestions" class="rpXList"></div></div>
+ <div class="rpOralPractice"><h3>🤖 Mit ChatGPT mündlich üben</h3><p class="tip">ChatGPT kann dir eine Frage nach der anderen stellen und deine Antworten verständlich rückmelden.</p><button class="primary" id="rpOralAI" type="button">💬 Mündliche Prüfung mit ChatGPT starten</button><p class="tip" id="rpOralStatus" role="status"></p></div>
+ <div id="rpOralExams" class="rpXList"></div>
+</section>
+<section class="panel rpXPanel" id="rpCoachSection">
+ <div class="rpXHead"><div><div class="kicker">ROYALPULSE SMART COACH</div><h2>🧭 Lerncoach</h2></div><span class="rpLearnTag">Schwächen · Quiz · Wiederholen</span></div>
+ <p class="tip">Dein Lerncoach nutzt deine eingetragenen Noten und Themen. Die Vorschläge sind Orientierungshilfen und werden nur aus deinen eigenen Einträgen berechnet.</p>
+ <div class="rpCoachGrid">
+  <article class="rpCoachCard"><h3>🎯 Das solltest du üben</h3><div id="rpCoachWeaknesses" class="rpXList"><p class="tip">Analyse wird geladen …</p></div><button class="soft" id="rpCoachRefresh" type="button">↻ Analyse aktualisieren</button></article>
+  <article class="rpCoachCard"><h3>🧠 Intelligentes Quiz</h3><p class="tip">Erstellt ein Quiz zu einem deiner Fächer. ChatGPT stellt dir die Fragen einzeln und erklärt deine Fehler.</p><div class="rpExtraForm"><label>Fach<select id="rpCoachQuizSubject"></select></label><label>Thema<input id="rpCoachQuizTopic" maxlength="100" placeholder="z. B. Bruchrechnung"></label><label>Schwierigkeit<select id="rpCoachQuizLevel"><option>Gemischt</option><option>Einfach</option><option>Mittel</option><option>Schwer</option></select></label></div><button class="primary" id="rpCoachQuizStart" type="button">🚀 Quiz mit KI starten</button><p class="tip" id="rpCoachQuizStatus" aria-live="polite">Öffnet ChatGPT mit einem passenden Quiz-Auftrag.</p></article>
+  <article class="rpCoachCard rpCoachWide"><h3>🔁 Wiederholsystem</h3><p class="tip">Markiere ein Thema nach dem Wiederholen. Die Abstände werden schrittweise länger: 1, 3, 7, 14 und 30 Tage.</p><div id="rpCoachReviewList" class="rpXList"><p class="tip">Noch keine Themen vorhanden. Lege zuerst Themen in „Meine Wissenskarte“ an.</p></div></article>
+ </div>
+</section>
+</div>
+<style id="rp-coach-styles">
+.rpCoachGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.rpCoachCard{min-width:0;padding:15px;border:1px solid var(--line);border-radius:14px;background:#102a31;color:#fff}.rpCoachCard h3{margin-top:0;color:#fff}.rpCoachCard .tip,.rpCoachCard small{color:#d2e0e0!important}.rpCoachCard .rpXItem{background:#17363d!important;border-color:#42676b!important;color:#fff!important}.rpCoachCard .rpXItem b{color:#fff}.rpCoachWide{grid-column:1/-1}.rpCoachBadge{display:inline-block;padding:4px 8px;border-radius:20px;background:#21483f;color:#9af2d1;font-size:.75rem;font-weight:800}.rpCoachRow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.rpCoachActions{display:flex;gap:7px;flex-wrap:wrap}@media(max-width:700px){.rpCoachGrid{grid-template-columns:1fr}.rpCoachWide{grid-column:auto}}
+</style>
+<script id="rp-smart-coach-engine">
+(()=>{'use strict';
+const $=id=>document.getElementById(id),subjects=['Mathe','Französisch','Deutsch','Englisch','PP','Erdkunde','WiPo','Chemie','Physik','Kunst','Sport'];
+const read=(k,f)=>{try{return {...f,...JSON.parse(localStorage.getItem(k)||'{}')}}catch{return {...f}}};
+const grades=()=>read('royalpulse_learning_v1',{grades:[]}).grades||[];
+const extras=()=>read('royalpulse_learning_x_v1',{topics:[]});
+const REVIEW_KEY='royalpulse_smart_review_v1',reviews=read(REVIEW_KEY,{});
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+function datePlus(days){const d=new Date(today()+'T12:00:00');d.setDate(d.getDate()+days);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
+function renderWeakness(){const box=$('rpCoachWeaknesses');if(!box)return;const gs=grades(),topics=extras().topics||[];const rows=subjects.map(subject=>{const own=gs.filter(g=>g.subject===subject),avg=own.length?own.reduce((a,g)=>a+Number(g.grade),0)/own.length:null;const weakTopics=topics.filter(t=>t.subject===subject&&['new','working'].includes(t.status)).length;return {subject,avg,weakTopics,count:own.length}}).filter(x=>x.avg!==null||x.weakTopics).sort((a,b)=>((b.avg??0)-(a.avg??0))||(b.weakTopics-a.weakTopics));
+ if(!rows.length){box.innerHTML='<p class="tip">Noch keine Daten für eine Schwächen-Analyse. Trage Noten ein oder füge Themen in deiner Wissenskarte hinzu.</p>';return}
+ box.innerHTML=rows.slice(0,5).map(x=>{const reasons=[];if(x.avg!==null&&x.avg>=3)reasons.push('Notenschnitt '+x.avg.toFixed(2).replace('.',','));if(x.weakTopics)reasons.push(x.weakTopics+' offene '+(x.weakTopics===1?'Thema':'Themen'));return `<article class="rpXItem"><div><b>${esc(x.subject)}</b><small>${reasons.join(' · ')||'Weiter festigen'} </small></div><span class="rpCoachBadge">${x.avg!==null&&x.avg>=4?'Mehr üben':x.avg!==null&&x.avg>=3?'Üben':'Themen offen'}</span></article>`}).join('');}
+function renderReviews(){const box=$('rpCoachReviewList');if(!box)return;const topics=extras().topics||[];if(!topics.length){box.innerHTML='<p class="tip">Noch keine Themen vorhanden. Lege zuerst Themen in „Meine Wissenskarte“ an.</p>';return}
+ box.innerHTML=topics.map(t=>{const r=reviews[t.id]||{step:0,next:today()},due=!r.next||r.next<=today();const date=r.next?new Date(r.next+'T12:00:00').toLocaleDateString('de-DE'):'Heute';return `<article class="rpXItem"><div><b>${esc(t.subject)} · ${esc(t.name)}</b><small>${due?'🔔 Jetzt wiederholen':'Nächste Wiederholung: '+date} · Stufe ${r.step||0}/5</small></div><div class="rpCoachActions"><button class="soft" type="button" data-review="${esc(t.id)}" ${due?'':'disabled'}>✓ Wiederholt</button><button class="soft" type="button" data-review-reset="${esc(t.id)}">↺ Zurücksetzen</button></div></article>`}).join('');}
+function render(){renderWeakness();renderReviews()}
+function startQuiz(){const subject=$('rpCoachQuizSubject').value,topic=$('rpCoachQuizTopic').value.trim()||'wichtige Themen aus '+subject,level=$('rpCoachQuizLevel').value;const prompt=`Erstelle ein interaktives Lernquiz für eine Schülerin/einen Schüler der 8. Klasse Realschule NRW. Fach: ${subject}. Thema: ${topic}. Schwierigkeit: ${level}. Stelle immer nur EINE Frage auf einmal, warte auf meine Antwort, bewerte sie kurz und erkläre Fehler verständlich. Verwende altersgerechte Aufgaben und gib am Ende eine übersichtliche Auswertung. Beginne direkt mit Frage 1.`;const win=window.open('https://chatgpt.com/?q='+encodeURIComponent(prompt),'_blank','noopener,noreferrer');$('rpCoachQuizStatus').textContent=win?'✅ Dein KI-Quiz wurde geöffnet.':'Pop-up blockiert. Erlaube Pop-ups und versuche es erneut.'}
+function init(){const select=$('rpCoachQuizSubject');if(!select)return;subjects.forEach(s=>select.add(new Option(s,s)));$('rpCoachQuizStart').addEventListener('click',startQuiz);$('rpCoachRefresh').addEventListener('click',render);$('rpCoachReviewList').addEventListener('click',e=>{const done=e.target.closest('[data-review]'),reset=e.target.closest('[data-review-reset]');if(done){const id=done.dataset.review,r=reviews[id]||{step:0};const steps=[1,3,7,14,30];r.step=Math.min(5,(r.step||0)+1);r.next=datePlus(steps[Math.min(r.step-1,4)]);reviews[id]=r;localStorage.setItem(REVIEW_KEY,JSON.stringify(reviews));renderReviews()}if(reset){delete reviews[reset.dataset.reviewReset];localStorage.setItem(REVIEW_KEY,JSON.stringify(reviews));renderReviews()}});render()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
 <div class="tabpage" id="tab-info"><div class="bottomGrid">
 <section class="panel"><h2>📌 So läuft es</h2><p class="tip">Öffne den Videolink, trainiere nur so intensiv, wie es sich gut anfühlt, und tippe danach einmal auf „Tag abhaken“. Ein Ruhetag ist ebenfalls ein erfolgreicher Tag.</p></section>
 <section class="panel notice"><h2>🛡️ Sicher trainieren</h2><p class="tip">Der Tracker ist eine persönliche Zusammenstellung, kein offizieller Plan von Oliver Sjöström. Du bist noch im Wachstum: Ziel sind Fitness, Kraft und gute Gewohnheiten – keine Crash-Diät. Besprich den Plan mit einem Elternteil/Erziehungsberechtigten. Pausiere bei Schmerzen, Schwindel oder Übelkeit. Passe intensive Videos an und mache Pausen.</p></section>
 </div></div>
+
+
+
 </main>
-<footer>Trainingsvideos lassen sich im Trainingsplan abspielen; beim Start wird eine Verbindung zu YouTube hergestellt. Videos können extern gesperrt sein oder sich ändern. Häkchen bleiben lokal in diesem Browser; andere Personen mit Zugriff auf dein Gerät könnten sie sehen. Sicherung exportieren, wenn du deinen Fortschritt behalten möchtest. <br/><a href="https://www.youtube.com/@oliversjostrom" rel="noopener" target="_blank">Oliver Sjöström – YouTube-Kanal</a><div aria-label="Aktuelle App-Version" class="legend-footer-version" id="royalCurrentVersionFooter">Aktuelle Version: 4.7</div><div id="rp46FooterVersion">👑 RoyalPulse · Version 4.7</div></footer>
+<footer>Trainingsvideos lassen sich im Trainingsplan abspielen; beim Start wird eine Verbindung zu YouTube hergestellt. Videos können extern gesperrt sein oder sich ändern. Häkchen bleiben lokal in diesem Browser; andere Personen mit Zugriff auf dein Gerät könnten sie sehen. Sicherung exportieren, wenn du deinen Fortschritt behalten möchtest. <br/><a href="https://www.youtube.com/@oliversjostrom" rel="noopener" target="_blank">Oliver Sjöström – YouTube-Kanal</a><div aria-label="Aktuelle App-Version" class="legend-footer-version" id="royalCurrentVersionFooter">Aktuelle Version: 5.2</div><div id="rp46FooterVersion">👑 RoyalPulse · Version 5.2</div></footer>
 <script>
 const vids={
  chest:["Brust, Schultern & Bauch – 30 Min","https://www.youtube.com/watch?v=Sv_2w3v1N_k"],
@@ -1150,7 +1317,7 @@ file?.addEventListener('change',async()=>{
 </script><script>
 (function(){
 'use strict';
-const APP_VERSION='4.7';
+const APP_VERSION='5.0';
 const $=id=>document.getElementById(id);
 const status=$('legendUpdateStatus');
 const button=$('legendApplyUpdate');
@@ -2036,4 +2203,796 @@ sync();const observer=new MutationObserver(sync);if(val)observer.observe(val,{su
 (function(){function update(){const el=document.getElementById('royalCurrentVersionFooter');if(!el)return;const version=(typeof APP_VERSION!=='undefined'?APP_VERSION:'4.7');el.textContent='👑 RoyalPulse · Aktuelle Version '+version;}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',update);else update();})();
 </script>
 
-</body></html>
+
+<style id="royalpulse-main-category-styles">
+.rpCategorySwitch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 18px}
+.rpCategory{display:flex;align-items:center;gap:14px;text-align:left;padding:17px 19px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(130deg,#102b32,#142d39);color:var(--white);cursor:pointer;min-width:0;transition:.18s ease}
+.rpCategory:hover{transform:translateY(-2px);border-color:var(--mint)}
+.rpCategory.active{border:2px solid var(--mint);background:linear-gradient(130deg,#12483d,#19374b);box-shadow:0 8px 26px #0003}
+.rpCategoryIcon{font-size:2rem;flex:none}.rpCategory b{display:block;letter-spacing:.08em;font-size:1rem}.rpCategory small{display:block;color:var(--muted);font-size:.78rem;margin-top:3px}.rpCategoryArrow{margin-left:auto;color:var(--mint);font-size:1.4rem}
+#tab-learning .rpLearnHero{min-height:180px}
+@media(max-width:600px){.rpCategorySwitch{grid-template-columns:1fr;gap:9px}.rpCategory{padding:13px 15px}.rpCategoryIcon{font-size:1.7rem}}
+</style>
+<script id="royalpulse-main-category-switch">
+(()=>{'use strict';
+const train=document.getElementById('rpCategoryTrain'),learn=document.getElementById('rpCategoryLearn'),main=document.querySelector('main'),trainNav=main?.querySelector(':scope > .tabnav'),learnPage=document.getElementById('tab-learning');
+if(!main||!trainNav||!learnPage)return;
+// Eigene Lern-Navigationsleiste – die Trainingsleiste bleibt vollständig separat erhalten.
+let learnNav=document.getElementById('rpLearningNav');
+if(!learnNav){
+ learnNav=document.createElement('nav');learnNav.id='rpLearningNav';learnNav.className='tabnav rp-learning-nav';learnNav.setAttribute('aria-label','Lernen – Unterbereiche');
+ const items=[['🏠 Übersicht',0],['📝 Noten',1],['📈 Noten-Analyse',2],['🎯 Klassenarbeiten',3],['📋 Hausaufgaben',4],['⏱️ Fokus',5],['🧠 Karteikarten',6],['🤖 KI-Hilfe',7],['📒 Lernzettel',8],['🔤 Vokabeln',9],['🌌 Themen',10],['📊 Lernanalyse',11],['🗓️ Lernplan',12],['📷 Fotos',13],['🎤 Mündlich',14],['🧭 Lerncoach',15]];
+ items.forEach(([label,index],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.dataset.learnSection=String(index);if(i===0)b.classList.add('active');b.addEventListener('click',()=>{learnNav.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));const target=learnPage.children[index];if(target)target.scrollIntoView({behavior:'smooth',block:'start'});});learnNav.appendChild(b);});
+ trainNav.insertAdjacentElement('afterend',learnNav);
+}
+function setCategory(which){const isLearn=which==='learn';train.classList.toggle('active',!isLearn);learn.classList.toggle('active',isLearn);train.setAttribute('aria-pressed',String(!isLearn));learn.setAttribute('aria-pressed',String(isLearn));trainNav.hidden=isLearn;learnNav.hidden=!isLearn;if(typeof selectTab==='function')selectTab(isLearn?'learning':'overview');if(isLearn){learnPage.hidden=false;learnNav.querySelector('button')?.classList.add('active');}}
+train.addEventListener('click',()=>setCategory('train'));learn.addEventListener('click',()=>setCategory('learn'));
+// Wenn eine Trainings-Unterseite geöffnet wird, automatisch zurück in TRAINIEREN wechseln.
+trainNav.querySelectorAll('button[data-tab]').forEach(b=>b.addEventListener('click',()=>{train.classList.add('active');learn.classList.remove('active');train.setAttribute('aria-pressed','true');learn.setAttribute('aria-pressed','false');trainNav.hidden=false;learnNav.hidden=true;}));
+learnNav.hidden=true;
+})();
+</script>
+<style id="royalpulse-learning-styles">
+.rpLearnHero{background:linear-gradient(125deg,#123f3a,#172c48 70%,#322653);border:1px solid var(--mint)}.rpLearnStats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}.rpLearnStats>div{background:#071a205c;border:1px solid #ffffff20;border-radius:15px;padding:13px}.rpLearnStats b{display:block;color:var(--mint);font-size:1.55rem}.rpLearnStats span{font-size:.78rem;color:#d4e7e2}.rpLearnHead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.rpLearnTag{border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:var(--mint);font-size:.8rem;font-weight:800}.rpGradeForm,.rpReportForm,.rpStudyForm{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end;margin:14px 0}.rpGradeForm label,.rpReportForm label,.rpStudyForm label{display:grid;gap:6px;font-weight:700;font-size:.9rem}.rpGradeForm select,.rpReportForm select,.rpReportForm input,.rpStudyForm input,.rpStudyForm select{width:100%;min-width:0;background:#0a2026;border:1px solid #42676b;color:var(--white);border-radius:12px;padding:12px;font:inherit}.rpTableWrap{overflow-x:auto}.rpGradeTable{width:100%;border-collapse:collapse;min-width:550px}.rpGradeTable th,.rpGradeTable td{text-align:left;padding:12px 9px;border-bottom:1px solid var(--line);font-size:.9rem}.rpGradeTable th{color:var(--muted);font-size:.78rem}.rpGradeTable td strong{color:var(--mint)}.rpGradeTable button,.rpArchive button,.rpExam button{padding:7px 10px;font-size:.8rem}.rpCompareResult{margin-top:15px}.rpCompareGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px}.rpCompareCard,.rpArchive,.rpExam,.rpBadge{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:13px;margin:9px 0}.rpCompareCard b{display:block;font-size:1.2rem}.rp-up{color:#70e5b3}.rp-down{color:#ff9b9b}.rp-same{color:var(--muted)}.rpArchive{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.rpExam{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.rpExam small{display:block;color:var(--muted)}.rpLearningBadges{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.rpBadge{text-align:center}.rpBadge b{display:block;font-size:1.5rem}.rpBadge span{font-size:.8rem;color:var(--muted)}@media(max-width:600px){.rpLearnStats{grid-template-columns:repeat(2,minmax(0,1fr))}.rpGradeForm,.rpReportForm,.rpStudyForm{grid-template-columns:1fr 1fr}.rpGradeForm button,.rpReportForm button,.rpStudyForm button{grid-column:1/-1}}
+</style>
+
+<style id="rp-learning-extra-styles">
+.rpExtraForm{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end;margin:14px 0}.rpExtraForm label{display:grid;gap:6px;font-size:.9rem;font-weight:700}.rpExtraForm input,.rpExtraForm select,.rpExtraForm textarea{width:100%;min-width:0;background:#0a2026;border:1px solid #42676b;color:var(--white);border-radius:12px;padding:12px;font:inherit}.rpAiWide{grid-column:1/-1}.rpFocusClock{font-size:clamp(3rem,10vw,5.5rem);font-weight:900;letter-spacing:2px;text-align:center;color:var(--mint);padding:16px}.rpFlashcard{min-height:120px;display:grid;place-items:center;text-align:center;padding:24px;border:1px solid var(--mint);border-radius:18px;background:var(--panel2);font-size:1.15rem;font-weight:750;white-space:pre-wrap}.rpTaskItem{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px;margin:8px 0;border:1px solid var(--line);border-radius:13px;background:var(--panel2)}.rpTaskItem.done{opacity:.55}.rpTaskItem.done .rpTaskTitle{text-decoration:line-through}.rpTaskMeta{display:block;color:var(--muted);font-size:.8rem}.rpTaskActions{display:flex;gap:7px;align-items:center}.rpTaskActions button{padding:7px 10px;font-size:.8rem}@media(max-width:600px){.rpExtraForm{grid-template-columns:1fr}.rpAiWide{grid-column:auto}}
+</style>
+
+<style id="royalpulse-learning-nav-styles">
+#rpLearningNav{margin-top:0;border-color:color-mix(in srgb,#c4a4ff 42%,var(--line));}
+#rpLearningNav button.active{background:linear-gradient(135deg,#c4a4ff,#e1d2ff)!important;color:#21163b!important;border-color:#e1d2ff!important;box-shadow:0 5px 18px #c4a4ff44!important}
+#tab-learning>.panel{scroll-margin-top:24px}
+ .rpInsightGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.rpInsightCard{background:#0a2026;border:1px solid var(--line);border-radius:14px;padding:13px}.rpInsightCard b{display:block;color:var(--mint);font-size:1.15rem}.rpInsightCard span{font-size:.78rem;color:var(--muted)}.rpDistribution{display:grid;gap:8px}.rpDistRow{display:grid;grid-template-columns:24px 1fr 30px;gap:9px;align-items:center}.rpDistTrack{height:9px;background:#25464c;border-radius:99px;overflow:hidden}.rpDistTrack i{display:block;height:100%;background:linear-gradient(90deg,#4edda9,#b4ffe0);border-radius:99px}@media(max-width:600px){.rpInsightGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<style id="royalpulse-schulmanager-layout">
+#rpLearningNav{display:flex!important;gap:6px!important;padding:8px!important;margin:10px 0 18px!important;border:1px solid #d9e3ed!important;border-radius:12px!important;background:#f5f8fc!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;scroll-snap-type:x proximity!important}
+#rpLearningNav button{position:relative!important;min-height:40px!important;padding:9px 13px!important;border:1px solid transparent!important;border-radius:8px!important;background:transparent!important;color:#29445f!important;box-shadow:none!important;font-size:13px!important;font-weight:650!important;letter-spacing:0!important;white-space:nowrap!important}
+#rpLearningNav button::before{display:none!important}
+#rpLearningNav button:hover{background:#e8eff7!important}
+#rpLearningNav button.active{background:#dceafe!important;color:#174b87!important;border-color:#c3d9f5!important;box-shadow:none!important}
+#tab-learning>.panel{border:1px solid var(--line);border-radius:13px;box-shadow:0 2px 9px #0000000c;margin-bottom:14px}
+#tab-learning .rpLearnHero{background:linear-gradient(120deg,#f3f7fc,#eaf2fb)!important;border:1px solid #d5e2f0!important;color:#20364d!important}
+#tab-learning .rpLearnHero .tip,#tab-learning .rpLearnHero .rpLearnStats span{color:#53677c!important}
+#tab-learning .rpLearnStats>div{background:#fff!important;border:1px solid #dce5ef!important;border-radius:10px!important}
+#tab-learning .rpLearnStats b{color:#245b94!important}
+.rpAiCenter{background:#f7faff!important;border:1px solid #d7e3f1!important}
+.rpAiBadge{color:#245b94!important;border-color:#b9cde3!important;background:#edf4fc}
+.rpAiQuick .soft{border-radius:8px!important}
+@media(max-width:700px){#rpLearningNav{display:flex!important;overflow-x:auto!important;flex-wrap:nowrap!important}#rpLearningNav button{flex:0 0 auto!important}}
+</style>
+
+<script id="royalpulse-learning-engine">
+(()=>{'use strict';
+const subjects=['Mathe','Französisch','Deutsch','Englisch','PP','Erdkunde','WiPo','Chemie','Physik','Kunst','Sport'];
+const KEY='royalpulse_learning_v1';let data={grades:[],reports:[],exams:[]};
+try{const saved=JSON.parse(localStorage.getItem(KEY)||'{}');data={...data,...saved};}catch(e){}
+const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const save=()=>localStorage.setItem(KEY,JSON.stringify(data));const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;const fmt=n=>n===null?'–':n.toFixed(2).replace('.',',');
+function values(){const o={};subjects.forEach(s=>o[s]=avg(data.grades.filter(g=>g.subject===s).map(g=>Number(g.grade))));return o}
+function overall(){return avg(data.grades.map(g=>Number(g.grade)))}
+function init(){if(!$('tab-learning'))return;subjects.forEach(s=>{$('rpGradeSubject').add(new Option(s,s));$('rpStudySubject').add(new Option(s,s));});$('rpExamDate').min=new Date().toISOString().slice(0,10);render();}
+function render(){const v=values(),o=overall(),count=subjects.filter(s=>v[s]!==null).length;$('rpLearnAverage').textContent=fmt(o);$('rpLearnSubjects').textContent=count+'/11';$('rpLearnEntries').textContent=data.grades.length;const recent=data.grades.slice(-3).map(g=>Number(g.grade));const trend=recent.length>=2?recent[recent.length-1]-recent[0]:null;$('rpLearnTrend').textContent=trend===null?'–':trend<0?'⬆ Besser':trend>0?'⬇ Üben':'➡ Stabil';
+$('rpGradeRows').innerHTML=subjects.map(s=>{const gs=data.grades.filter(g=>g.subject===s);const a=v[s];const last=gs.length?gs[gs.length-1].grade:null,prev=gs.length>1?gs[gs.length-2].grade:null;let trend='—',cl='rp-same';if(prev!==null){trend=last<prev?'⬆ besser':last>prev?'⬇ schlechter':'➡ gleich';cl=last<prev?'rp-up':last>prev?'rp-down':'rp-same'}return `<tr><td><strong>${s}</strong></td><td>${gs.length?gs.map(g=>g.grade+' <small>('+esc(g.type)+')</small>').join(', '):'–'}</td><td><strong>${fmt(a)}</strong></td><td class="${cl}">${trend}</td><td>${gs.length?`<button class="soft" data-clear-subject="${esc(s)}" type="button">Löschen</button>`:'–'}</td></tr>`}).join('');
+$('rpGradeRows').querySelectorAll('[data-clear-subject]').forEach(b=>b.onclick=()=>{if(confirm('Alle Noten für '+b.dataset.clearSubject+' löschen?')){data.grades=data.grades.filter(g=>g.subject!==b.dataset.clearSubject);save();render();}});
+const ranked=subjects.map(subject=>({subject,avg:v[subject]})).filter(x=>x.avg!==null).sort((a,b)=>a.avg-b.avg);$('rpBestSubject').textContent=ranked[0]?.subject||'–';$('rpFocusSubject').textContent=ranked.length?ranked[ranked.length-1].subject:'–';const oral=data.grades.filter(g=>g.type==='Mündlich').map(g=>Number(g.grade));const written=data.grades.filter(g=>g.type==='Schriftlich').map(g=>Number(g.grade));$('rpOralAverage').textContent=fmt(avg(oral));$('rpWrittenAverage').textContent=fmt(avg(written));const dist=[1,2,3,4,5,6].map(n=>({n,c:data.grades.filter(g=>Number(g.grade)===n).length}));const max=Math.max(1,...dist.map(x=>x.c));$('rpGradeDistribution').innerHTML=dist.map(x=>`<div class="rpDistRow"><b>${x.n}</b><div class="rpDistTrack"><i style="width:${x.c/max*100}%"></i></div><span>${x.c}</span></div>`).join('');
+$('rpExamList').innerHTML=data.exams.map(e=>{const days=Math.ceil((new Date(e.date+'T12:00:00')-new Date(new Date().toDateString()))/86400000);return `<div class="rpExam"><span><b>📘 ${esc(e.subject)} – ${esc(e.topic)}</b><small>${esc(e.date)} · ${days<0?'Datum vorbei':days===0?'Heute':`Noch ${days} Tage`}</small></span><button class="warn" data-delete-exam="${e.id}" type="button">Entfernen</button></div>`}).join('')||'<p class="tip">Noch keine Klassenarbeiten eingetragen.</p>';$('rpExamList').querySelectorAll('[data-delete-exam]').forEach(b=>b.onclick=()=>{data.exams=data.exams.filter(e=>e.id!==b.dataset.deleteExam);save();render();});
+}
+$('rpAddGrade').addEventListener('click',()=>{data.grades.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),subject:$('rpGradeSubject').value,grade:Number($('rpGradeValue').value),type:$('rpGradeType').value,date:new Date().toISOString().slice(0,10)});save();render();$('rpGradeStatus').textContent='✅ Note gespeichert. Dein Durchschnitt wurde aktualisiert.';});
+$('rpAddExam').addEventListener('click',()=>{const date=$('rpExamDate').value,topic=$('rpExamTopic').value.trim();if(!date||!topic){$('rpExamTopic').focus();return;}data.exams.push({id:Date.now().toString(36),subject:$('rpStudySubject').value,date,topic});save();$('rpExamTopic').value='';render();});
+// Keep the learning tab integrated with the existing RoyalPulse tab system.
+const nav=document.querySelector('.tabnav');const btn=nav?.querySelector('[data-tab="learning"]');if(btn)btn.addEventListener('click',()=>{selectTab('learning');render();});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
+
+<script id="rp-learning-extra-engine">
+(()=>{'use strict';
+const subjects=['Mathe','Französisch','Deutsch','Englisch','PP','Erdkunde','WiPo','Chemie','Physik','Kunst','Sport'];
+const KEY='royalpulse_learning_extras_v1';let d={tasks:[],cards:[]};try{d={...d,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){};
+const $=id=>document.getElementById(id),save=()=>localStorage.setItem(KEY,JSON.stringify(d)),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function fill(id){const el=$(id);if(el&&!el.options.length)subjects.forEach(x=>el.add(new Option(x,x)))}
+function renderTasks(){const el=$('rpTaskList');if(!el)return;el.innerHTML=d.tasks.length?d.tasks.map(t=>`<div class="rpTaskItem ${t.done?'done':''}"><span><b class="rpTaskTitle">${esc(t.text)}</b><small class="rpTaskMeta">${esc(t.subject)} · ${esc(t.date||'Ohne Fälligkeitsdatum')}</small></span><span class="rpTaskActions"><button class="soft" data-task-done="${t.id}" type="button">${t.done?'↩ Offen':'✓ Erledigt'}</button><button class="warn" data-task-del="${t.id}" type="button">✕</button></span></div>`).join(''):'<p class="tip">Noch keine Aufgaben. Füge deine erste Hausaufgabe hinzu.</p>';el.querySelectorAll('[data-task-done]').forEach(b=>b.onclick=()=>{const t=d.tasks.find(x=>x.id===b.dataset.taskDone);if(t)t.done=!t.done;save();renderTasks()});el.querySelectorAll('[data-task-del]').forEach(b=>b.onclick=()=>{d.tasks=d.tasks.filter(x=>x.id!==b.dataset.taskDel);save();renderTasks()})}
+$('rpTaskAdd')?.addEventListener('click',()=>{const text=$('rpTaskText').value.trim();if(!text){$('rpTaskText').focus();return}d.tasks.push({id:Date.now().toString(36),subject:$('rpTaskSubject').value,text,date:$('rpTaskDate').value,done:false});$('rpTaskText').value='';save();renderTasks()});
+let remaining=1500,interval=null,mode='focus';function clock(){const m=Math.floor(remaining/60),s=remaining%60;$('rpFocusClock').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')};function resetTimer(){clearInterval(interval);interval=null;mode='focus';remaining=Math.max(1,Math.min(90,Number($('rpFocusMinutes')?.value)||25))*60;clock();$('rpFocusStatus').textContent='Bereit für deine nächste Lerneinheit.'}
+$('rpFocusStart')?.addEventListener('click',()=>{if(interval)return;$('rpFocusStatus').textContent=mode==='focus'?'Fokuszeit läuft – du schaffst das!':'Pausenzeit läuft.';interval=setInterval(()=>{remaining--;clock();if(remaining<=0){clearInterval(interval);interval=null;if(mode==='focus'){mode='break';remaining=Math.max(1,Math.min(30,Number($('rpBreakMinutes').value)||5))*60;$('rpFocusStatus').textContent='Super! Fokusphase geschafft. Jetzt ist Pause.'}else{$('rpFocusStatus').textContent='Pause vorbei. Bereit für die nächste Runde?';mode='focus';remaining=Math.max(1,Math.min(90,Number($('rpFocusMinutes').value)||25))*60}clock()}},1000)});
+$('rpFocusPause')?.addEventListener('click',()=>{clearInterval(interval);interval=null;$('rpFocusStatus').textContent='Timer pausiert.'});$('rpFocusReset')?.addEventListener('click',resetTimer);$('rpFocusMinutes')?.addEventListener('change',()=>{if(!interval&&mode==='focus')resetTimer()});
+let cardIndex=0,revealed=false;function showCard(){const box=$('rpFlashcard');if(!box)return;if(!d.cards.length){box.textContent='Noch keine Karteikarten vorhanden.';$('rpCardStatus').textContent='';return}cardIndex=(cardIndex+d.cards.length)%d.cards.length;const c=d.cards[cardIndex];box.textContent=revealed?`Antwort:
+${c.answer}`:`Frage (${c.subject}):
+${c.question}`;$('rpCardStatus').textContent=`Karte ${cardIndex+1} von ${d.cards.length}`}
+$('rpCardAdd')?.addEventListener('click',()=>{const q=$('rpCardQuestion').value.trim(),a=$('rpCardAnswer').value.trim();if(!q||!a){$('rpCardStatus').textContent='Bitte Frage und Antwort eintragen.';return}d.cards.push({subject:$('rpCardSubject').value,question:q,answer:a});$('rpCardQuestion').value='';$('rpCardAnswer').value='';save();cardIndex=d.cards.length-1;revealed=false;showCard()});$('rpCardReveal')?.addEventListener('click',()=>{if(!d.cards.length)return;revealed=!revealed;showCard()});$('rpCardNext')?.addEventListener('click',()=>{cardIndex++;revealed=false;showCard()});
+const AI_CHAT_KEY='royalpulse_ai_chat_v1',AI_ENDPOINT_KEY='royalpulse_ai_endpoint_v1';let aiMessages=[];try{aiMessages=JSON.parse(localStorage.getItem(AI_CHAT_KEY)||'[]')}catch(e){}
+function makePrompt(){const subject=$('rpAiSubject').value,question=$('rpAiQuestion').value.trim();return `Du bist RoyalPulse AI, meine freundliche Lernhilfe. Ich bin in der 8. Klasse einer Realschule in NRW. Fach: ${subject}.
+
+Meine Frage: ${question||'Bitte frage mich zuerst, welches konkrete Thema ich üben möchte.'}
+
+Erkläre altersgerecht, klar und Schritt für Schritt. Hilf mir, den Lösungsweg zu verstehen. Stelle bei Bedarf eine kurze Übungsfrage. Antworte auf Deutsch.`}
+function renderAiChat(){const box=$('rpAiChat');if(!box)return;const items=aiMessages.slice(-30);box.innerHTML=items.map(m=>`<div class="rpAiMessage ${m.role==='user'?'user':'assistant'}"><b>${m.role==='user'?'Du':'RoyalPulse AI'}</b><p>${esc(m.text).replace(/\n/g,'<br>')}</p></div>`).join('')||'<div class="rpAiMessage assistant"><b>RoyalPulse AI</b><p>Schreib deine erste Frage – ich helfe dir beim Lernen.</p></div>';box.scrollTop=box.scrollHeight}
+function addAiMessage(role,text){aiMessages.push({role,text,at:Date.now()});aiMessages=aiMessages.slice(-60);localStorage.setItem(AI_CHAT_KEY,JSON.stringify(aiMessages));renderAiChat()}
+async function copyPrompt(){const prompt=makePrompt();try{await navigator.clipboard.writeText(prompt);$('rpAiStatus').textContent='✅ Prompt kopiert. Du kannst ihn in ChatGPT einfügen.'}catch(e){$('rpAiStatus').textContent='Kopieren wurde vom Browser blockiert. Nutze „Mit ChatGPT antworten“.'}}
+$('rpAiCopy')?.addEventListener('click',copyPrompt);
+function askRoyalPulseAI(){const question=$('rpAiQuestion').value.trim();if(!question){$('rpAiQuestion').focus();$('rpAiStatus').textContent='Schreib zuerst deine Frage.';return}const prompt=makePrompt();addAiMessage('user',`[${$('rpAiSubject').value}] ${question}`);const url='https://chatgpt.com/?q='+encodeURIComponent(prompt);const win=window.open(url,'_blank','noopener,noreferrer');if(!win){$('rpAiStatus').textContent='Dein Browser hat das Öffnen blockiert. Erlaube Pop-ups für RoyalPulse und versuche es erneut.';return}$('rpAiStatus').textContent='✅ ChatGPT wurde mit deiner Frage geöffnet.'}
+$('rpAiOpen')?.addEventListener('click',askRoyalPulseAI);
+$('rpAiClear')?.addEventListener('click',()=>{if(!confirm('Den Chatverlauf auf diesem Gerät löschen?'))return;aiMessages=[];localStorage.removeItem(AI_CHAT_KEY);renderAiChat();$('rpAiStatus').textContent='Chatverlauf geleert.'});
+document.querySelectorAll('[data-ai-preset]').forEach(b=>b.addEventListener('click',()=>{$('rpAiQuestion').value=b.dataset.aiPreset+' ';$('rpAiQuestion').focus()}));
+const endpointInput=$('rpAiEndpoint'),savedEndpoint=localStorage.getItem(AI_ENDPOINT_KEY)||'';if(endpointInput)endpointInput.value=savedEndpoint;
+$('rpAiSaveEndpoint')?.addEventListener('click',()=>{const value=endpointInput.value.trim();if(value&&!/^https:\/\//i.test(value)){ $('rpAiEndpointStatus').textContent='Bitte eine sichere HTTPS-Adresse eintragen.';return}localStorage.setItem(AI_ENDPOINT_KEY,value);$('rpAiEndpointStatus').textContent=value?'Server-Adresse gespeichert. RoyalPulse sendet Fragen per POST als JSON an diese Adresse.':'Eigene KI-Verbindung entfernt.'});
+renderAiChat();
+function init(){['rpTaskSubject','rpCardSubject','rpAiSubject'].forEach(fill);if($('rpTaskDate'))$('rpTaskDate').min=new Date().toISOString().slice(0,10);renderTasks();resetTimer();showCard()};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
+
+<style id="royalpulse-learning-x-styles">
+.rpXPanel{scroll-margin-top:24px}.rpXHead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.rpXForm{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:11px;align-items:end;margin:14px 0}.rpXForm label{display:grid;gap:6px;font-size:.9rem;font-weight:700}.rpXForm input,.rpXForm select,.rpXForm textarea{width:100%;min-width:0;background:#0a2026;color:var(--white);border:1px solid #42676b;border-radius:12px;padding:12px;font:inherit}.rpXWide{grid-column:1/-1}.rpXList{display:grid;gap:9px;margin-top:12px}.rpXItem{padding:13px;border:1px solid var(--line);border-radius:14px;background:#0a2026;display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}.rpXItem p{margin:6px 0 0;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}.rpXItem small{display:block;color:var(--muted);margin-top:4px}.rpXMetrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:15px 0}.rpXMetrics>div{background:#0a2026;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}.rpXMetrics b{display:block;color:var(--mint);font-size:1.55rem}.rpXMetrics span{font-size:.76rem;color:var(--muted)}.rpXBars{display:grid;gap:10px}.rpXBarRow{display:grid;grid-template-columns:110px 1fr 42px;gap:10px;align-items:center;font-size:.85rem}.rpXBar{height:10px;background:#25464c;border-radius:99px;overflow:hidden}.rpXBar i{display:block;height:100%;background:linear-gradient(90deg,#4edda9,#b4ffe0)}.rpVocabCard{margin:14px 0;padding:24px 16px;text-align:center;border-radius:18px;border:1px solid var(--mint);background:linear-gradient(135deg,#123f3a,#172c48);font-size:1.25rem;font-weight:850;min-height:90px;display:grid;place-items:center}.rpXStatus{border-radius:99px;padding:4px 9px;font-size:.76rem;background:#173d35;color:var(--mint)}@media(max-width:600px){.rpXMetrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rpXBarRow{grid-template-columns:85px 1fr 36px}.rpXWide{grid-column:auto}}
+</style>
+<script id="royalpulse-learning-x-engine">
+(()=>{'use strict';
+const KEY='royalpulse_learning_x_v1';const subjects=['Mathe','Französisch','Deutsch','Englisch','PP','Erdkunde','WiPo','Chemie','Physik','Kunst','Sport'];let d={notes:[],vocab:[],topics:[],plans:[],known:[]};try{d={...d,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){}
+const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const save=()=>{localStorage.setItem(KEY,JSON.stringify(d));render()};const id=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);const fill=el=>subjects.forEach(x=>el.add(new Option(x,x)));
+let vocabIndex=0,revealed=false;
+function init(){['rpNoteSubject','rpTopicSubject','rpPlanSubject'].forEach(x=>fill($(x)));['rpVocabSubject'].forEach(x=>{});$('rpPlanDate').value=new Date().toISOString().slice(0,10);$('rpPlanDate').min=new Date().toISOString().slice(0,10);bind();render();}
+function bind(){
+$('rpNoteSave').onclick=()=>{let title=$('rpNoteTitle').value.trim(),body=$('rpNoteBody').value.trim();if(!title||!body)return alert('Bitte gib einen Titel und Inhalt ein.');d.notes.unshift({id:id(),subject:$('rpNoteSubject').value,title,body,date:new Date().toLocaleDateString('de-DE')});$('rpNoteTitle').value='';$('rpNoteBody').value='';save()};
+$('rpNoteList').onclick=e=>{let b=e.target.closest('[data-note-del]');if(b){d.notes=d.notes.filter(x=>x.id!==b.dataset.noteDel);save()}};
+$('rpVocabSave').onclick=()=>{let front=$('rpVocabFront').value.trim(),back=$('rpVocabBack').value.trim();if(!front||!back)return alert('Bitte beide Vokabelfelder ausfüllen.');d.vocab.push({id:id(),subject:$('rpVocabSubject').value,front,back});$('rpVocabFront').value='';$('rpVocabBack').value='';vocabIndex=d.vocab.length-1;revealed=false;save()};
+$('rpVocabReveal').onclick=()=>{if(!d.vocab.length)return;$('rpVocabCard').textContent=d.vocab[vocabIndex%d.vocab.length].back;revealed=true};$('rpVocabNext').onclick=()=>{if(!d.vocab.length)return;vocabIndex=(vocabIndex+1)%d.vocab.length;revealed=false;renderVocab()};$('rpVocabKnown').onclick=()=>{if(!d.vocab.length)return;let v=d.vocab[vocabIndex%d.vocab.length];if(!d.known.includes(v.id))d.known.push(v.id);vocabIndex=(vocabIndex+1)%d.vocab.length;revealed=false;save()};
+$('rpTopicSave').onclick=()=>{let name=$('rpTopicName').value.trim();if(!name)return alert('Bitte gib ein Thema ein.');d.topics.push({id:id(),subject:$('rpTopicSubject').value,name,status:$('rpTopicStatus').value});$('rpTopicName').value='';save()};$('rpTopicList').onchange=e=>{let s=e.target.closest('[data-topic-status]');if(s){let t=d.topics.find(x=>x.id===s.dataset.topicStatus);if(t){t.status=s.value;save()}}};$('rpTopicList').onclick=e=>{let b=e.target.closest('[data-topic-del]');if(b){d.topics=d.topics.filter(x=>x.id!==b.dataset.topicDel);save()}};
+$('rpPlanSave').onclick=()=>{let text=$('rpPlanText').value.trim(),date=$('rpPlanDate').value;if(!text||!date)return alert('Bitte Thema und Datum angeben.');d.plans.push({id:id(),subject:$('rpPlanSubject').value,text,date,done:false});$('rpPlanText').value='';save()};$('rpPlanList').onclick=e=>{let done=e.target.closest('[data-plan-done]'),del=e.target.closest('[data-plan-del]');if(done){let x=d.plans.find(v=>v.id===done.dataset.planDone);if(x)x.done=!x.done;save()}if(del){d.plans=d.plans.filter(v=>v.id!==del.dataset.planDel);save()}};
+}
+function renderVocab(){if(!d.vocab.length){$('rpVocabCard').textContent='Noch keine Vokabeln gespeichert.';return}let v=d.vocab[vocabIndex%d.vocab.length];$('rpVocabCard').textContent=v.subject+' · '+v.front+(revealed?' → '+v.back:'');}
+function render(){ $('rpNoteList').innerHTML=d.notes.map(n=>`<article class="rpXItem"><div><b>${esc(n.subject)} · ${esc(n.title)}</b><small>${esc(n.date)}</small><p>${esc(n.body)}</p></div><button class="warn" data-note-del="${n.id}" type="button">Löschen</button></article>`).join('')||'<p class="tip">Noch keine Lernzettel erstellt.</p>';
+$('rpTopicList').innerHTML=d.topics.map(t=>`<article class="rpXItem"><div><b>${esc(t.subject)} · ${esc(t.name)}</b><small>Wissensstand</small><select data-topic-status="${t.id}" aria-label="Wissensstand für ${esc(t.name)}"><option value="new" ${t.status==='new'?'selected':''}>Nicht begonnen</option><option value="working" ${t.status==='working'?'selected':''}>In Bearbeitung</option><option value="good" ${t.status==='good'?'selected':''}>Gut verstanden</option><option value="mastered" ${t.status==='mastered'?'selected':''}>Gemeistert</option></select></div><button class="warn" data-topic-del="${t.id}" type="button">Entfernen</button></article>`).join('')||'<p class="tip">Füge dein erstes Thema hinzu.</p>';
+$('rpPlanList').innerHTML=[...d.plans].sort((a,b)=>a.date.localeCompare(b.date)).map(x=>`<article class="rpXItem"><div><b>${x.done?'✅':'📅'} ${esc(x.subject)} · ${esc(x.text)}</b><small>${esc(x.date)}</small></div><div class="actions"><button class="soft" data-plan-done="${x.id}" type="button">${x.done?'Wieder öffnen':'Erledigt'}</button><button class="warn" data-plan-del="${x.id}" type="button">Löschen</button></div></article>`).join('')||'<p class="tip">Noch keine Lerntermine geplant.</p>';
+$('rpXNoteCount').textContent=d.notes.length;$('rpXVocabCount').textContent=d.vocab.length;$('rpXTopicCount').textContent=d.topics.length;$('rpXMastered').textContent=d.topics.filter(t=>t.status==='mastered').length;let rows=subjects.map(s=>{let ts=d.topics.filter(t=>t.subject===s),score=ts.length?Math.round(ts.reduce((a,t)=>a+({new:0,working:35,good:75,mastered:100}[t.status]||0),0)/ts.length):0;return {s,score,count:ts.length}}).filter(x=>x.count);$('rpXSubjectBars').innerHTML=rows.map(x=>`<div class="rpXBarRow"><b>${esc(x.s)}</b><div class="rpXBar"><i style="width:${x.score}%"></i></div><span>${x.score}%</span></div>`).join('')||'<p class="tip">Sobald du Themen einträgst, erscheint hier deine Wissensübersicht.</p>';renderVocab();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
+
+<style id="royalpulse-schoolmanager-polish">
+#tab-learning{color:#26384b}#tab-learning>.panel{background:#fff!important;border:1px solid #dce5ef!important;border-radius:12px!important;box-shadow:0 2px 8px #18324b0a!important;padding:clamp(15px,2.2vw,22px)!important}
+#tab-learning h2,#tab-learning h3{color:#20364d!important}#tab-learning .tip{color:#62748a!important;line-height:1.5}
+#tab-learning input:not([type=checkbox]),#tab-learning select,#tab-learning textarea{background:#fff!important;color:#24384e!important;border:1px solid #cbd7e3!important;border-radius:8px!important}
+#tab-learning button.primary{background:#245b94!important;color:#fff!important;border:1px solid #245b94!important;border-radius:8px!important;box-shadow:none!important}
+#tab-learning button.soft{background:#f3f6fa!important;color:#29445f!important;border:1px solid #d6e0ea!important;border-radius:8px!important;box-shadow:none!important}
+#tab-learning .rpXItem,#tab-learning .rpExam,#tab-learning .rpArchive,#tab-learning .rpCompareCard,#tab-learning .rpInsightCard,#tab-learning .rpXMetrics>div{background:#f7f9fc!important;border:1px solid #e0e7ef!important;color:#26384b!important}
+#tab-learning .rpXItem p,#tab-learning .rpXItem small{color:#63758a!important}#tab-learning .rpGradeTable th,#tab-learning .rpGradeTable td{border-color:#e4eaf1!important;color:#30465d}
+#tab-learning .rpSchoolToday{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:10px;margin-top:16px;padding:14px;background:#fff;border:1px solid #dce5ef;border-radius:10px;color:#29445f}
+#tab-learning .rpTodayLabel{display:block;color:#6b7d91;font-size:.7rem;font-weight:800;letter-spacing:.08em}#tab-learning #rpSchoolDate{display:block;font-size:1.1rem;margin:3px 0}#tab-learning #rpSchoolGreeting{display:block;color:#6b7d91;font-size:.82rem}
+#tab-learning .rpSchoolStatus{display:flex;flex-direction:column;justify-content:center;padding:8px 12px;border-left:1px solid #e3eaf1}#tab-learning .rpSchoolStatus b{font-size:1.5rem;color:#245b94}#tab-learning .rpSchoolStatus span{font-size:.78rem;color:#6b7d91}
+#tab-learning .rpSchoolQuick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+#tab-learning .rpSchoolQuick button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;min-height:104px;padding:13px;background:#fff!important;border:1px solid #dce5ef!important;border-radius:10px!important;color:#29445f!important;box-shadow:none!important}
+#tab-learning .rpSchoolQuick button:hover{border-color:#8fb4df!important;background:#f5f9ff!important}#tab-learning .rpSchoolQuick button span{font-size:1.35rem}#tab-learning .rpSchoolQuick button b{font-size:.9rem}#tab-learning .rpSchoolQuick button small{font-size:.75rem;color:#718197}
+#tab-learning .rpSchoolHint{display:flex;gap:9px;align-items:flex-start;margin-top:12px;padding:11px 13px;background:#f4f8fd;border:1px solid #e0e9f4;border-radius:9px;color:#536a82;font-size:.82rem}#tab-learning .rpSchoolHint b{white-space:nowrap;color:#315b87}
+#rpLearningNav{position:sticky;top:0;z-index:20;overflow-x:auto;scrollbar-width:thin;background:#f5f8fc!important}
+#rpLearningNav button{flex:0 0 auto!important}
+@media(max-width:700px){#tab-learning .rpSchoolToday{grid-template-columns:1fr 1fr}#tab-learning .rpSchoolToday>div:first-child{grid-column:1/-1}#tab-learning .rpSchoolQuick{grid-template-columns:repeat(2,minmax(0,1fr))}#tab-learning .rpSchoolQuick button{min-height:90px}}
+@media(max-width:390px){#tab-learning .rpSchoolQuick{grid-template-columns:1fr 1fr}#tab-learning .rpSchoolHint{display:block}#tab-learning .rpSchoolHint b{display:block;margin-bottom:3px}}
+</style>
+<script id="royalpulse-schoolmanager-dashboard">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const date=new Date();
+const dateEl=$('rpSchoolDate');
+if(dateEl)dateEl.textContent=new Intl.DateTimeFormat('de-DE',{weekday:'long',day:'numeric',month:'long'}).format(date);
+const greeting=$('rpSchoolGreeting');if(greeting){const h=date.getHours();greeting.textContent=h<11?'Guten Morgen! Bereit für einen guten Start?':h<17?'Guten Tag! Hier ist dein Lernüberblick.':'Guten Abend! Plane entspannt deinen nächsten Schultag.';}
+const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key)||'null')??fallback}catch(e){return fallback}};
+const tasks=read('royalpulse_learning_extras_v1',{tasks:[]}).tasks||[];
+const today=date.toISOString().slice(0,10);
+const openTasks=tasks.filter(t=>!t.done);
+const exams=read('royalpulse_learning_v1',{exams:[]}).exams||[];
+const upcoming=exams.filter(e=>e.date>=today);
+if($('rpSchoolTasks'))$('rpSchoolTasks').textContent=openTasks.length;
+if($('rpSchoolExams'))$('rpSchoolExams').textContent=upcoming.length;
+document.querySelectorAll('[data-learn-go]').forEach(b=>b.addEventListener('click',()=>{
+ const index=Number(b.dataset.learnGo);const nav=document.getElementById('rpLearningNav');const target=nav?.querySelector(`[data-learn-section="${index}"]`);
+ if(target){target.click();target.scrollIntoView({behavior:'smooth',block:'nearest'});}
+}));
+})();
+</script>
+
+
+<style id="rp-photo-oral-styles">
+#rpPhotoInput{display:block;max-width:100%;margin-top:8px}.rpPhotoPick{display:inline-block;background:#eaf2fc;color:#174b87;border:1px solid #c8d9ef;border-radius:9px;padding:12px 15px;font-weight:700;cursor:pointer}.rpPhotoGallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-top:14px}.rpPhotoCard{border:1px solid #d9e3ed;border-radius:11px;padding:9px;background:#fff;color:#243b53}.rpPhotoCard img{width:100%;height:145px;object-fit:cover;border-radius:7px;background:#eef2f6}.rpPhotoCard b{display:block;margin:7px 0 3px}.rpPhotoCard small{color:#60758a}.rpPhotoCard button{margin-top:7px}.rpOralPractice{background:#f5f8fc;border:1px solid #d9e3ed;border-radius:11px;padding:14px;margin:14px 0}.rpOralExam{padding:12px;border:1px solid #d9e3ed;border-radius:10px;margin:9px 0;background:#fff;color:#243b53}.rpOralExam b{display:block}.rpOralQ{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px;border-bottom:1px solid #e4ebf2}.rpOralQ span{flex:1}@media(max-width:600px){.rpPhotoGallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<script id="rp-photo-oral-script">
+(()=>{'use strict';
+const $=id=>document.getElementById(id), read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}, save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+const subjects=['Mathematik','Deutsch','Englisch','Französisch','WiPo','Physik','Chemie','Erdkunde','Biologie','Kunst','Sport','PP'];
+['rpPhotoSubject','rpOralSubject'].forEach(id=>{const el=$(id);if(el&&!el.options.length)subjects.forEach(x=>el.add(new Option(x,x)))});
+let photos=read('rp_school_photos_v1',[]), oralExams=read('rp_oral_exams_v1',[]), oralQs=read('rp_oral_questions_v1',[]);
+function renderPhotos(){const box=$('rpPhotoGallery');if(!box)return;box.innerHTML='';photos.forEach((p,i)=>{const card=document.createElement('article');card.className='rpPhotoCard';const img=document.createElement('img');img.src=p.data;img.alt='Gespeichertes Schulunterlagen-Foto';const title=document.createElement('b');title.textContent=p.title;const meta=document.createElement('small');meta.textContent=p.subject+' · '+p.date;const del=document.createElement('button');del.className='soft';del.type='button';del.textContent='Entfernen';del.onclick=()=>{photos.splice(i,1);save('rp_school_photos_v1',photos);renderPhotos()};card.append(img,title,meta,del);box.append(card)});$('rpPhotoStatus').textContent=photos.length+' Foto(s) gespeichert · nur auf diesem Gerät.'}
+$('rpPhotoInput')?.addEventListener('change',async e=>{const files=[...e.target.files||[]];for(const f of files){if(!f.type.startsWith('image/'))continue;if(photos.length>=30){$('rpPhotoStatus').textContent='Maximal 30 Fotos. Entferne zuerst ältere Bilder.';break}try{const data=await new Promise((resolve,reject)=>{const im=new Image(),url=URL.createObjectURL(f);im.onload=()=>{const scale=Math.min(1,1400/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*scale);c.height=Math.round(im.height*scale);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(url);resolve(c.toDataURL('image/jpeg',.76))};im.onerror=reject;im.src=url});photos.unshift({data,title:($('rpPhotoTitle').value.trim()||f.name).slice(0,90),subject:$('rpPhotoSubject').value,date:new Date().toLocaleDateString('de-DE')});save('rp_school_photos_v1',photos)}catch(err){$('rpPhotoStatus').textContent='Ein Foto konnte nicht verarbeitet werden.'}}e.target.value='';renderPhotos()});renderPhotos();
+function renderOral(){const qbox=$('rpOralQuestions');if(qbox){qbox.innerHTML='';oralQs.forEach((q,i)=>{const row=document.createElement('div');row.className='rpOralQ';const span=document.createElement('span');span.textContent=q;const b=document.createElement('button');b.className='soft';b.textContent='✕';b.onclick=()=>{oralQs.splice(i,1);save('rp_oral_questions_v1',oralQs);renderOral()};row.append(span,b);qbox.append(row)})}const ex=$('rpOralExams');if(ex){ex.innerHTML='';oralExams.forEach((v,i)=>{const card=document.createElement('div');card.className='rpOralExam';const b=document.createElement('b');b.textContent=v.subject+' · '+v.topic;const small=document.createElement('small');small.textContent=v.date?'Prüfung am '+v.date:'Kein Prüfungstermin eingetragen';const del=document.createElement('button');del.className='soft';del.textContent='Entfernen';del.onclick=()=>{oralExams.splice(i,1);save('rp_oral_exams_v1',oralExams);renderOral()};card.append(b,small,del);ex.append(card)})}}
+$('rpOralCreate')?.addEventListener('click',()=>{const topic=$('rpOralTopic').value.trim();if(!topic){$('rpOralTopic').focus();return}oralExams.unshift({subject:$('rpOralSubject').value,topic,date:$('rpOralDate').value});save('rp_oral_exams_v1',oralExams);$('rpOralTopic').value='';renderOral()});
+$('rpOralAddQuestion')?.addEventListener('click',()=>{const q=$('rpOralQuestion').value.trim();if(!q)return;oralQs.unshift(q);save('rp_oral_questions_v1',oralQs);$('rpOralQuestion').value='';renderOral()});
+$('rpOralAI')?.addEventListener('click',()=>{const subject=$('rpOralSubject').value,topic=$('rpOralTopic').value.trim()||'mein Prüfungsthema',questions=oralQs.slice(0,12).join('\n- ');const prompt=`Du bist mein freundlicher Prüfungstrainer für die mündliche Prüfung in Klasse 8. Fach: ${subject}. Thema: ${topic}. Stelle mir immer nur EINE Frage auf einmal. Warte auf meine Antwort, gib verständliches Feedback, erkläre Wissenslücken und stelle anschließend eine passende nächste Frage. Bewerte am Ende Inhalt, Verständlichkeit und Fachbegriffe konstruktiv. Nutze diese eigenen Übungsfragen, falls vorhanden:
+- ${questions||'Erstelle passende Fragen zum Thema.'}`;window.open('https://chatgpt.com/?q='+encodeURIComponent(prompt),'_blank','noopener');$('rpOralStatus').textContent='ChatGPT wurde mit deinem Prüfungsauftrag geöffnet.'});renderOral();
+})();
+</script>
+
+
+<style id="royalpulse-smart-overview-v2">
+#rpSmartOverview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 4px}
+#rpSmartOverview .rpSmartCard{min-width:0;padding:13px 14px;border:1px solid var(--line,#355b60);border-radius:15px;background:linear-gradient(145deg,var(--panel2,#102b31),var(--panel,#0b2026));color:var(--white,#f3fbfa)}
+#rpSmartOverview .rpSmartCard small{display:block;color:var(--muted,#a9c1bd);font-size:.72rem;font-weight:800;letter-spacing:.045em;text-transform:uppercase}
+#rpSmartOverview .rpSmartCard b{display:block;margin:5px 0 3px;color:var(--mint,#72e0bd);font-size:1.35rem;line-height:1.2;overflow-wrap:anywhere}
+#rpSmartOverview .rpSmartCard span{display:block;color:var(--muted,#a9c1bd);font-size:.78rem;line-height:1.35}
+#rpSmartOverview .rpSmartCard button{margin-top:8px;padding:6px 9px;border-radius:9px;font-size:.76rem}
+#rpSmartOverview .rpSmartCard.alert b{color:#ffc477}
+#rpSmartOverview .rpSmartCard.good b{color:#72e0bd}
+@media(max-width:700px){#rpSmartOverview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){#rpSmartOverview .rpSmartCard{padding:10px}#rpSmartOverview .rpSmartCard b{font-size:1.15rem}}
+</style>
+<script id="royalpulse-smart-overview-engine-v2">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key)||'null')??fallback}catch{return fallback}};
+const dateKey=d=>{const x=new Date(d);return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function ensure(){const today=$('rpSchoolToday');if(!today||$('rpSmartOverview'))return;const box=document.createElement('div');box.id='rpSmartOverview';box.setAttribute('aria-label','Dein aktueller Lernüberblick');today.insertAdjacentElement('afterend',box)}
+function render(){ensure();const box=$('rpSmartOverview');if(!box)return;
+ const now=new Date(),today=dateKey(now);
+ const tasks=(read('royalpulse_learning_extras_v1',{tasks:[]}).tasks||[]).filter(x=>!x.done);
+ const overdue=tasks.filter(x=>x.date&&x.date<today).length;
+ const dueToday=tasks.filter(x=>x.date===today).length;
+ const exams=(read('royalpulse_learning_v1',{exams:[]}).exams||[]).filter(x=>x.date>=today).sort((a,b)=>a.date.localeCompare(b.date));
+ const plans=(read('royalpulse_learning_x_v1',{plans:[]}).plans||[]);
+ const monday=new Date(now);monday.setHours(0,0,0,0);monday.setDate(monday.getDate()-((monday.getDay()+6)%7));
+ const sunday=new Date(monday);sunday.setDate(sunday.getDate()+7);
+ const weekPlans=plans.filter(x=>{const d=new Date(x.date+'T12:00:00');return d>=monday&&d<sunday});
+ const finished=weekPlans.filter(x=>x.done).length;
+ const nextExam=exams[0],nextPlan=plans.filter(x=>!x.done&&x.date>=today).sort((a,b)=>a.date.localeCompare(b.date))[0];
+ const examDays=nextExam?Math.round((new Date(nextExam.date+'T12:00:00')-new Date(today+'T12:00:00'))/86400000):null;
+ const fmt=d=>d?new Intl.DateTimeFormat('de-DE',{day:'2-digit',month:'2-digit'}).format(new Date(d+'T12:00:00')):'—';
+ box.innerHTML=`
+ <div class="rpSmartCard ${overdue?'alert':'good'}"><small>Offene Aufgaben</small><b>${tasks.length}</b><span>${overdue?overdue+' überfällig':dueToday?dueToday+' heute fällig':'Keine überfälligen Aufgaben'}</span><button class="soft" type="button" data-learn-go="4">Aufgaben öffnen</button></div>
+ <div class="rpSmartCard"><small>Nächste Klassenarbeit</small><b>${nextExam?examDays===0?'Heute':examDays+' Tage':'—'}</b><span>${nextExam?esc(nextExam.subject)+' · '+fmt(nextExam.date):'Noch kein Termin eingetragen'}</span><button class="soft" type="button" data-learn-go="3">Termine ansehen</button></div>
+ <div class="rpSmartCard"><small>Nächster Lerntermin</small><b>${nextPlan?fmt(nextPlan.date):'—'}</b><span>${nextPlan?esc(nextPlan.subject)+' · '+esc(nextPlan.text):'Noch nichts geplant'}</span><button class="soft" type="button" data-learn-go="12">Lernplan öffnen</button></div>
+ <div class="rpSmartCard ${weekPlans.length&&finished===weekPlans.length?'good':''}"><small>Diese Lernwoche</small><b>${finished}/${weekPlans.length}</b><span>${weekPlans.length?'Lerntermine erledigt':'Noch keine Lerntermine'}</span><button class="soft" type="button" data-learn-go="12">Woche planen</button></div>`;
+ box.querySelectorAll('[data-learn-go]').forEach(b=>b.addEventListener('click',()=>{const t=document.querySelector(`#rpLearningNav [data-learn-section="${b.dataset.learnGo}"]`);if(t){t.click();t.scrollIntoView({behavior:'smooth',block:'nearest'})}}));
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render);else render();
+// Refresh the overview after edits made by the existing learning tools.
+let last='';setInterval(()=>{const signature=['royalpulse_learning_v1','royalpulse_learning_extras_v1','royalpulse_learning_x_v1'].map(k=>localStorage.getItem(k)||'').join('|');if(signature!==last){last=signature;render()}},1200);
+window.addEventListener('storage',render);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
+})();
+</script>
+
+
+<style id="royalpulse-unified-dark-boxes-white-text">
+/* Einheitliches RoyalPulse-Design: Karten und Kästen dunkel, gesamte Schrift hell. */
+:root{color-scheme:dark}
+.tabpage .panel,.tabpage .card,.tabpage [class*="Card"],.tabpage [class*="card"],
+.tabpage [class*="Tile"],.tabpage [class*="tile"],.tabpage [class*="Item"],.tabpage [class*="item"],
+.tabpage [class*="Stats"]>div,.tabpage [class*="Metric"]>div,
+#rpSmartOverview .rpSmartCard,#tab-learning .rpLearnStats>div,
+#tab-learning .rpSchoolToday,#tab-learning .rpSchoolQuick button,
+#tab-learning .rpSchoolHint,#tab-learning .rpOralPractice,#tab-learning .rpOralExam,
+#tab-learning .rpPhotoCard,#tab-learning .rpVocabCard,
+#tab-games .panel,.rpTaskItem,.rpXItem,.rpXMetrics>div,.rpFlashcard {
+ background:linear-gradient(145deg,#17363d,#0c252c)!important;
+ color:#fff!important;border-color:#385d63!important;
+ box-shadow:0 7px 20px #0003!important;
+}
+.tabpage .panel *, .tabpage .card *, .tabpage [class*="Card"] *,
+.tabpage [class*="card"] *,.tabpage [class*="Tile"] *,
+.tabpage [class*="tile"] *,.tabpage [class*="Item"] *,
+.tabpage [class*="item"] *,#rpSmartOverview .rpSmartCard *,
+#tab-learning .rpSchoolToday *,#tab-learning .rpSchoolQuick button *,
+#tab-learning .rpSchoolHint *,#tab-learning .rpOralPractice *,
+#tab-learning .rpOralExam *,#tab-learning .rpPhotoCard *,
+#tab-games .panel * {color:#fff!important}
+.tabpage input:not([type=checkbox]):not([type=radio]),.tabpage select,.tabpage textarea,
+#tab-learning input:not([type=checkbox]):not([type=radio]),#tab-learning select,#tab-learning textarea,
+.rpExtraForm input,.rpExtraForm select,.rpExtraForm textarea,
+.rpXForm input,.rpXForm select,.rpXForm textarea {
+ background:#0a2026!important;color:#fff!important;border:1px solid #42676b!important;
+}
+.tabpage input::placeholder,.tabpage textarea::placeholder,#tab-learning input::placeholder,
+#tab-learning textarea::placeholder{color:#c3d2d2!important;opacity:1}
+.tabpage label,.tabpage p,.tabpage small,.tabpage span,.tabpage li,
+#tab-learning label,#tab-learning p,#tab-learning small,#tab-learning span,
+#tab-games p,#tab-games small{color:#fff}
+.tabpage .muted,.tabpage [class*="muted"],#tab-learning .muted{color:#d0dddd!important}
+/* Auch ältere helle Schulmanager-Karten und Quick-Buttons überschreiben. */
+#tab-learning>.panel,#tab-learning .rpLearnStats>div,
+#tab-learning .rpSchoolQuick button,#tab-learning .rpPhotoCard,
+#tab-learning .rpOralExam,#tab-learning .rpOralPractice,
+#tab-learning .rpSchoolHint{background:#123039!important;color:#fff!important;border-color:#42676b!important}
+#tab-learning .rpSchoolQuick button strong,#tab-learning .rpSchoolHint b{color:#fff!important}
+</style>
+
+
+<style id="royalpulse-universal-dark-white-final">
+/* Einheitliches RoyalPulse-Design: dunkle Kästen und weiße Schrift in ALLEN Bereichen. */
+:root{--white:#ffffff}
+.panel,.card,[class*="Card"],[class*="card"],[class*="Tile"],[class*="tile"],
+[class*="Item"],[class*="item"],[class*="Box"],[class*="box"],
+.mini-card,.task,.day,.goalcard,.achievement,.stat,.reward-card,
+.dailyGoalCard,.ultraPanel,.royal-trophy,.rpGameTile,.rpMemoryCard,
+.rpQuizOption,.journalEntry,.sundayChoices,.holiday-item,.legend-history,
+#rpGamesNav,#rpLearningNav,.calendar-grid button,.heatcell {
+  background:linear-gradient(145deg,#17363d,#0b2229)!important;
+  color:#fff!important;
+  border-color:#42676b!important;
+}
+.panel *, .card *, [class*="Card"] *, [class*="card"] *,
+[class*="Tile"] *, [class*="tile"] *, [class*="Item"] *,
+[class*="item"] *, [class*="Box"] *, [class*="box"] *,
+.mini-card *, .task *, .day *, .goalcard *, .achievement *,
+.stat *, .reward-card *, .dailyGoalCard *, .ultraPanel *,
+.royal-trophy *, .rpGameTile *, .rpMemoryCard,
+.rpQuizOption, .journalEntry *, .sundayChoices *,
+.holiday-item *, .calendar-grid button *, .heatcell {
+  color:#fff!important;
+}
+input:not([type="checkbox"]):not([type="radio"]),select,textarea {
+  background:#091d23!important;color:#fff!important;border-color:#42676b!important;
+}
+input::placeholder,textarea::placeholder{color:#d5e0e0!important;opacity:1}
+.rpMemoryCard.open,.rpMemoryCard.matched,
+.calendar-grid button.complete,.heatcell.completed {
+  background:#245047!important;color:#fff!important;
+}
+button.primary,.primary{color:#fff!important}
+</style>
+
+
+<style id="royalpulse-all-boxes-dark-final">
+/* Einheitliches RoyalPulse-Design: sämtliche Karten und Kästen dunkel, Schrift weiß. */
+:root{color-scheme:dark}
+body,
+[class*="card" i],[class*="panel" i],[class*="tile" i],[class*="box" i],
+[class*="widget" i],[class*="container" i],[class*="section" i],
+[class*="item" i],[class*="block" i],[class*="module" i],
+[class*="modal" i],[class*="dialog" i],[class*="popup" i],
+[class*="nav" i] button, .tabpage, .tabnav button,
+article, .actions button, button.soft, button.primary,
+.rpGameTile,.rpMemoryCard,.rpQuizOption,.rpAiChat,.rpAiSetup,.rpAiMessage,
+.rpCategory,.rpSchoolQuick button {
+  background:linear-gradient(145deg,#17363d,#0b2229)!important;
+  color:#fff!important;
+  border-color:#42676b!important;
+}
+[class*="card" i] *,[class*="panel" i] *,[class*="tile" i] *,
+[class*="box" i] *,[class*="widget" i] *,[class*="container" i] *,
+[class*="section" i] *,[class*="item" i] *,[class*="block" i] *,
+[class*="module" i] *,[class*="modal" i] *,[class*="dialog" i] *,
+[class*="popup" i] *,.tabpage,.tabpage *,.tabnav button,
+.rpGameTile *,.rpMemoryCard *,.rpQuizOption *,.rpAiChat *,.rpAiSetup *,.rpAiMessage * {
+  color:#fff!important;
+}
+input:not([type="checkbox"]):not([type="radio"]),select,textarea {
+  background:#091d23!important;color:#fff!important;border:1px solid #42676b!important;
+}
+input::placeholder,textarea::placeholder{color:#c6d5d5!important;opacity:1}
+/* Status- und Auswahlkästen bleiben ebenfalls dunkel; ausgewählte Elemente nur etwas heller. */
+.rpMemoryCard.open,.rpMemoryCard.matched,[aria-selected="true"],.active {
+  background:#245047!important;color:#fff!important;
+}
+</style>
+
+
+<style id="royalpulse-learning-force-dark-final">
+/* Einheitlicher Dark-Modus für den gesamten Lernbereich – überschreibt ältere helle Designregeln. */
+#tab-learning, #tab-learning * { color:#ffffff !important; }
+#tab-learning .rpInsightCard,
+#tab-learning .rpXItem, #tab-learning .rpExam, #tab-learning .rpArchive,
+#tab-learning .rpCompareCard, #tab-learning .rpXMetrics>div,
+#tab-learning .rpLearnStats>div, #tab-learning .rpSchoolToday,
+#tab-learning .rpSchoolQuick button, #tab-learning .rpSchoolHint,
+#tab-learning .rpOralPractice, #tab-learning .rpOralExam,
+#tab-learning .rpPhotoCard, #tab-learning .rpVocabCard,
+#tab-learning .rpFlashcard, #tab-learning .rpTaskItem,
+#tab-learning .rpGradeForm, #tab-learning .rpReportForm,
+#tab-learning .rpStudyForm, #tab-learning .rpTableWrap,
+#tab-learning .rpDistribution, #tab-learning .rpDistTrack,
+#tab-learning .rpXPanel, #tab-learning .panel,
+#tab-learning [class*="Card"], #tab-learning [class*="card"],
+#tab-learning [class*="Metric"], #tab-learning [class*="metric"],
+#tab-learning [class*="Item"], #tab-learning [class*="item"],
+#tab-learning [class*="Box"], #tab-learning [class*="box"] {
+  background:#102a31 !important; color:#ffffff !important;
+  border-color:#42676b !important;
+}
+#tab-learning .rpInsightCard b, #tab-learning .rpInsightCard span,
+#tab-learning h1, #tab-learning h2, #tab-learning h3,
+#tab-learning p, #tab-learning label, #tab-learning small,
+#tab-learning th, #tab-learning td, #tab-learning .tip { color:#ffffff !important; }
+#tab-learning input, #tab-learning select, #tab-learning textarea {
+  background:#071d23 !important; color:#ffffff !important;
+  border-color:#42676b !important;
+}
+#tab-learning input::placeholder, #tab-learning textarea::placeholder { color:#d5e2e4 !important; opacity:1 !important; }
+</style>
+
+<style id="rp-exam-simulator-style">
+#rpExamSimulator{margin:16px 0;background:#102a31!important;border:1px solid #2b5057!important;color:#fff!important}
+#rpExamSimulator *{color:#fff}
+#rpExamSimulator .kicker{color:#7af0c5!important}
+.rpExamSimForm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.rpExamSimForm label,.rpSimAnswerLabel{display:grid;gap:6px;font-weight:750;font-size:.9rem}
+#rpExamSimulator input,#rpExamSimulator select,#rpExamSimulator textarea{width:100%;min-width:0;background:#091d23!important;color:#fff!important;border:1px solid #42676b!important;border-radius:11px;padding:11px}
+#rpExamSimulator input::placeholder,#rpExamSimulator textarea::placeholder{color:#c6d5d5!important}
+.rpSimStage,.rpSimResult{margin-top:16px;padding:16px;border:1px solid #42676b;border-radius:16px;background:#0a2026}
+.rpSimTop{display:flex;justify-content:space-between;gap:10px;font-weight:850;color:#7af0c5!important}
+#rpSimQuestion{font-size:1.2rem;line-height:1.45;margin:16px 0}
+#rpSimAnswer{margin-top:6px;resize:vertical}
+#rpSimHint{background:#1e4249;border:1px solid #3b6268}
+.rpSimResult strong{color:#7af0c5!important}
+@media(max-width:700px){.rpExamSimForm{grid-template-columns:1fr}}
+</style>
+<script id="rp-exam-simulator-script">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);const ids=['rpSimSubject','rpSimTopic','rpSimType','rpSimStart','rpSimReset','rpSimStage','rpSimProgress','rpSimClock','rpSimBar','rpSimQuestion','rpSimAnswer','rpSimHint','rpSimNext','rpSimFeedback','rpSimResult'];if(ids.some(id=>!$(id)))return;
+let questions=[],index=0,seconds=0,timer=null,answers=[];
+const templates=[t=>`Erkläre die wichtigsten Grundlagen von „${t}“ in deinen eigenen Worten.`,t=>`Warum ist „${t}“ wichtig? Nenne mindestens zwei Gründe.`,t=>`Kannst du ein konkretes Beispiel zu „${t}“ geben und es erklären?`,t=>`Welche typischen Fehler oder Missverständnisse gibt es bei „${t}“?`,t=>`Fasse „${t}“ zum Schluss kurz zusammen.`,t=>`Wie hängt „${t}“ mit einem anderen Thema aus dem Unterricht zusammen?`,t=>`Stell dir vor, jemand kennt „${t}“ noch nicht: Wie würdest du es verständlich erklären?`];
+function stop(){if(timer){clearInterval(timer);timer=null}}
+function clock(){const m=String(Math.floor(seconds/60)).padStart(2,'0'),s=String(seconds%60).padStart(2,'0');$('rpSimClock').textContent=m+':'+s}
+function show(){const q=questions[index];$('rpSimProgress').textContent=`Frage ${index+1} von ${questions.length}`;$('rpSimBar').style.width=((index+1)/questions.length*100)+'%';$('rpSimQuestion').textContent=q;$('rpSimAnswer').value=answers[index]||'';$('rpSimFeedback').textContent='Antworte möglichst klar. Nutze Fachbegriffe und nenne ein Beispiel.';$('rpSimNext').textContent=index===questions.length-1?'Prüfung beenden ✓':'Nächste Frage →';}
+function start(){const topic=$('rpSimTopic').value.trim();if(!topic){$('rpSimTopic').focus();$('rpSimFeedback').textContent='Bitte gib zuerst ein Thema ein.';$('rpSimStage').hidden=false;return}stop();const subject=$('rpSimSubject').value,type=$('rpSimType').value;const prefix=type==='presentation'?'Stelle in deinem Vortrag dar: ':type==='explain'?'Erkläre verständlich: ':'';questions=templates.slice(0,5).map((f,i)=>i===0&&prefix?prefix+topic+'. '+f(topic):f(topic));questions[0]=`${subject}: ${questions[0]}`;index=0;seconds=0;answers=[];clock();$('rpSimResult').hidden=true;$('rpSimStage').hidden=false;show();timer=setInterval(()=>{seconds++;clock()},1000)}
+function finish(){answers[index]=$('rpSimAnswer').value.trim();stop();$('rpSimStage').hidden=true;const filled=answers.filter(a=>a&&a.length>0).length;$('rpSimResult').hidden=false;$('rpSimResult').innerHTML=`<strong>Prüfung abgeschlossen!</strong><p>Du hast ${filled} von ${questions.length} Antworten notiert.</p><p>⏱️ Übungszeit: ${$('rpSimClock').textContent}</p><p>Bewerte dich selbst: Konntest du frei erklären? Hast du Fachbegriffe und Beispiele verwendet?</p><label>Wie sicher hast du dich gefühlt?<select id="rpSimSelfRate"><option>Sehr sicher</option><option>Meistens sicher</option><option>Teilweise sicher</option><option>Ich muss noch üben</option></select></label><p class="tip">Deine Antworten werden nicht automatisch benotet. Nutze deine Selbsteinschätzung, um gezielt weiterzulernen.</p><button class="primary" type="button" id="rpSimAgain">Neue Prüfung starten</button>`;$('rpSimAgain').addEventListener('click',start)}
+$('rpSimStart').addEventListener('click',start);$('rpSimReset').addEventListener('click',()=>{stop();$('rpSimStage').hidden=true;$('rpSimResult').hidden=true;$('rpSimAnswer').value='';seconds=0;clock()});$('rpSimHint').addEventListener('click',()=>{$('rpSimFeedback').textContent='Antwort-Tipp: Beginne mit einer kurzen Definition, erkläre dann die wichtigsten Punkte und schließe mit einem passenden Beispiel.'});$('rpSimNext').addEventListener('click',()=>{answers[index]=$('rpSimAnswer').value.trim();if(index<questions.length-1){index++;show()}else finish()});
+})();
+</script>
+
+
+<style id="royalpulse-arcade-quality-boost">
+/* RoyalPulse Arcade – visuelle Qualitätsverbesserung */
+#tab-games {
+  --arcade-glow: color-mix(in srgb, var(--mint, #55d6b0) 38%, transparent);
+}
+#tab-games > .panel:first-child {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 92% 0%, color-mix(in srgb, var(--mint, #55d6b0) 20%, transparent), transparent 38%),
+    linear-gradient(145deg, #102d35, #091b23 72%) !important;
+  border: 1px solid #47777a !important;
+  box-shadow: 0 18px 48px #0005, inset 0 1px #ffffff12 !important;
+  padding: clamp(20px, 4vw, 34px) !important;
+}
+#tab-games > .panel:first-child:after {
+  content: "ROYAL ARCADE";
+  position: absolute;
+  right: -24px;
+  top: 22px;
+  transform: rotate(35deg);
+  padding: 7px 38px;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .18em;
+  color: #eafff8;
+  background: linear-gradient(90deg, #1d766b, #24564f);
+  border: 1px solid #70c9ad66;
+  box-shadow: 0 4px 18px #0004;
+  z-index: -0;
+}
+#tab-games .kicker { letter-spacing: .19em; font-weight: 900; color: #8be6c7 !important; }
+#tab-games .rpGameGrid { gap: 16px; margin-top: 22px; }
+#tab-games .rpGameTile {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 21px !important;
+  border-radius: 20px !important;
+  background:
+    radial-gradient(circle at 100% 0%, #54d6b01b, transparent 42%),
+    linear-gradient(145deg, #17363d, #0b2229) !important;
+  border: 1px solid #42676b !important;
+  box-shadow: 0 10px 24px #0003, inset 0 1px #ffffff0b !important;
+  transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease !important;
+}
+#tab-games .rpGameTile:hover {
+  transform: translateY(-5px) scale(1.012) !important;
+  border-color: #75cdb4 !important;
+  box-shadow: 0 18px 34px #0005, 0 0 0 1px #75cdb422 !important;
+}
+#tab-games .rpGameTile b {
+  font-size: 1.17rem;
+  letter-spacing: -.025em;
+  margin-bottom: 9px;
+}
+#tab-games .rpGameTile p {
+  flex: 1;
+  min-height: 0 !important;
+  line-height: 1.55;
+  color: #d3e4e2 !important;
+}
+#tab-games .rpGameTile button {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+  border-radius: 13px !important;
+  background: linear-gradient(110deg, #71dfbd, #42b99d) !important;
+  color: #06231f !important;
+  border: 1px solid #8cebd0 !important;
+  font-weight: 900 !important;
+  box-shadow: 0 6px 16px #36b9972b !important;
+}
+#tab-games .rpGameTile button:hover {
+  filter: brightness(1.08) !important;
+  transform: translateY(-2px) !important;
+}
+#rpGamesNav {
+  gap: 8px !important;
+  padding: 10px !important;
+  border-radius: 16px !important;
+  border: 1px solid #42676b !important;
+  background: #0b2229ee !important;
+  backdrop-filter: blur(16px);
+}
+#rpGamesNav button {
+  border-radius: 12px !important;
+  padding: 10px 15px !important;
+  font-weight: 800 !important;
+}
+#rpGamesNav button.active {
+  background: linear-gradient(110deg, #71dfbd, #42b99d) !important;
+  color: #06231f !important;
+  border-color: #8cebd0 !important;
+  box-shadow: 0 4px 15px #36b99730 !important;
+}
+#tab-games .panel:not(:first-child) {
+  border-radius: 20px !important;
+  padding: clamp(16px, 3vw, 26px) !important;
+}
+#tab-games .sectionhead {
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #42676b;
+  margin-bottom: 15px;
+}
+#tab-games .rpGameStatus {
+  padding: 12px 15px;
+  border-radius: 13px;
+  background: #102f35 !important;
+  border: 1px solid #42676b !important;
+  color: #a4f0d7 !important;
+  font-weight: 800;
+  text-align: center;
+}
+#tab-games .rpMemoryGrid { gap: 11px; max-width: 540px; }
+#tab-games .rpMemoryCard {
+  min-height: clamp(68px, 11vw, 94px);
+  border-radius: 17px !important;
+  background: linear-gradient(145deg, #21464c, #102c34) !important;
+  border: 1px solid #588087 !important;
+  color: #f5fffd !important;
+  box-shadow: 0 6px 14px #0003, inset 0 1px #ffffff10 !important;
+  cursor: pointer;
+}
+#tab-games .rpMemoryCard:not(:disabled):hover {
+  transform: translateY(-3px) scale(1.025);
+  border-color: #85e2c5 !important;
+}
+#tab-games .rpMemoryCard.open,
+#tab-games .rpMemoryCard.matched {
+  background: linear-gradient(145deg, #287565, #174d46) !important;
+  border-color: #85e2c5 !important;
+  color: #fff !important;
+}
+#tab-games canvas {
+  display: block;
+  max-width: 100%;
+  border-radius: 18px !important;
+  border: 1px solid #548087 !important;
+  box-shadow: 0 16px 38px #0006, 0 0 0 4px #ffffff08 !important;
+  background: #07151e;
+  touch-action: none;
+}
+#tab-games #rp2048Grid {
+  padding: 10px !important;
+  gap: 9px !important;
+  border: 1px solid #54777b;
+  box-shadow: inset 0 2px 12px #0004, 0 12px 28px #0004;
+}
+#tab-games #rp2048Grid > div {
+  border-radius: 13px !important;
+  box-shadow: inset 0 1px #ffffff2a, 0 3px 8px #0002;
+  transition: transform .12s ease, filter .12s ease;
+}
+#tab-games input {
+  width: 100%;
+  max-width: 520px;
+  min-height: 46px;
+  border-radius: 12px !important;
+  padding: 12px 14px !important;
+}
+#tab-games button {
+  min-height: 42px;
+  cursor: pointer;
+}
+#tab-games button:focus-visible,
+#tab-games input:focus-visible,
+#tab-games select:focus-visible {
+  outline: 3px solid #8cebd0 !important;
+  outline-offset: 3px !important;
+}
+#tab-games .actions { gap: 10px; }
+#tab-games .tip {
+  border-left: 3px solid #63c9aa;
+  padding: 9px 13px;
+  background: #102a31;
+  border-radius: 0 10px 10px 0;
+  color: #d3e4e2 !important;
+}
+@media (max-width: 600px) {
+  #tab-games .rpGameGrid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  #tab-games .rpGameTile { min-height: 185px; padding: 14px !important; border-radius: 16px !important; }
+  #tab-games .rpGameTile b { font-size: 1rem; }
+  #tab-games .rpGameTile p { font-size: .82rem; }
+  #rpGamesNav { position: sticky; top: 6px; }
+  #rpGamesNav button { padding: 9px 11px !important; font-size: 12px; }
+}
+@media (max-width: 380px) {
+  #tab-games .rpGameGrid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #tab-games *, #rpGamesNav * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+
+</body></html><style id="rp-category-nav-visibility-fix">
+/* In LERNEN darf ausschließlich die Lern-Navigationsleiste sichtbar sein. */
+#rpLearningNav[hidden], main > .tabnav[hidden]{display:none!important}
+#rpLearningNav:not([hidden]), main > .tabnav:not([hidden]){display:flex}
+</style>
+<script id="rp-category-nav-visibility-fix-script">
+(()=>{
+ const train=document.getElementById('rpCategoryTrain'),learn=document.getElementById('rpCategoryLearn'),main=document.querySelector('main');
+ const trainNav=main?.querySelector(':scope > .tabnav:not(#rpLearningNav)');
+ const learnNav=document.getElementById('rpLearningNav');
+ if(!train||!learn||!trainNav||!learnNav)return;
+ function sync(isLearn){
+   trainNav.hidden=!!isLearn; trainNav.style.display=isLearn?'none':'';
+   learnNav.hidden=!isLearn; learnNav.style.display=isLearn?'flex':'none';
+ }
+ train.addEventListener('click',()=>sync(false));
+ learn.addEventListener('click',()=>sync(true));
+ // Startzustand passend zur aktuell markierten Hauptkategorie.
+ sync(learn.classList.contains('active'));
+})();
+</script>
+
+<style id="royalpulse-ai-center-styles">
+.rpAiCenter{border:1px solid rgba(94,235,190,.45);background:linear-gradient(145deg,rgba(13,50,53,.98),rgba(12,28,47,.98))}.rpAiTop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.rpAiBadge{font-size:.78rem;border:1px solid var(--mint);color:var(--mint);padding:7px 11px;border-radius:99px;white-space:nowrap}.rpAiQuick{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.rpAiChat{height:310px;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:13px;border:1px solid var(--line);border-radius:16px;background:rgba(3,17,25,.75)}.rpAiMessage{max-width:88%;padding:11px 13px;border-radius:14px;overflow-wrap:anywhere}.rpAiMessage p{margin:5px 0 0;white-space:normal;line-height:1.5}.rpAiMessage.assistant{align-self:flex-start;background:#173d3a;border:1px solid rgba(94,235,190,.22)}.rpAiMessage.user{align-self:flex-end;background:#263b60;border:1px solid rgba(130,170,255,.25)}.rpAiMessage b{font-size:.8rem;color:var(--mint)}.rpAiMessage.user b{color:#c4d6ff}.rpAiComposer{display:grid;gap:9px;margin-top:13px}.rpAiComposer label{font-weight:750}.rpAiComposer select,.rpAiComposer textarea,.rpAiSetup input{width:100%;background:#0a2026;color:var(--white);border:1px solid #42676b;border-radius:12px;padding:12px;font:inherit}.rpAiActions{display:flex;gap:8px;flex-wrap:wrap}.rpAiSetup{margin-top:15px;padding:12px;border:1px solid var(--line);border-radius:13px}.rpAiSetup summary{cursor:pointer;font-weight:800}.rpAiSetup label{display:grid;gap:7px;margin:10px 0}.rpAiSetup button{margin-top:8px}@media(max-width:600px){.rpAiChat{height:270px}.rpAiMessage{max-width:96%}.rpAiActions>*{flex:1 1 100%}}
+</style>
+
+<style id="royalpulse-games-styles">
+#rpCategoryGames{background:linear-gradient(130deg,#26365b,#342653);border-color:#8f82df}
+#rpCategoryGames.active{border:2px solid #b8a8ff;background:linear-gradient(130deg,#343d78,#4b3470);box-shadow:0 8px 26px #0003}
+#rpGamesNav{display:flex;gap:7px;overflow-x:auto;padding:9px;margin:10px 0 18px;border:1px solid #d9e3ed;border-radius:12px;background:#f5f8fc}
+#rpGamesNav button{white-space:nowrap;background:transparent;color:#29445f;border:1px solid transparent;border-radius:8px;padding:9px 13px;font-size:13px}
+#rpGamesNav button.active{background:#eee9ff;color:#49368c;border-color:#d8cdfd}
+#tab-games{scroll-margin-top:20px}#tab-games .panel{background:#fff;color:#20364d;border:1px solid #d9e3ed;border-radius:13px;box-shadow:0 2px 9px #0000000c;margin-bottom:14px}
+#tab-games .tip{color:#60748a}#tab-games input{background:#f7f9fc;color:#20364d;border:1px solid #cbd7e4;border-radius:9px;padding:10px;font:inherit;max-width:100%}
+#tab-games .soft{background:#eef2f8;color:#29445f;border-color:#d5dfeb}#tab-games .primary{background:#e8e1ff;color:#3e2d79;border-color:#d4c8ff}
+.rpGameGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.rpGameTile{padding:16px;border:1px solid #d9e3ed;border-radius:12px;background:#f8faff}.rpGameTile b{display:block;font-size:1.05rem;margin-bottom:5px}.rpGameTile p{color:#60748a;font-size:.88rem;min-height:42px}.rpMemoryGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:480px;margin:15px auto}.rpMemoryCard{min-height:66px;background:#eee9ff!important;color:#49368c!important;border:1px solid #d8cdfd!important;border-radius:12px;font-size:1.5rem;padding:8px}.rpMemoryCard.open,.rpMemoryCard.matched{background:#e5f6ed!important;color:#17633d!important}.rpQuizOption{display:block;width:100%;text-align:left;margin:8px 0;background:#f2f5fa!important;color:#29445f!important;border:1px solid #d5dfeb!important}.rpGameStatus{font-weight:750;color:#49368c;margin-top:12px;min-height:24px}
+</style>
+<script id="royalpulse-games-category">
+(()=>{'use strict';
+const main=document.querySelector('main'),train=document.getElementById('rpCategoryTrain'),learn=document.getElementById('rpCategoryLearn'),trainNav=main?.querySelector(':scope > .tabnav:not(#rpLearningNav)'),learnNav=document.getElementById('rpLearningNav');
+if(!main||!train||!learn||!trainNav||!learnNav)return;
+// Add the third top-level category without changing the existing Training or Learning areas.
+let gamesBtn=document.getElementById('rpCategoryGames');
+if(!gamesBtn){gamesBtn=document.createElement('button');gamesBtn.type='button';gamesBtn.className='rpCategory';gamesBtn.id='rpCategoryGames';gamesBtn.setAttribute('aria-pressed','false');gamesBtn.innerHTML='<span class="rpCategoryIcon">🎮</span><span><b>SPIELEN</b><small>Minispiele · Quiz · Denkspiele</small></span><span class="rpCategoryArrow">→</span>';document.querySelector('.rpCategorySwitch')?.appendChild(gamesBtn);}
+let gamesNav=document.getElementById('rpGamesNav');if(!gamesNav){gamesNav=document.createElement('nav');gamesNav.id='rpGamesNav';gamesNav.setAttribute('aria-label','Spiele – Unterbereiche');gamesNav.hidden=true;gamesNav.innerHTML='<button class="active" data-game-tab="home">🎮 Spielübersicht</button><button data-game-tab="memory">🧠 Memory</button><button data-game-tab="quiz">❓ Wissensquiz</button><button data-game-tab="word">🔤 Wortmix</button><button data-game-tab="snake">🐍 Snake</button><button data-game-tab="pong">🏓 Pong</button><button data-game-tab="2048">🔢 2048</button>';learnNav.insertAdjacentElement('afterend',gamesNav);}
+let page=document.getElementById('tab-games');if(!page){page=document.createElement('section');page.className='tabpage';page.id='tab-games';page.hidden=true;main.appendChild(page);}
+page.innerHTML=`<section class="panel"><div class="kicker" style="color:#6652a8">ROYALPULSE ARCADE</div><h2>🎮 Willkommen im Spielebereich</h2><p>Eine kleine Pause mit Denkspielen, Memory und Quiz. Deine Spielstände bleiben auf diesem Gerät gespeichert.</p><div class="rpGameGrid"><div class="rpGameTile"><b>🧠 Memory</b><p>Finde alle passenden Kartenpaare und trainiere dein Gedächtnis.</p><button class="primary" data-open-game="memory">Memory spielen</button></div><div class="rpGameTile"><b>❓ Wissensquiz</b><p>Beantworte kurze Fragen aus verschiedenen Wissensgebieten.</p><button class="primary" data-open-game="quiz">Quiz starten</button></div><div class="rpGameTile"><b>🔤 Wortmix</b><p>Bringe die Buchstaben in die richtige Reihenfolge.</p><button class="primary" data-open-game="word">Wortmix spielen</button></div><div class="rpGameTile"><b>🐍 Snake</b><p>Steuere die Schlange, sammle Punkte und vermeide Zusammenstöße.</p><button class="primary" data-open-game="snake">Snake spielen</button></div><div class="rpGameTile"><b>🏓 Pong</b><p>Halte den Ball im Spiel und sammle Punkte gegen den Computer.</p><button class="primary" data-open-game="pong">Pong spielen</button></div><div class="rpGameTile"><b>🔢 2048</b><p>Kombiniere gleiche Zahlen und erreiche möglichst hohe Werte.</p><button class="primary" data-open-game="2048">2048 spielen</button></div></div><p class="tip">Spiele sind freiwillig und als kurze Pause gedacht – ohne Ranglisten oder Zeitdruck.</p></section>
+<section class="panel" id="rpGameMemory" hidden><div class="sectionhead"><h2>🧠 Memory</h2><button class="soft small" data-game-tab="home">← Übersicht</button></div><p>Finde die sechs passenden Paare.</p><div class="rpMemoryGrid" id="rpMemoryGrid"></div><p class="rpGameStatus" id="rpMemoryStatus" aria-live="polite">Tippe zwei Karten an.</p><button class="soft" id="rpMemoryRestart">🔄 Neu mischen</button></section>
+<section class="panel" id="rpGameQuiz" hidden><div class="sectionhead"><h2>❓ Wissensquiz</h2><button class="soft small" data-game-tab="home">← Übersicht</button></div><div id="rpQuizArea"></div><p class="rpGameStatus" id="rpQuizStatus" aria-live="polite"></p><button class="soft" id="rpQuizRestart">🔄 Neues Quiz</button></section>
+<section class="panel" id="rpGameWord" hidden><div class="sectionhead"><h2>🔤 Wortmix</h2><button class="soft small" data-game-tab="home">← Übersicht</button></div><p id="rpWordHint">Sortiere die Buchstaben zu einem Wort.</p><h2 id="rpWordScramble" style="letter-spacing:.18em;text-align:center;color:#6652a8;font-size:2rem"></h2><label for="rpWordAnswer">Deine Lösung</label><input id="rpWordAnswer" maxlength="30" autocomplete="off" placeholder="Wort eingeben"><div class="actions"><button class="primary" id="rpWordCheck">Prüfen</button><button class="soft" id="rpWordNext">Nächstes Wort</button></div><p class="rpGameStatus" id="rpWordStatus" aria-live="polite"></p></section>
+<section class="panel" id="rpGameSnake" hidden><div class="sectionhead"><h2>🐍 Snake</h2><button class="soft small" data-game-tab="home">← Übersicht</button></div><p>Steuere mit den Pfeiltasten oder den Tasten unten.</p><canvas id="rpSnakeCanvas" width="360" height="360" style="display:block;width:min(100%,360px);height:auto;margin:12px auto;background:#101b2c;border-radius:12px;touch-action:none"></canvas><p class="rpGameStatus" id="rpSnakeStatus" aria-live="polite">Punkte: 0</p><div class="actions" style="justify-content:center"><button class="soft" data-snake-dir="up">⬆️</button></div><div class="actions" style="justify-content:center"><button class="soft" data-snake-dir="left">⬅️</button><button class="soft" data-snake-dir="down">⬇️</button><button class="soft" data-snake-dir="right">➡️</button></div><button class="primary" id="rpSnakeStart">▶ Start / Neu starten</button></section>
+<section class="panel" id="rpGamePong" hidden><div class="sectionhead"><h2>🏓 Pong</h2><button class="soft small" data-game-tab="home">← Übersicht</button></div><p>Bewege deinen Schläger mit ↑ und ↓ oder den Knöpfen.</p><canvas id="rpPongCanvas" width="480" height="300" style="display:block;width:min(100%,480px);height:auto;margin:12px auto;background:#101b2c;border-radius:12px;touch-action:none"></canvas><p class="rpGameStatus" id="rpPongStatus" aria-live="polite">Du 0 : 0 Computer</p><div class="actions" style="justify-content:center"><button class="soft" data-pong-move="up">⬆️</button><button class="soft" data-pong-move="down">⬇️</button><button class="primary" id="rpPongStart">▶ Start / Neu starten</button></div></section>
+<section class="panel" id="rpGame2048" hidden><div class="sectionhead"><h2>🔢 2048</h2><button class="soft small" data-game-tab="home">← Übersicht</button></div><p>Schiebe die Kacheln mit den Pfeiltasten oder den Knöpfen. Gleiche Zahlen verschmelzen.</p><h3 id="rp2048Score">Punkte: 0</h3><div id="rp2048Grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:360px;margin:12px auto;padding:9px;background:#aeb8c8;border-radius:12px;touch-action:none"></div><div class="actions" style="justify-content:center"><button class="soft" data-2048-dir="up">⬆️</button></div><div class="actions" style="justify-content:center"><button class="soft" data-2048-dir="left">⬅️</button><button class="soft" data-2048-dir="down">⬇️</button><button class="soft" data-2048-dir="right">➡️</button></div><button class="primary" id="rp2048Restart">🔄 Neues Spiel</button><p class="rpGameStatus" id="rp2048Status" aria-live="polite"></p></section>`;
+function category(which){const isTrain=which==='train',isLearn=which==='learn',isGames=which==='games';train.classList.toggle('active',isTrain);learn.classList.toggle('active',isLearn);gamesBtn.classList.toggle('active',isGames);train.setAttribute('aria-pressed',String(isTrain));learn.setAttribute('aria-pressed',String(isLearn));gamesBtn.setAttribute('aria-pressed',String(isGames));trainNav.hidden=!isTrain;trainNav.style.display=isTrain?'':'none';learnNav.hidden=!isLearn;learnNav.style.display=isLearn?'flex':'none';gamesNav.hidden=!isGames;gamesNav.style.display=isGames?'flex':'none';page.hidden=!isGames;if(isTrain){if(typeof selectTab==='function')selectTab('overview');}else if(isLearn){if(typeof selectTab==='function')selectTab('learning');document.getElementById('tab-learning').hidden=false;}else{document.querySelectorAll('.tabpage[id^="tab-"]').forEach(x=>x.hidden=x!==page);showGame('home');}window.scrollTo({top:0,behavior:'smooth'});}
+train.addEventListener('click',()=>category('train'));learn.addEventListener('click',()=>category('learn'));gamesBtn.addEventListener('click',()=>category('games'));
+function showGame(name){['home','memory','quiz','word','snake','pong','2048'].forEach(n=>{const el=n==='home'?page.querySelector(':scope > .panel'):document.getElementById('rpGame'+n[0].toUpperCase()+n.slice(1));if(el)el.hidden=n!==name;});gamesNav.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.gameTab===name));}
+gamesNav.addEventListener('click',e=>{const b=e.target.closest('[data-game-tab]');if(b)showGame(b.dataset.gameTab)});page.addEventListener('click',e=>{const b=e.target.closest('[data-open-game]');if(b)showGame(b.dataset.openGame);});
+// Memory
+const icons=['🍀','🚀','🎧','🌈','⚽','⭐'];let deck=[],opened=[],matched=0,lock=false;
+function memoryStart(){deck=[...icons,...icons].sort(()=>Math.random()-.5);opened=[];matched=0;lock=false;const grid=document.getElementById('rpMemoryGrid');grid.innerHTML='';deck.forEach((v,i)=>{const b=document.createElement('button');b.className='rpMemoryCard';b.textContent='?';b.setAttribute('aria-label','Verdeckte Karte');b.addEventListener('click',()=>{if(lock||b.classList.contains('matched')||opened.includes(i))return;b.textContent=v;b.classList.add('open');opened.push(i);if(opened.length===2){lock=true;const [a,c]=opened;if(deck[a]===deck[c]){[a,c].forEach(k=>{grid.children[k].classList.remove('open');grid.children[k].classList.add('matched');});matched++;document.getElementById('rpMemoryStatus').textContent=matched===6?'🏆 Alle Paare gefunden! Gut gemacht.':`Richtig! Noch ${6-matched} Paare.`;opened=[];lock=false;}else{document.getElementById('rpMemoryStatus').textContent='Nicht ganz – versuche es weiter!';setTimeout(()=>{[a,c].forEach(k=>{grid.children[k].textContent='?';grid.children[k].classList.remove('open');});opened=[];lock=false;},750);}}});grid.appendChild(b);});document.getElementById('rpMemoryStatus').textContent='Tippe zwei Karten an.';}
+document.getElementById('rpMemoryRestart').addEventListener('click',memoryStart);memoryStart();
+// Quiz
+const questions=[['Welcher Planet ist als Roter Planet bekannt?',['Mars','Venus','Jupiter'],0],['Wie viele Seiten hat ein Hexagon?',['5','6','8'],1],['Was ist die Hauptstadt von Frankreich?',['Rom','Paris','Madrid'],1],['Welches Organ pumpt Blut durch den Körper?',['Lunge','Herz','Magen'],1],['Wie heißt das Ergebnis einer Multiplikation?',['Summe','Differenz','Produkt'],2],['Welches Gas nehmen Pflanzen bei der Fotosynthese auf?',['Kohlenstoffdioxid','Sauerstoff','Wasserstoff'],0]];let qIndex=0,qScore=0,qSet=[];
+function quizStart(){qSet=[...questions].sort(()=>Math.random()-.5).slice(0,5);qIndex=0;qScore=0;quizRender();}
+function quizRender(){const area=document.getElementById('rpQuizArea'),status=document.getElementById('rpQuizStatus');if(qIndex>=qSet.length){area.innerHTML=`<h3>Quiz beendet!</h3><p>Du hast ${qScore} von ${qSet.length} Fragen richtig beantwortet.</p>`;status.textContent='Gut gemacht – du kannst jederzeit ein neues Quiz starten.';return;}const q=qSet[qIndex];area.innerHTML=`<p><b>Frage ${qIndex+1} von ${qSet.length}</b></p><h3>${q[0]}</h3>`;q[1].forEach((a,i)=>{const b=document.createElement('button');b.className='rpQuizOption';b.textContent=a;b.addEventListener('click',()=>{[...area.querySelectorAll('button')].forEach(x=>x.disabled=true);if(i===q[2]){qScore++;status.textContent='✅ Richtig!';}else status.textContent='Noch nicht – richtige Antwort: '+q[1][q[2]];const next=document.createElement('button');next.className='primary';next.style.marginTop='10px';next.textContent=qIndex===qSet.length-1?'Ergebnis ansehen':'Nächste Frage →';next.addEventListener('click',()=>{qIndex++;quizRender();});area.appendChild(next);});area.appendChild(b);});status.textContent='Wähle eine Antwort.';}
+document.getElementById('rpQuizRestart').addEventListener('click',quizStart);quizStart();
+// Word scramble
+const words=[['SCHULE','Lernort'],['PLANET','Himmelskörper'],['FENSTER','Hat Glas und lässt Licht herein'],['COMPUTER','Digitales Gerät'],['FREUNDSCHAFT','Miteinander verbunden sein']];let wordNow;
+function wordStart(){wordNow=words[Math.floor(Math.random()*words.length)];let a=wordNow[0].split('');do{a.sort(()=>Math.random()-.5)}while(a.join('')===wordNow[0]);document.getElementById('rpWordScramble').textContent=a.join(' ');document.getElementById('rpWordHint').textContent='Hinweis: '+wordNow[1];document.getElementById('rpWordAnswer').value='';document.getElementById('rpWordStatus').textContent='';}
+document.getElementById('rpWordCheck').addEventListener('click',()=>{const v=document.getElementById('rpWordAnswer').value.trim().toUpperCase();document.getElementById('rpWordStatus').textContent=v===wordNow[0]?'🎉 Richtig gelöst!':'Noch nicht ganz. Versuch es noch einmal.';});document.getElementById('rpWordNext').addEventListener('click',wordStart);document.getElementById('rpWordAnswer').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('rpWordCheck').click();});wordStart();
+// Snake arcade game
+const snakeCanvas=document.getElementById('rpSnakeCanvas'),snakeCtx=snakeCanvas.getContext('2d');let snake=[],snakeFood={x:8,y:8},snakeDir={x:1,y:0},snakeNext={x:1,y:0},snakeScore=0,snakeTimer=null,snakeOver=true;
+function snakeDraw(){const bg=snakeCtx.createLinearGradient(0,0,360,360);bg.addColorStop(0,'#14233a');bg.addColorStop(1,'#0b1425');snakeCtx.fillStyle=bg;snakeCtx.fillRect(0,0,360,360);snakeCtx.strokeStyle='#ffffff0a';snakeCtx.lineWidth=1;for(let i=18;i<360;i+=18){snakeCtx.beginPath();snakeCtx.moveTo(i,0);snakeCtx.lineTo(i,360);snakeCtx.stroke();snakeCtx.beginPath();snakeCtx.moveTo(0,i);snakeCtx.lineTo(360,i);snakeCtx.stroke();}snakeCtx.shadowBlur=14;snakeCtx.shadowColor='#ffcb68';snakeCtx.fillStyle='#ffcb68';snakeCtx.beginPath();snakeCtx.arc(snakeFood.x*18+9,snakeFood.y*18+9,6,0,Math.PI*2);snakeCtx.fill();snake.forEach((v,i)=>{snakeCtx.shadowColor=i?'#61d6b2':'#b8a8ff';snakeCtx.shadowBlur=i?7:14;snakeCtx.fillStyle=i?'#61d6b2':'#d2c8ff';snakeCtx.beginPath();snakeCtx.roundRect(v.x*18+1,v.y*18+1,16,16,5);snakeCtx.fill();});snakeCtx.shadowBlur=0;document.getElementById('rpSnakeStatus').textContent=`Punkte: ${snakeScore}`+(snakeOver&&snake.length?' · Spiel beendet':'');}
+function snakeStart(){clearInterval(snakeTimer);snake=[{x:10,y:10},{x:9,y:10},{x:8,y:10}];snakeDir={x:1,y:0};snakeNext={x:1,y:0};snakeScore=0;snakeOver=false;snakeFood={x:Math.floor(Math.random()*20),y:Math.floor(Math.random()*20)};snakeTimer=setInterval(()=>{snakeDir=snakeNext;const h={x:snake[0].x+snakeDir.x,y:snake[0].y+snakeDir.y};if(h.x<0||h.x>=20||h.y<0||h.y>=20||snake.some(v=>v.x===h.x&&v.y===h.y)){snakeOver=true;clearInterval(snakeTimer);snakeDraw();return;}snake.unshift(h);if(h.x===snakeFood.x&&h.y===snakeFood.y){snakeScore+=10;do{snakeFood={x:Math.floor(Math.random()*20),y:Math.floor(Math.random()*20)}}while(snake.some(v=>v.x===snakeFood.x&&v.y===snakeFood.y));}else snake.pop();snakeDraw();},125);snakeDraw();}
+function setSnake(d){if(d.x!==-snakeDir.x||d.y!==-snakeDir.y)snakeNext=d;}
+document.getElementById('rpSnakeStart').addEventListener('click',snakeStart);page.querySelectorAll('[data-snake-dir]').forEach(b=>b.addEventListener('click',()=>setSnake(({up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}})[b.dataset.snakeDir])));
+// Pong against a simple computer opponent
+const pongCanvas=document.getElementById('rpPongCanvas'),pongCtx=pongCanvas.getContext('2d');let py=120,cy=120,bx=240,by=150,bvx=3,bvy=2,pScore=0,cScore=0,pongTimer=null,pongActive=false,pongMove=0;
+function pongDraw(){const bg=pongCtx.createLinearGradient(0,0,480,300);bg.addColorStop(0,'#14233a');bg.addColorStop(1,'#0b1425');pongCtx.fillStyle=bg;pongCtx.fillRect(0,0,480,300);pongCtx.fillStyle='#ffffff08';for(let x=0;x<480;x+=40)for(let y=0;y<300;y+=40)pongCtx.fillRect(x+2,y+2,2,2);pongCtx.setLineDash([8,10]);pongCtx.strokeStyle='#9eabc966';pongCtx.lineWidth=2;pongCtx.beginPath();pongCtx.moveTo(240,0);pongCtx.lineTo(240,300);pongCtx.stroke();pongCtx.setLineDash([]);pongCtx.shadowBlur=16;pongCtx.shadowColor='#b8a8ff';pongCtx.fillStyle='#c9bcff';pongCtx.beginPath();pongCtx.roundRect(16,py,12,62,6);pongCtx.fill();pongCtx.shadowColor='#61d6b2';pongCtx.fillStyle='#61d6b2';pongCtx.beginPath();pongCtx.roundRect(452,cy,12,62,6);pongCtx.fill();pongCtx.shadowColor='#ffcb68';pongCtx.fillStyle='#ffdc8c';pongCtx.beginPath();pongCtx.arc(bx,by,8,0,Math.PI*2);pongCtx.fill();pongCtx.shadowBlur=0;pongCtx.fillStyle='#ffffff';pongCtx.font='bold 30px system-ui';pongCtx.textAlign='center';pongCtx.fillText(pScore,205,42);pongCtx.fillText(cScore,275,42);document.getElementById('rpPongStatus').textContent=`Du ${pScore} : ${cScore} Computer`+(pongActive?'':' · Start drücken');}
+function pongStart(){clearInterval(pongTimer);py=120;cy=120;bx=240;by=150;bvx=3*(Math.random()<.5?-1:1);bvy=2;pScore=0;cScore=0;pongActive=true;pongTimer=setInterval(()=>{py=Math.max(0,Math.min(238,py+pongMove*6));cy+=((by-31)-cy)*.07;bx+=bvx;by+=bvy;if(by<7||by>293)bvy*=-1;if(bx<28&&by>py-5&&by<py+67){bvx=Math.abs(bvx)*1.04;bvy+=(by-(py+31))*.06;}if(bx>452&&by>cy-5&&by<cy+67){bvx=-Math.abs(bvx)*1.04;}if(bx<0){cScore++;bx=240;by=150;bvx=3;bvy=2;}if(bx>480){pScore++;bx=240;by=150;bvx=-3;bvy=2;}if(pScore>=5||cScore>=5){pongActive=false;clearInterval(pongTimer);}pongDraw();},20);pongDraw();}
+document.getElementById('rpPongStart').addEventListener('click',pongStart);page.querySelectorAll('[data-pong-move]').forEach(b=>{const v=b.dataset.pongMove==='up'?-1:1;b.addEventListener('pointerdown',()=>pongMove=v);['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,()=>pongMove=0));});
+// 2048 puzzle
+let grid2048,score2048=0;function add2048(){const empty=[];grid2048.forEach((r,y)=>r.forEach((v,x)=>{if(!v)empty.push([x,y])}));if(empty.length){const [x,y]=empty[Math.floor(Math.random()*empty.length)];grid2048[y][x]=Math.random()<.9?2:4;}}
+function draw2048(){const el=document.getElementById('rp2048Grid');el.innerHTML='';grid2048.flat().forEach(v=>{const palette={0:['#cbd3e1','#526078'],2:['#f3f0ff','#594a88'],4:['#e8e2ff','#514080'],8:['#d9ceff','#49357f'],16:['#c5b6ff','#38266f'],32:['#a995f5','#fff'],64:['#8c75df','#fff'],128:['#74cfc0','#123f3b'],256:['#52b9a8','#fff'],512:['#329d91','#fff'],1024:['#f0c66c','#4b3510'],2048:['#f5a94d','#fff']};const [bg,fg]=palette[v]||['#e78d76','#fff'];const d=document.createElement('div');d.textContent=v||'';d.style.cssText=`aspect-ratio:1;display:grid;place-items:center;border-radius:11px;font-size:clamp(18px,5vw,28px);font-weight:850;letter-spacing:-.04em;background:${v?bg:'#d9dfeb'};color:${v?fg:'#d9dfeb'};text-shadow:${v>64?'0 1px 2px #0002':'none'};`;el.appendChild(d)});document.getElementById('rp2048Score').textContent='Punkte: '+score2048;}
+function start2048(){grid2048=Array.from({length:4},()=>[0,0,0,0]);score2048=0;add2048();add2048();document.getElementById('rp2048Status').textContent='';draw2048();}
+function move2048(dir){const old=JSON.stringify(grid2048);for(let i=0;i<4;i++){let line=dir==='left'||dir==='right'?grid2048[i].slice():grid2048.map(r=>r[i]);if(dir==='right'||dir==='down')line.reverse();line=line.filter(Boolean);for(let j=0;j<line.length-1;j++)if(line[j]===line[j+1]){line[j]*=2;score2048+=line[j];line.splice(j+1,1);}while(line.length<4)line.push(0);if(dir==='right'||dir==='down')line.reverse();if(dir==='left'||dir==='right')grid2048[i]=line;else line.forEach((v,y)=>grid2048[y][i]=v);}if(old!==JSON.stringify(grid2048)){add2048();draw2048();if(grid2048.flat().includes(2048))document.getElementById('rp2048Status').textContent='🏆 2048 erreicht!';else if(!grid2048.some(r=>r.includes(0))&&!grid2048.some((r,y)=>r.some((v,x)=>(x<3&&v===r[x+1])||(y<3&&v===grid2048[y+1][x]))))document.getElementById('rp2048Status').textContent='Spiel vorbei – starte eine neue Runde!';}}
+page.querySelectorAll('[data-2048-dir]').forEach(b=>b.addEventListener('click',()=>move2048(b.dataset['2048Dir'])));document.getElementById('rp2048Restart').addEventListener('click',start2048);start2048();
+document.addEventListener('keydown',e=>{if(document.getElementById('tab-games').hidden)return;const active=document.querySelector('#rpGamesNav button.active')?.dataset.gameTab;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)&&['snake','pong','2048'].includes(active)){if(e.target.matches('input,textarea'))return;e.preventDefault();if(active==='snake')setSnake(({ArrowUp:{x:0,y:-1},ArrowDown:{x:0,y:1},ArrowLeft:{x:-1,y:0},ArrowRight:{x:1,y:0}})[e.key]);if(active==='pong'&&(e.key==='ArrowUp'||e.key==='ArrowDown'))pongMove=e.key==='ArrowUp'?-1:1;if(active==='2048')move2048(({ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'})[e.key]);}});
+pongDraw();snakeDraw();
+})();
+</script>
+<style id="royalpulse-games-training-theme">
+/* Spielebereich: exakt dieselbe Farbwelt wie TRAINIEREN */
+#tab-games .panel{background:var(--panel)!important;color:var(--white)!important;border-color:var(--line)!important;box-shadow:0 12px 35px #0002!important}
+#tab-games .panel h2,#tab-games h2,#tab-games h3,#tab-games b{color:var(--white)}
+#rpGamesNav{background:color-mix(in srgb,var(--panel) 94%,transparent)!important;border:1px solid var(--line);box-shadow:0 8px 24px #0003!important}
+#rpGamesNav button{background:var(--panel2)!important;color:var(--white)!important;border:1px solid var(--line)!important}
+#rpGamesNav button.active,#rpGamesNav button[aria-current="page"]{background:var(--mint)!important;color:var(--bg)!important;border-color:var(--mint)!important}
+.rpGameTile{background:linear-gradient(145deg,var(--panel2),var(--panel))!important;color:var(--white)!important;border:1px solid var(--line)!important;box-shadow:0 7px 20px #0003!important}
+.rpGameTile:before{background:color-mix(in srgb,var(--mint) 13%,transparent)!important}
+.rpGameTile p,#tab-games .muted{color:var(--muted)!important}
+#tab-games button.primary,.rpGameTile button,#tab-games .primary{background:var(--mint)!important;color:var(--bg)!important;border:1px solid var(--mint)!important}
+#tab-games button.soft,#tab-games .soft,.rpQuizOption{background:var(--panel2)!important;color:var(--white)!important;border:1px solid var(--line)!important}
+#tab-games input,#tab-games select{background:var(--panel2)!important;color:var(--white)!important;border:1px solid var(--line)!important}
+#tab-games canvas{border-color:var(--line)!important;box-shadow:0 14px 34px #0005!important}
+.rpMemoryCard{background:var(--panel2)!important;color:var(--white)!important;border:1px solid var(--line)!important}
+.rpMemoryCard.open,.rpMemoryCard.matched{background:var(--mint)!important;color:var(--bg)!important;border-color:var(--mint)!important}
+#rpWordScramble{background:linear-gradient(135deg,var(--panel2),var(--panel))!important;color:var(--mint)!important;box-shadow:inset 0 0 0 1px var(--line)!important;text-shadow:none!important}
+#rpSnakeStatus,#rpPongStatus,#rp2048Score{background:var(--panel2)!important;color:var(--mint)!important;border:1px solid var(--line)!important}
+#rp2048Grid{background:var(--panel2)!important}
+#rp2048Grid>div{border-color:var(--line)!important}
+</style>
+
+<style id="royalpulse-final-all-dark-white">
+/* FINAL: Alle sichtbaren Kästen in sämtlichen Bereichen dunkel, sämtliche Schrift weiß. */
+:root{color-scheme:dark}
+main .panel, main .card, main [class*="Card"], main [class*="card"],
+main [class*="Tile"], main [class*="tile"], main [class*="Item"], main [class*="item"],
+main [class*="Box"], main [class*="box"], main [class*="Stats"] > *,
+main [class*="Metric"] > *, main .rpGameTile, main .rpMemoryCard,
+main .rpQuizOption, main #rpGamesNav, main #rpLearningNav,
+main .rpAiChat, main .rpAiSetup, main .rpAiMessage,
+main .rpSchoolQuick button, main .rpCategory, main .tabnav button,
+main .actions button, main button.soft, main button.primary {
+  background:linear-gradient(145deg,#17363d,#0b2229)!important;
+  color:#fff!important;
+  border-color:#42676b!important;
+  box-shadow:0 5px 16px #0003!important;
+}
+main .panel *, main .card *, main [class*="Card"] *, main [class*="card"] *,
+main [class*="Tile"] *, main [class*="tile"] *, main [class*="Item"] *,
+main [class*="item"] *, main [class*="Box"] *, main [class*="box"] *,
+main .rpGameTile *, main .rpMemoryCard, main .rpQuizOption,
+main .rpAiMessage *, main .rpAiSetup *, main .rpSchoolQuick button *,
+main .tabpage, main .tabpage h1, main .tabpage h2, main .tabpage h3,
+main .tabpage h4, main .tabpage p, main .tabpage span, main .tabpage label,
+main .tabpage small, main .tabpage li, main .tabpage strong,
+main .tabpage b, main .tabpage em, main .tabpage summary,
+main .tabnav button, main #rpGamesNav button, main #rpLearningNav button {
+  color:#fff!important;
+}
+main input:not([type="checkbox"]):not([type="radio"]), main select,
+main textarea {
+  background:#091d23!important;color:#fff!important;
+  border:1px solid #42676b!important;
+}
+main input::placeholder, main textarea::placeholder{color:#c6d5d5!important;opacity:1}
+main .tip, main .muted, main [class*="muted"], main .rpGameStatus,
+main .rpGameTile p{color:#dce8e8!important}
+main .rpMemoryCard.open, main .rpMemoryCard.matched{
+  background:#245047!important;color:#fff!important;
+}
+main canvas{border:1px solid #42676b!important}
+</style>
