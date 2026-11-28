@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <link href="manifest.webmanifest" rel="manifest"/><link href="icons/harbaaj-180.png" rel="apple-touch-icon"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/><meta content="RoyalPulse" name="apple-mobile-web-app-title"/><meta content="#071a20" name="theme-color"/>
-<title>RoyalPulse 5.3 AI Center</title>
+<title>RoyalPulse 5.5 Premium Upgrade</title>
 <style>
 :root{--bg:#071a20;--panel:#102a31;--panel2:#15363e;--line:#2b5057;--mint:#7af0c5;--white:#f3fbf8;--muted:#b8ceca;--yellow:#ffe09a;--red:#ffb9b9}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#12363a 0%,var(--bg) 48%);color:var(--white);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -730,7 +730,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 <section class="panel"><h2>🗓️ Deine 365-Tage-Übersicht</h2><p class="tip">Grün bedeutet erledigt. Auch Erholungstage zählen.</p><div class="heatmap" id="heatmap"></div><div class="actions"><button class="soft" id="heatmapCalendar">📅 Zum Trainingskalender</button></div></section>
 <section class="panel"><h2>🌱 Deine persönlichen Stärken</h2><p class="tip">Fortschritt kann auch heißen: mehr Spaß an Bewegung, neue Übungen ausprobieren, rechtzeitig Pausen machen oder gut schlafen.</p><div id="journalHistory"></div></section></div>
 <div class="tabpage" hidden id="tab-learning">
-<section class="panel rpLearnHero"><div class="kicker">ROYALPULSE LEARNING PRO · VERSION 5.3</div><h2>📚 Train Your Mind.</h2><p class="tip">Dein Lernbereich: Noten verstehen, Aufgaben organisieren, Themen üben und deinen Fortschritt erkennen.</p><div class="rpLearnStats"><div><b id="rpLearnAverage">–</b><span>Gesamtdurchschnitt</span></div><div><b id="rpLearnSubjects">0/11</b><span>Fächer mit Noten</span></div><div><b id="rpLearnEntries">0</b><span>Noteneinträge</span></div><div><b id="rpLearnTrend">–</b><span>Noten-Trend</span></div></div>
+<section class="panel rpLearnHero"><div class="kicker">ROYALPULSE LEARNING PRO · VERSION 5.5</div><h2>📚 Train Your Mind.</h2><p class="tip">Dein Lernbereich: Noten verstehen, Aufgaben organisieren, Themen üben und deinen Fortschritt erkennen.</p><div class="rpLearnStats"><div><b id="rpLearnAverage">–</b><span>Gesamtdurchschnitt</span></div><div><b id="rpLearnSubjects">0/11</b><span>Fächer mit Noten</span></div><div><b id="rpLearnEntries">0</b><span>Noteneinträge</span></div><div><b id="rpLearnTrend">–</b><span>Noten-Trend</span></div></div>
 <div class="rpSchoolToday"><div><span class="rpTodayLabel">HEUTE</span><strong id="rpSchoolDate">Dein Schultag</strong><small id="rpSchoolGreeting">Alles Wichtige auf einen Blick.</small></div><div class="rpSchoolStatus"><b id="rpSchoolTasks">0</b><span>offene Aufgaben</span></div><div class="rpSchoolStatus"><b id="rpSchoolExams">0</b><span>kommende Arbeiten</span></div></div>
 <div class="rpSchoolQuick"><button type="button" data-learn-go="4"><span>📋</span><b>Hausaufgaben</b><small>Aufgaben planen</small></button><button type="button" data-learn-go="3"><span>📝</span><b>Klassenarbeiten</b><small>Termine & Vorbereitung</small></button><button type="button" data-learn-go="7"><span>🤖</span><b>KI-Lernhilfe</b><small>Fragen stellen</small></button><button type="button" data-learn-go="12"><span>🗓️</span><b>Lernplan</b><small>Woche organisieren</small></button></div>
 <div class="rpSchoolHint"><b>💡 Dein Lernbereich</b><span>Wähle oben einen Bereich oder nutze die Schnellzugriffe. Deine Lern- und Trainingsdaten bleiben getrennt.</span></div></section>
@@ -827,7 +827,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 
 </main>
-<footer>Trainingsvideos lassen sich im Trainingsplan abspielen; beim Start wird eine Verbindung zu YouTube hergestellt. Videos können extern gesperrt sein oder sich ändern. Häkchen bleiben lokal in diesem Browser; andere Personen mit Zugriff auf dein Gerät könnten sie sehen. Sicherung exportieren, wenn du deinen Fortschritt behalten möchtest. <br/><a href="https://www.youtube.com/@oliversjostrom" rel="noopener" target="_blank">Oliver Sjöström – YouTube-Kanal</a><div aria-label="Aktuelle App-Version" class="legend-footer-version" id="royalCurrentVersionFooter">Aktuelle Version: 5.3</div><div id="rp46FooterVersion">👑 RoyalPulse · Version 5.3</div></footer>
+<footer>Trainingsvideos lassen sich im Trainingsplan abspielen; beim Start wird eine Verbindung zu YouTube hergestellt. Videos können extern gesperrt sein oder sich ändern. Häkchen bleiben lokal in diesem Browser; andere Personen mit Zugriff auf dein Gerät könnten sie sehen. Sicherung exportieren, wenn du deinen Fortschritt behalten möchtest. <br/><a href="https://www.youtube.com/@oliversjostrom" rel="noopener" target="_blank">Oliver Sjöström – YouTube-Kanal</a><div aria-label="Aktuelle App-Version" class="legend-footer-version" id="royalCurrentVersionFooter">Aktuelle Version: 5.5</div><div id="rp46FooterVersion">👑 RoyalPulse · Version 5.5</div></footer>
 <script>
 const vids={
  chest:["Brust, Schultern & Bauch – 30 Min","https://www.youtube.com/watch?v=Sv_2w3v1N_k"],
@@ -3214,6 +3214,122 @@ footer a{color:var(--rp-accent)}
 #tab-learning button:not(.primary):not(.warn){color:#eaf7f3}
 @media(max-width:600px){#rpLearningNav{overflow-x:auto!important;flex-wrap:nowrap!important}#rpLearningNav button{flex:0 0 auto!important}}
 </style>
+
+
+<style id="royalpulse-55-upgrade-styles">
+.rp55Panel{margin:14px 0;scroll-margin-top:24px}.rp55Head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.rp55Head h2{margin:4px 0 6px}.rp55Pill{display:inline-flex;align-items:center;padding:7px 11px;border:1px solid var(--line);border-radius:99px;color:var(--mint);background:var(--panel2);font-size:.76rem;font-weight:850}.rp55Metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:15px 0}.rp55Metrics>div,.rp55GradeNumbers>div{background:#0a2026;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;min-width:0}.rp55Metrics b,.rp55GradeNumbers b{display:block;color:var(--mint);font-size:1.45rem;font-weight:950}.rp55Metrics span,.rp55GradeNumbers span{display:block;color:var(--muted);font-size:.76rem}.rp55List{display:grid;gap:8px;margin:12px 0}.rp55AgendaItem{display:flex;align-items:center;gap:11px;min-width:0;padding:12px;background:#0a2026;border:1px solid var(--line);border-radius:13px}.rp55AgendaItem>div{flex:1;min-width:0}.rp55AgendaItem b{display:block;overflow-wrap:anywhere}.rp55AgendaItem small{display:block;color:var(--muted);font-size:.8rem;margin-top:3px}.rp55AgendaIcon{font-size:1.3rem}.rp55Tag{font-size:.72rem;color:var(--mint);font-weight:850;white-space:nowrap}.rp55Form{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:11px;align-items:end;margin:15px 0}.rp55Form label{display:grid;gap:6px;font-size:.9rem;font-weight:750}.rp55Form input,.rp55Form select{width:100%;min-width:0;background:#091d23;color:#fff;border:1px solid #42676b;border-radius:12px;padding:11px;font:inherit}.rp55GradeResult{padding:15px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,#123a38,#102a31);margin:12px 0}.rp55GradeResult p{color:var(--muted);margin:7px 0 0}.rp55GradeNumbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}.rp55ReactionBoard{min-height:150px;margin:14px 0;padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#172e3b,#10232d);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;transition:background .15s,border-color .15s}.rp55ReactionBoard b{font-size:clamp(1.4rem,5vw,2.4rem);letter-spacing:-.03em}.rp55ReactionBoard small{color:var(--muted)}.rp55ReactionBoard.ready{background:linear-gradient(145deg,#145b42,#0d3a2b);border-color:#65e5a5}.rp55ReactionBoard.early{background:linear-gradient(145deg,#572b32,#351a20);border-color:#ff8b99}#rp55ReactionTap{min-width:155px}#rp55ReactionTap:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:600px){.rp55Metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rp55GradeNumbers{grid-template-columns:1fr}.rp55AgendaItem{align-items:flex-start;flex-wrap:wrap}.rp55Tag{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){.rp55ReactionBoard{transition:none}}
+</style>
+
+<script id="royalpulse-55-upgrade">
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const read = (key, fallback) => { try { const v = JSON.parse(localStorage.getItem(key) || 'null'); return v && typeof v === 'object' ? v : fallback; } catch { return fallback; } };
+  const safeSave = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } };
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const todayISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
+  const fmtDate = value => { if (!value) return 'Ohne Datum'; const d = new Date(value + 'T12:00:00'); return Number.isNaN(d.getTime()) ? value : d.toLocaleDateString('de-DE'); };
+
+  // 1) SMART SCHOOL COCKPIT: liest vorhandene Hausaufgaben, Klassenarbeiten und Lerntermine.
+  const learn = $('tab-learning');
+  if (learn && !$('rp55SchoolCockpit')) {
+    const panel = document.createElement('section'); panel.className = 'panel rp55Panel'; panel.id = 'rp55SchoolCockpit';
+    panel.innerHTML = `<div class="rp55Head"><div><div class="kicker">SMART SCHOOL PLANNER · 5.5</div><h2>🧠 Dein Schul-Cockpit</h2><p class="tip">Sortiert deine vorhandenen Aufgaben, Lerntermine und Klassenarbeiten nach dem nächsten Datum.</p></div><span class="rp55Pill">Automatische Übersicht</span></div><div class="rp55Metrics"><div><b id="rp55OpenTasks">0</b><span>Offene Aufgaben</span></div><div><b id="rp55DueToday">0</b><span>Heute fällig</span></div><div><b id="rp55NextExam">–</b><span>Nächste Arbeit</span></div><div><b id="rp55StudyCount">0</b><span>Lerntermine offen</span></div></div><h3>📌 Als Nächstes</h3><div id="rp55Agenda" class="rp55List"></div><div class="actions"><button class="soft" type="button" id="rp55GoHomework">📋 Hausaufgaben öffnen</button><button class="soft" type="button" id="rp55GoExams">📝 Klassenarbeiten öffnen</button><button class="soft" type="button" id="rp55GoPlanner">🗓️ Lernplan öffnen</button></div><p class="tip" id="rp55SchoolStatus" aria-live="polite">Deine bestehenden Daten werden direkt gelesen und nicht verschoben.</p>`;
+    const hero = learn.querySelector('.rpLearnHero'); hero ? hero.insertAdjacentElement('afterend', panel) : learn.prepend(panel);
+    function renderSchool() {
+      const extra = read('royalpulse_learning_extras_v1', {tasks:[]});
+      const grades = read('royalpulse_learning_v1', {exams:[]});
+      const planner = read('royalpulse_learning_x_v1', {plans:[]});
+      const tasks = Array.isArray(extra.tasks) ? extra.tasks : [];
+      const exams = Array.isArray(grades.exams) ? grades.exams : [];
+      const plans = Array.isArray(planner.plans) ? planner.plans : [];
+      const openTasks = tasks.filter(x => !x.done);
+      const openPlans = plans.filter(x => !x.done);
+      const upcomingExams = exams.filter(x => x.date && x.date >= todayISO()).sort((a,b)=>a.date.localeCompare(b.date));
+      const agenda = [
+        ...openTasks.map(x=>({kind:'Aufgabe',subject:x.subject||'Schule',title:x.text||'Hausaufgabe',date:x.date||'',priority:!x.date?3:(x.date<todayISO()?0:1)})),
+        ...openPlans.map(x=>({kind:'Lerntermin',subject:x.subject||'Schule',title:x.text||'Lernen',date:x.date||'',priority:!x.date?3:(x.date<todayISO()?0:1)})),
+        ...upcomingExams.map(x=>({kind:'Klassenarbeit',subject:x.subject||'Schule',title:x.topic||'Prüfung',date:x.date,priority:2}))
+      ].sort((a,b)=>a.priority-b.priority || (a.date||'9999').localeCompare(b.date||'9999')).slice(0,7);
+      $('rp55OpenTasks').textContent = openTasks.length;
+      $('rp55DueToday').textContent = openTasks.filter(x=>x.date===todayISO()).length + openPlans.filter(x=>x.date===todayISO()).length;
+      $('rp55NextExam').textContent = upcomingExams.length ? fmtDate(upcomingExams[0].date) : '–';
+      $('rp55StudyCount').textContent = openPlans.length;
+      $('rp55Agenda').innerHTML = agenda.length ? agenda.map(x=>`<article class="rp55AgendaItem"><span class="rp55AgendaIcon">${x.kind==='Klassenarbeit'?'📝':x.kind==='Lerntermin'?'📚':'📋'}</span><div><b>${esc(x.subject)} · ${esc(x.title)}</b><small>${esc(x.kind)} · ${x.date ? esc(fmtDate(x.date)) : 'Noch kein Fälligkeitsdatum'}${x.date && x.date<todayISO()?' · Überfällig':''}</small></div><span class="rp55Tag">${x.date===todayISO()?'Heute':x.date && x.date<todayISO()?'Dringend':x.kind}</span></article>`).join('') : '<p class="tip">Alles erledigt – aktuell stehen keine offenen Aufgaben oder Termine an. 🎉</p>';
+      $('rp55SchoolStatus').textContent = `${tasks.length} Hausaufgaben, ${exams.length} Klassenarbeiten und ${plans.length} Lerntermine aus deinen vorhandenen Listen berücksichtigt.`;
+    }
+    $('rp55GoHomework').addEventListener('click',()=>{document.querySelector('[data-learn-go="4"]')?.click();$('rpHomeworkPanel')?.scrollIntoView({behavior:'smooth',block:'start'});});
+    $('rp55GoExams').addEventListener('click',()=>{document.querySelector('[data-learn-go="3"]')?.click();$('rpExamList')?.scrollIntoView({behavior:'smooth',block:'start'});});
+    $('rp55GoPlanner').addEventListener('click',()=>{document.querySelector('[data-learn-go="12"]')?.click();$('rpPlannerSection')?.scrollIntoView({behavior:'smooth',block:'start'});});
+    renderSchool();
+    // Refresh when user returns to the learning area or changes one of the existing forms.
+    document.addEventListener('click', e=>{ if(e.target.closest('#rpTaskAdd,#rpAddExam,#rpPlanSave,[data-task-done],[data-plan-done],[data-delete-exam]')) setTimeout(renderSchool,80); });
+    window.addEventListener('storage', renderSchool);
+  }
+
+  // 2) GRADE PRO: target average and required average for the next marks; existing grades remain untouched.
+  const gradeAnchor = $('rpGradeInsights');
+  if (gradeAnchor && !$('rp55GradePro')) {
+    const panel = document.createElement('section'); panel.className = 'panel rp55Panel'; panel.id = 'rp55GradePro';
+    panel.innerHTML = `<div class="rp55Head"><div><div class="kicker">GRADE PRO · ZIELRECHNER</div><h2>🎯 Dein Notenziel</h2><p class="tip">Berechne, welchen Schnitt du bei den nächsten Noten ungefähr brauchst.</p></div><span class="rp55Pill">Mit Plus- und Minusnoten</span></div><div class="rp55Form"><label>Fach<select id="rp55GradeSubject"></select></label><label>Gewünschter Schnitt<select id="rp55Target"><option value="1">1,0</option><option value="1.3">1− · 1,3</option><option value="1.7">2+ · 1,7</option><option value="2" selected>2,0</option><option value="2.3">2− · 2,3</option><option value="2.7">3+ · 2,7</option><option value="3">3,0</option><option value="3.3">3− · 3,3</option><option value="3.7">4+ · 3,7</option><option value="4">4,0</option><option value="4.3">4− · 4,3</option><option value="4.7">5+ · 4,7</option><option value="5">5,0</option><option value="5.3">5− · 5,3</option><option value="6">6,0</option></select></label><label>Weitere Noten geplant<input id="rp55FutureCount" type="number" min="1" max="20" value="2"></label><button class="primary" id="rp55CalcGrade" type="button">Ziel berechnen</button></div><div class="rp55GradeResult" id="rp55GradeResult" aria-live="polite">Wähle ein Fach und berechne dein persönliches Notenziel.</div><p class="tip">Rechnerische Orientierung: Die tatsächliche Zeugnisnote kann je nach Gewichtung, Schule und Lehrkraft abweichen.</p>`;
+    gradeAnchor.insertAdjacentElement('afterend', panel);
+    const subjects = ['Mathe','Französisch','Deutsch','Englisch','PP','Erdkunde','WiPo','Chemie','Physik','Kunst','Sport'];
+    subjects.forEach(s=>$('rp55GradeSubject').add(new Option(s,s)));
+    const gradeNames = [[0.7,'1+'],[1,'1'],[1.3,'1−'],[1.7,'2+'],[2,'2'],[2.3,'2−'],[2.7,'3+'],[3,'3'],[3.3,'3−'],[3.7,'4+'],[4,'4'],[4.3,'4−'],[4.7,'5+'],[5,'5'],[5.3,'5−'],[6,'6']];
+    const labelGrade = n => {const nearest=gradeNames.reduce((a,b)=>Math.abs(b[0]-n)<Math.abs(a[0]-n)?b:a,gradeNames[0]);return `${nearest[1]} (${n.toFixed(2).replace('.',',')})`;};
+    function calcGrade(){
+      const saved = read('royalpulse_learning_v1',{grades:[]}); const subject=$('rp55GradeSubject').value; const own=(Array.isArray(saved.grades)?saved.grades:[]).filter(g=>g.subject===subject&&Number.isFinite(Number(g.grade))).map(g=>Number(g.grade));
+      const target=Number($('rp55Target').value), future=Math.max(1,Math.min(20,Number($('rp55FutureCount').value)||1));
+      if(!own.length){$('rp55GradeResult').innerHTML=`<b>${esc(subject)}: Noch keine Noten eingetragen.</b><p>Trage zuerst mindestens eine Note in deiner Notenübersicht ein. Danach kann RoyalPulse dein Ziel berechnen.</p>`;return;}
+      const sum=own.reduce((a,b)=>a+b,0),current=sum/own.length,needed=(target*(own.length+future)-sum)/future;
+      let message=''; if(needed<0.7) message='Das Ziel ist mit dieser Anzahl weiterer Noten rechnerisch nicht erreichbar.'; else if(needed>6) message='Selbst sechs weitere Sechsen würden den gewünschten Schnitt nicht erreichen.'; else if(needed<=0.7) message='Du brauchst im Durchschnitt ungefähr eine 1+ oder besser – das ist die rechnerische Untergrenze.'; else message=`Du brauchst bei den nächsten ${future} Noten im Schnitt ungefähr ${labelGrade(needed)}.`;
+      $('rp55GradeResult').innerHTML=`<div class="rp55GradeNumbers"><div><b>${current.toFixed(2).replace('.',',')}</b><span>Aktueller Schnitt</span></div><div><b>${target.toFixed(1).replace('.',',')}</b><span>Dein Ziel</span></div><div><b>${own.length}</b><span>Bisherige Noten</span></div></div><strong>${esc(message)}</strong>`;
+    }
+    $('rp55CalcGrade').addEventListener('click',calcGrade); $('rp55GradeSubject').addEventListener('change',calcGrade); $('rp55Target').addEventListener('change',calcGrade); $('rp55FutureCount').addEventListener('change',calcGrade);
+    const oldSubject=$('rpGradeSubject'); if(oldSubject) $('rp55GradeSubject').value=oldSubject.value;
+  }
+
+  // 3) FITNESS PROGRESS: voluntary manual workout log, separate from the 365-day checkmarks.
+  const analytics = $('tab-analytics');
+  if (analytics && !$('rp55FitnessLog')) {
+    const panel=document.createElement('section');panel.className='panel rp55Panel';panel.id='rp55FitnessLog';
+    panel.innerHTML=`<div class="rp55Head"><div><div class="kicker">FITNESS PROGRESS · TRAININGSJOURNAL</div><h2>💪 Dein echter Trainingsfortschritt</h2><p class="tip">Erfasse freiwillig deine absolvierten Einheiten. Die Daten bleiben getrennt von deinen bisherigen Trainings-Häkchen.</p></div><span class="rp55Pill">Manuell erfasst</span></div><div class="rp55Form"><label>Training<select id="rp55WorkoutType"><option>Krafttraining</option><option>Cardio</option><option>Mobility / Dehnen</option><option>Spaziergang</option><option>Sport / Sonstiges</option><option>Ruhetag / Regeneration</option></select></label><label>Dauer in Minuten<input id="rp55WorkoutMinutes" type="number" min="1" max="300" value="25"></label><label>Datum<input id="rp55WorkoutDate" type="date" value="${todayISO()}"></label><button class="primary" id="rp55WorkoutAdd" type="button">＋ Einheit speichern</button></div><div class="rp55Metrics"><div><b id="rp55WorkoutCount">0</b><span>Einheiten gesamt</span></div><div><b id="rp55WorkoutTotal">0</b><span>Minuten gesamt</span></div><div><b id="rp55WorkoutMonth">0</b><span>Einheiten · 30 Tage</span></div><div><b id="rp55WorkoutWeek">0</b><span>Minuten · 7 Tage</span></div></div><h3>📅 Letzte Einheiten</h3><div class="rp55List" id="rp55WorkoutList"></div><p class="tip" id="rp55WorkoutStatus" aria-live="polite">Nur selbst eingetragene Einheiten werden gezählt. Keine automatische Aktivitätsmessung.</p>`;
+    analytics.appendChild(panel);
+    const KEY='royalpulse_fitness_sessions_v1'; let sessions=read(KEY,[]); if(!Array.isArray(sessions))sessions=[];
+    const dayDiff=date=>Math.floor((new Date(todayISO()+'T12:00:00')-new Date(date+'T12:00:00'))/86400000);
+    function renderFitness(){
+      const valid=sessions.filter(x=>x&&x.date&&Number.isFinite(Number(x.minutes))&&Number(x.minutes)>0).sort((a,b)=>b.date.localeCompare(a.date));
+      $('rp55WorkoutCount').textContent=valid.length; $('rp55WorkoutTotal').textContent=valid.reduce((a,x)=>a+Number(x.minutes),0); $('rp55WorkoutMonth').textContent=valid.filter(x=>dayDiff(x.date)>=0&&dayDiff(x.date)<30).length; $('rp55WorkoutWeek').textContent=valid.filter(x=>dayDiff(x.date)>=0&&dayDiff(x.date)<7).reduce((a,x)=>a+Number(x.minutes),0);
+      $('rp55WorkoutList').innerHTML=valid.slice(0,8).map(x=>`<article class="rp55AgendaItem"><span class="rp55AgendaIcon">${x.type==='Cardio'?'🏃':x.type==='Krafttraining'?'🏋️':x.type==='Spaziergang'?'🚶':x.type==='Mobility / Dehnen'?'🧘':'✨'}</span><div><b>${esc(x.type)}</b><small>${esc(fmtDate(x.date))} · ${Number(x.minutes)} Minuten</small></div><button class="warn small" type="button" data-rp55-delete-workout="${esc(x.id)}">Entfernen</button></article>`).join('')||'<p class="tip">Noch keine Einheiten eingetragen. Nach deinem nächsten Training kannst du hier starten.</p>';
+    }
+    $('rp55WorkoutAdd').addEventListener('click',()=>{const minutes=Math.round(Number($('rp55WorkoutMinutes').value)),date=$('rp55WorkoutDate').value;if(!Number.isFinite(minutes)||minutes<1||minutes>300||!date){$('rp55WorkoutStatus').textContent='Bitte eine Dauer von 1 bis 300 Minuten und ein Datum eintragen.';return;}sessions.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),type:$('rp55WorkoutType').value,minutes,date});if(safeSave(KEY,sessions)){$('rp55WorkoutStatus').textContent='✅ Einheit wurde gespeichert.';renderFitness();}else $('rp55WorkoutStatus').textContent='Speichern nicht möglich – eventuell ist der Browserspeicher voll.';});
+    $('rp55WorkoutList').addEventListener('click',e=>{const b=e.target.closest('[data-rp55-delete-workout]');if(!b)return;sessions=sessions.filter(x=>x.id!==b.dataset.rp55DeleteWorkout);safeSave(KEY,sessions);renderFitness();});
+    renderFitness();
+  }
+
+  // 4) ROYAL ARCADE: new reaction mini-game and a locally stored personal best.
+  const games=$('tab-games');
+  if(games && !$('rp55ReactionGame')) {
+    const panel=document.createElement('section');panel.className='panel rp55Panel';panel.id='rp55ReactionGame';
+    panel.innerHTML=`<div class="rp55Head"><div><div class="kicker">ROYAL ARCADE · DAILY CHALLENGE</div><h2>⚡ Reaction Rush</h2><p class="tip">Starte die Runde, warte bis das Feld grün wird und tippe dann so schnell du kannst.</p></div><span class="rp55Pill">Neues Minispiel</span></div><div class="rp55ReactionBoard" id="rp55ReactionBoard"><b id="rp55ReactionText">Bereit?</b><small id="rp55ReactionHint">Drücke „Start“ und warte auf Grün.</small></div><div class="actions"><button class="primary" id="rp55ReactionStart" type="button">▶ Start</button><button class="soft" id="rp55ReactionTap" type="button" disabled>JETZT TIPPEN</button></div><div class="rp55Metrics"><div><b id="rp55ReactionLast">–</b><span>Letzte Zeit</span></div><div><b id="rp55ReactionBest">–</b><span>Persönlicher Rekord</span></div><div><b id="rp55ReactionRounds">0</b><span>Versuche</span></div><div><b id="rp55ReactionAverage">–</b><span>Durchschnitt</span></div></div><p class="tip" id="rp55ReactionStatus" aria-live="polite">Kein Druck – es geht nur um deinen eigenen Rekord.</p>`;
+    const first=games.querySelector(':scope > .panel'); first ? first.insertAdjacentElement('afterend',panel) : games.prepend(panel);
+    const KEY='royalpulse_arcade_reaction_v1';let stats=read(KEY,{best:null,rounds:0,total:0,last:null});let phase='idle',startedAt=0,timeout=null;
+    const board=$('rp55ReactionBoard');
+    function resetBoard(text,hint){$('rp55ReactionText').textContent=text;$('rp55ReactionHint').textContent=hint;board.classList.remove('ready','early');}
+    $('rp55ReactionStart').addEventListener('click',()=>{clearTimeout(timeout);phase='waiting';$('rp55ReactionTap').disabled=false;$('rp55ReactionStart').disabled=true;resetBoard('Warte auf Grün …','Nicht zu früh tippen!');timeout=setTimeout(()=>{if(phase!=='waiting')return;phase='ready';startedAt=performance.now();board.classList.add('ready');$('rp55ReactionText').textContent='JETZT!';$('rp55ReactionHint').textContent='Schnell tippen!';},1200+Math.random()*2300);});
+    $('rp55ReactionTap').addEventListener('click',()=>{if(phase==='waiting'){clearTimeout(timeout);phase='idle';$('rp55ReactionTap').disabled=true;$('rp55ReactionStart').disabled=false;resetBoard('Zu früh!','Starte eine neue Runde und warte auf Grün.');board.classList.add('early');$('rp55ReactionStatus').textContent='Fehlstart – kein Ergebnis gespeichert.';return;}if(phase!=='ready')return;const ms=Math.round(performance.now()-startedAt);phase='idle';stats.rounds++;stats.total+=ms;stats.last=ms;if(stats.best===null||ms<stats.best)stats.best=ms;safeSave(KEY,stats);$('rp55ReactionLast').textContent=ms+' ms';$('rp55ReactionBest').textContent=stats.best+' ms';$('rp55ReactionRounds').textContent=stats.rounds;$('rp55ReactionAverage').textContent=Math.round(stats.total/stats.rounds)+' ms';$('rp55ReactionTap').disabled=true;$('rp55ReactionStart').disabled=false;resetBoard(ms+' ms','Runde beendet – willst du deinen Rekord verbessern?');$('rp55ReactionStatus').textContent=ms<250?'Blitzschnell!':ms<400?'Sehr gut reagiert!':'Weiter üben – du wirst schneller.';});
+    $('rp55ReactionBest').textContent=stats.best===null?'–':stats.best+' ms';$('rp55ReactionRounds').textContent=stats.rounds||0;$('rp55ReactionAverage').textContent=stats.rounds?Math.round(stats.total/stats.rounds)+' ms':'–';$('rp55ReactionLast').textContent=stats.last===null?'–':stats.last+' ms';
+    window.addEventListener('beforeunload',()=>clearTimeout(timeout));
+  }
+
+  // Version marker; only visible labels are updated.
+  document.title = document.title.replace(/5\.3/g,'5.5');
+  ['royalCurrentVersionFooter','rp46FooterVersion'].forEach(id=>{const el=$(id);if(el)el.textContent=el.textContent.replace(/5\.3/g,'5.5');});
+})();
+
+</script>
 
 </body>
 </html>
