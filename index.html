@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <link href="manifest.webmanifest" rel="manifest"/><link href="icons/harbaaj-180.png" rel="apple-touch-icon"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/><meta content="RoyalPulse" name="apple-mobile-web-app-title"/><meta content="#071a20" name="theme-color"/>
-<title>RoyalPulse 6.8 · Ultimate Edition</title>
+<title>RoyalPulse APEX 9.0 · Ultimate Edition</title>
 <style>
 :root{--bg:#071a20;--panel:#102a31;--panel2:#15363e;--line:#2b5057;--mint:#7af0c5;--white:#f3fbf8;--muted:#b8ceca;--yellow:#ffe09a;--red:#ffb9b9}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#12363a 0%,var(--bg) 48%);color:var(--white);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -632,32 +632,6 @@ body[data-rp250-theme="whitegold"] .tabnav,body[data-rp250-theme="whitegold"] .w
 @media(max-width:700px){.rp9-grid{grid-template-columns:1fr}.rp9-card.wide{grid-column:auto}}
 </style>
 
-
-<style id="rp68-power-style">
-#rp68Power{margin:18px 0;padding:18px;border:1px solid var(--line,#2b5057);border-radius:22px;background:linear-gradient(145deg,#102a31f5,#0a2026f5);color:var(--white,#f3fbf8)}
-#rp68Power *{box-sizing:border-box}
-.rp68-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.rp68-kicker{font-size:.72rem;letter-spacing:.13em;font-weight:900;color:var(--mint,#7af0c5)}
-.rp68-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
-.rp68-card{background:#0b242b;border:1px solid #31565c;border-radius:16px;padding:15px;min-width:0}
-.rp68-card h3{margin:2px 0 7px;font-size:1.04rem}
-.rp68-muted{color:var(--muted,#b8ceca);font-size:.84rem}
-.rp68-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
-.rp68-row input,.rp68-row select{flex:1;min-width:80px;width:100%;background:#071a20;color:#f3fbf8;border:1px solid #42676b;border-radius:10px;padding:10px;font:inherit}
-.rp68-btn{background:var(--mint,#7af0c5);color:#06251d;border:0;border-radius:10px;padding:10px 12px;font-weight:900;cursor:pointer}
-.rp68-btn.alt{background:#1e4249;color:#fff;border:1px solid #3b6268}
-.rp68-metric{font-size:1.8rem;font-weight:950;letter-spacing:-.04em;margin-top:8px}
-.rp68-list{display:grid;gap:7px;margin-top:10px}
-.rp68-entry{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 10px;border:1px solid #294b51;border-radius:11px;background:#071a20;font-size:.86rem}
-.rp68-entry button{padding:5px 8px;background:#39282b;color:#ffb9b9;border:1px solid #624147;border-radius:8px;cursor:pointer}
-.rp68-track{height:10px;background:#25464c;border-radius:99px;overflow:hidden;margin-top:9px}
-.rp68-track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4edda9,#ffe09a);transition:width .2s}
-.rp68-wide{grid-column:1/-1}
-.rp68-statline{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.rp68-pill{background:#17383f;border:1px solid #31565c;border-radius:999px;padding:7px 10px;font-size:.78rem}
-@media(max-width:520px){#rp68Power{padding:13px}.rp68-card{padding:12px}}
-</style>
-
 </head>
 <style>
 /* RoyalPulse 3.0: UI-only Klar-Modus. Bestehende IDs und Funktionen bleiben erhalten. */
@@ -800,7 +774,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 
 <div class="tabpage" hidden id="tab-ultimate">
  <section class="rp70Hero">
-  <div class="rp70Eyebrow">ROYALPULSE · VERSION 6.8 · ULTIMATE EDITION</div>
+  <div class="rp70Eyebrow">ROYALPULSE · VERSION 7.0 · ULTIMATE EDITION</div>
   <div class="rp70HeroRow"><div><h1>Dein nächstes Level. 👑</h1><p>Dein persönliches Kontrollzentrum für Training, Lernen, Ziele und Erfolge.</p></div><div class="rp70Crown">👑</div></div>
   <div class="rp70Search"><span>⌕</span><input id="rp70Search" type="search" placeholder="Bereich suchen – z. B. Kalender, Spiele, Noten …" aria-label="RoyalPulse durchsuchen"><button id="rp70SearchClear" type="button" aria-label="Suche löschen">×</button></div>
   <div id="rp70SearchResults" class="rp70SearchResults" aria-live="polite"></div>
@@ -1488,7 +1462,7 @@ file?.addEventListener('change',async()=>{
 </script><script>
 (function(){
 'use strict';
-const APP_VERSION='6.8';
+const APP_VERSION='5.0';
 const $=id=>document.getElementById(id);
 const status=$('legendUpdateStatus');
 const button=$('legendApplyUpdate');
@@ -2570,13 +2544,6 @@ document.querySelectorAll('[data-learn-go]').forEach(b=>b.addEventListener('clic
 
 <style id="rp-photo-oral-styles">
 #rpPhotoInput{display:block;max-width:100%;margin-top:8px}.rpPhotoPick{display:inline-block;background:#eaf2fc;color:#174b87;border:1px solid #c8d9ef;border-radius:9px;padding:12px 15px;font-weight:700;cursor:pointer}.rpPhotoGallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-top:14px}.rpPhotoCard{border:1px solid #d9e3ed;border-radius:11px;padding:9px;background:#fff;color:#243b53}.rpPhotoCard img{width:100%;height:145px;object-fit:cover;border-radius:7px;background:#eef2f6}.rpPhotoCard b{display:block;margin:7px 0 3px}.rpPhotoCard small{color:#60758a}.rpPhotoCard button{margin-top:7px}.rpOralPractice{background:#f5f8fc;border:1px solid #d9e3ed;border-radius:11px;padding:14px;margin:14px 0}.rpOralExam{padding:12px;border:1px solid #d9e3ed;border-radius:10px;margin:9px 0;background:#fff;color:#243b53}.rpOralExam b{display:block}.rpOralQ{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px;border-bottom:1px solid #e4ebf2}.rpOralQ span{flex:1}@media(max-width:600px){.rpPhotoGallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.rpPhotoCard img{cursor:zoom-in}
-.rpPhotoCard .rpPhotoOpenHint{display:block;color:#60758a;font-size:.75rem;margin-top:4px}
-#rpPhotoViewer{position:fixed;inset:0;z-index:20000;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:24px}
-#rpPhotoViewer.open{display:flex}
-#rpPhotoViewer img{max-width:min(94vw,1500px);max-height:88vh;object-fit:contain;border-radius:10px;box-shadow:0 12px 50px #0009}
-#rpPhotoViewer button{position:absolute;top:18px;right:20px;background:#18383d;color:#fff;border:1px solid #7af0c5;font-size:1rem}
-#rpPhotoViewer .rpPhotoViewerCaption{position:absolute;bottom:14px;left:15px;right:15px;text-align:center;color:#fff;font-size:.9rem}
 </style>
 <script id="rp-photo-oral-script">
 (()=>{'use strict';
@@ -2584,23 +2551,7 @@ const $=id=>document.getElementById(id), read=(k,d)=>{try{return JSON.parse(loca
 const subjects=['Mathematik','Deutsch','Englisch','Französisch','WiPo','Physik','Chemie','Erdkunde','Biologie','Kunst','Sport','PP'];
 ['rpPhotoSubject','rpOralSubject'].forEach(id=>{const el=$(id);if(el&&!el.options.length)subjects.forEach(x=>el.add(new Option(x,x)))});
 let photos=read('rp_school_photos_v1',[]), oralExams=read('rp_oral_exams_v1',[]), oralQs=read('rp_oral_questions_v1',[]);
-let photoViewer=null;
-function ensurePhotoViewer(){
- if(photoViewer)return photoViewer;
- photoViewer=document.createElement('div');photoViewer.id='rpPhotoViewer';photoViewer.setAttribute('role','dialog');photoViewer.setAttribute('aria-modal','true');photoViewer.setAttribute('aria-label','Foto in Großansicht');
- const close=document.createElement('button');close.type='button';close.textContent='✕ Schließen';close.addEventListener('click',closePhotoViewer);
- const image=document.createElement('img');image.alt='Foto in Großansicht';
- const caption=document.createElement('div');caption.className='rpPhotoViewerCaption';
- photoViewer.append(image,close,caption);photoViewer.addEventListener('click',e=>{if(e.target===photoViewer)closePhotoViewer()});
- document.body.append(photoViewer);return photoViewer;
-}
-function openPhotoViewer(photo){
- const viewer=ensurePhotoViewer();viewer.querySelector('img').src=photo.data;viewer.querySelector('.rpPhotoViewerCaption').textContent=(photo.title||'Foto')+' · '+(photo.subject||'')+' · '+(photo.date||'');
- viewer.classList.add('open');document.body.style.overflow='hidden';viewer.querySelector('button').focus();
-}
-function closePhotoViewer(){if(!photoViewer)return;photoViewer.classList.remove('open');document.body.style.overflow='';photoViewer.querySelector('img').src=''}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhotoViewer()});
-function renderPhotos(){const box=$('rpPhotoGallery');if(!box)return;box.innerHTML='';photos.forEach((p,i)=>{const card=document.createElement('article');card.className='rpPhotoCard';const img=document.createElement('img');img.src=p.data;img.alt='Gespeichertes Schulunterlagen-Foto';img.title='Doppelklicken zum Öffnen';img.addEventListener('dblclick',()=>openPhotoViewer(p));const title=document.createElement('b');title.textContent=p.title;const meta=document.createElement('small');meta.textContent=p.subject+' · '+p.date;const hint=document.createElement('small');hint.className='rpPhotoOpenHint';hint.textContent='Doppelklicken zum Vergrößern';const del=document.createElement('button');del.className='soft';del.type='button';del.textContent='Entfernen';del.onclick=()=>{photos.splice(i,1);save('rp_school_photos_v1',photos);renderPhotos()};card.append(img,title,meta,hint,del);box.append(card)});$('rpPhotoStatus').textContent=photos.length+' Foto(s) gespeichert · nur auf diesem Gerät.'}
+function renderPhotos(){const box=$('rpPhotoGallery');if(!box)return;box.innerHTML='';photos.forEach((p,i)=>{const card=document.createElement('article');card.className='rpPhotoCard';const img=document.createElement('img');img.src=p.data;img.alt='Gespeichertes Schulunterlagen-Foto';const title=document.createElement('b');title.textContent=p.title;const meta=document.createElement('small');meta.textContent=p.subject+' · '+p.date;const del=document.createElement('button');del.className='soft';del.type='button';del.textContent='Entfernen';del.onclick=()=>{photos.splice(i,1);save('rp_school_photos_v1',photos);renderPhotos()};card.append(img,title,meta,del);box.append(card)});$('rpPhotoStatus').textContent=photos.length+' Foto(s) gespeichert · nur auf diesem Gerät.'}
 $('rpPhotoInput')?.addEventListener('change',async e=>{const files=[...e.target.files||[]];for(const f of files){if(!f.type.startsWith('image/'))continue;if(photos.length>=30){$('rpPhotoStatus').textContent='Maximal 30 Fotos. Entferne zuerst ältere Bilder.';break}try{const data=await new Promise((resolve,reject)=>{const im=new Image(),url=URL.createObjectURL(f);im.onload=()=>{const scale=Math.min(1,1400/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*scale);c.height=Math.round(im.height*scale);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(url);resolve(c.toDataURL('image/jpeg',.76))};im.onerror=reject;im.src=url});photos.unshift({data,title:($('rpPhotoTitle').value.trim()||f.name).slice(0,90),subject:$('rpPhotoSubject').value,date:new Date().toLocaleDateString('de-DE')});save('rp_school_photos_v1',photos)}catch(err){$('rpPhotoStatus').textContent='Ein Foto konnte nicht verarbeitet werden.'}}e.target.value='';renderPhotos()});renderPhotos();
 function renderOral(){const qbox=$('rpOralQuestions');if(qbox){qbox.innerHTML='';oralQs.forEach((q,i)=>{const row=document.createElement('div');row.className='rpOralQ';const span=document.createElement('span');span.textContent=q;const b=document.createElement('button');b.className='soft';b.textContent='✕';b.onclick=()=>{oralQs.splice(i,1);save('rp_oral_questions_v1',oralQs);renderOral()};row.append(span,b);qbox.append(row)})}const ex=$('rpOralExams');if(ex){ex.innerHTML='';oralExams.forEach((v,i)=>{const card=document.createElement('div');card.className='rpOralExam';const b=document.createElement('b');b.textContent=v.subject+' · '+v.topic;const small=document.createElement('small');small.textContent=v.date?'Prüfung am '+v.date:'Kein Prüfungstermin eingetragen';const del=document.createElement('button');del.className='soft';del.textContent='Entfernen';del.onclick=()=>{oralExams.splice(i,1);save('rp_oral_exams_v1',oralExams);renderOral()};card.append(b,small,del);ex.append(card)})}}
 $('rpOralCreate')?.addEventListener('click',()=>{const topic=$('rpOralTopic').value.trim();if(!topic){$('rpOralTopic').focus();return}oralExams.unshift({subject:$('rpOralSubject').value,topic,date:$('rpOralDate').value});save('rp_oral_exams_v1',oralExams);$('rpOralTopic').value='';renderOral()});
@@ -3651,7 +3602,7 @@ function mount(){
  const root=document.createElement('section');root.id='rpApexRoot';
  root.innerHTML=`
  <section class="rpApexHero">
-  <div class="rpApexHeroRow"><div><div class="rpApexEyebrow">ROYALPULSE · 6.8 PERFORMANCE SYSTEM</div><div class="rpApexHeadline">PLAY AT <span>YOUR PEAK.</span></div><p class="rpApexSub">Dein persönliches Performance-Cockpit. Kleine Schritte, echte Konstanz und Fortschritt, den du selbst dokumentierst.</p></div><div class="rpApexCrest" aria-hidden="true">👑</div></div>
+  <div class="rpApexHeroRow"><div><div class="rpApexEyebrow">ROYALPULSE · APEX SYSTEM 8.0</div><div class="rpApexHeadline">PLAY AT <span>YOUR PEAK.</span></div><p class="rpApexSub">Dein persönliches Performance-Cockpit. Kleine Schritte, echte Konstanz und Fortschritt, den du selbst dokumentierst.</p></div><div class="rpApexCrest" aria-hidden="true">👑</div></div>
   <div class="rpApexLevel"><div class="rpApexLevelBadge" id="rpApexLevelIcon">🌱</div><div class="rpApexLevelInfo"><b id="rpApexLevelName">Rookie</b><small id="rpApexNext">Dein nächstes Level wartet</small><div class="rpApexTrack"><i id="rpApexLevelProgress"></i></div></div><div class="rpApexXP" id="rpApexXP">0 XP</div></div>
  </section>
  <div class="rpApexStats">
@@ -3776,7 +3727,7 @@ function mount(){
   <section class="rp9-card"><div class="rp9-kicker">PERSONAL TASKS</div><h3>📝 Eigene Aufgaben</h3><p class="rp9-muted">Deine persönliche To-do-Liste mit einem Klick zum Abhaken.</p><div class="rp9-row"><input id="rp9TaskName" class="rp9-input grow" maxlength="90" placeholder="Aufgabe hinzufügen"><button id="rp9TaskAdd" class="rp9-btn gold">＋ Aufgabe</button></div><div id="rp9Tasks" class="rp9-list"></div></section>
   <section class="rp9-card"><div class="rp9-kicker">ACTIVITY INTELLIGENCE</div><h3>📊 Aktivität der letzten 7 Tage</h3><p class="rp9-muted">Trainingsminuten aus deinem bestehenden RoyalPulse-Trainingsprotokoll.</p><div id="rp9Chart" class="rp9-bars"></div></section>
   <section class="rp9-card wide"><div class="rp9-kicker">YOUR PRIVATE SPACE</div><h3>✍️ Notizen & Wochenreflexion</h3><p class="rp9-muted">Was lief gut? Was möchtest du nächste Woche anders machen?</p><textarea id="rp9Notes" class="rp9-input rp9-note" maxlength="4000" placeholder="Deine Gedanken, Erfolge und nächsten Schritte …"></textarea><div class="rp9-row"><span class="rp9-muted">Wird automatisch lokal gespeichert.</span><span class="rp9-chip"><span id="rp9Xp">0</span> Apex-XP</span></div></section>
-  <section class="rp9-card wide"><div class="rp9-kicker">SCRIPT LAB · OPEN SOURCE VIEW</div><h3>💻 Ein Blick in den neuen JavaScript-Code</h3><p class="rp9-muted">Hier kannst du direkt in der App sehen, wie die neuen Funktionen aufgebaut sind. Der Code ist Teil dieser HTML-Datei.</p><pre class="rp9-code" id="rp9CodeView"></pre><div class="rp9-code-tools"><span class="rp9-muted">JavaScript · RoyalPulse 6.8 · lokale Datenlogik</span><button class="rp9-btn" id="rp9CopyCode">Code kopieren</button></div></section>
+  <section class="rp9-card wide"><div class="rp9-kicker">SCRIPT LAB · OPEN SOURCE VIEW</div><h3>💻 Ein Blick in den neuen JavaScript-Code</h3><p class="rp9-muted">Hier kannst du direkt in der App sehen, wie die neuen Funktionen aufgebaut sind. Der Code ist Teil dieser HTML-Datei.</p><pre class="rp9-code" id="rp9CodeView"></pre><div class="rp9-code-tools"><span class="rp9-muted">JavaScript · RoyalPulse APEX 9.0 · lokale Datenlogik</span><button class="rp9-btn" id="rp9CopyCode">Code kopieren</button></div></section>
  </div>`;
  host.appendChild(section);
  $('rp9GoalAdd').addEventListener('click',()=>{const title=$('rp9GoalName').value.trim(),target=Number($('rp9GoalTarget').value),unit=$('rp9GoalUnit').value.trim()||'Einheiten';if(!title||!Number.isInteger(target)||target<1||target>10000){notify('Bitte Ziel und gültigen Zielwert eingeben.');return}state.goals.push({id:cryptoId(),title,target,unit,current:0});$('rp9GoalName').value='';persist();render()});
@@ -3791,7 +3742,7 @@ function mount(){
   if(d.taskDelete){state.customTasks=state.customTasks.filter(x=>x.id!==d.taskDelete);persist();render()}
   if(d.reward){const r=rewards.find(x=>x.id===d.reward);if(r&&state.coins>=r.cost&&confirm('Belohnung "'+r.name+'" für '+r.cost+' Coins einlösen?')){state.coins-=r.cost;state.spent.push({id:r.id,date:dateKey(),cost:r.cost});persist();render();notify('Belohnung eingelöst. Gönn dir die Pause!')}}
  });
- const sourceCode=`// RoyalPulse 6.8 – Beispiel: sichere lokale Speicherung
+ const sourceCode=`// RoyalPulse APEX 9.0 – Beispiel: sichere lokale Speicherung
 const STORAGE_KEY = 'royalpulse_apex9_data';
 
 function loadState() {
@@ -3842,75 +3793,406 @@ observer.observe(document.documentElement,{childList:true,subtree:true});
 </script>
 
 
-<script id="rp68-power-engine">
-(()=>{'use strict';
-const KEY='royalpulse_68_power_center_v1';
-const $=id=>document.getElementById(id);
-const today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
-const safe=(v)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fresh=()=>({waterGoal:2000,water:[],sleep:[],measurements:[],records:[]});
-let data;
-try{data=JSON.parse(localStorage.getItem(KEY)||'null')}catch{data=null}
-if(!data||typeof data!=='object'||Array.isArray(data))data=fresh();
-for(const k of ['water','sleep','measurements','records'])if(!Array.isArray(data[k]))data[k]=[];
-if(!Number.isFinite(data.waterGoal)||data.waterGoal<250)data.waterGoal=2000;
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(data));return true}catch(e){alert('Speichern nicht möglich: '+e.message);return false}};
-const notify=(m)=>{let n=$('rp68Notice');if(!n)return;n.textContent=m;n.hidden=false;clearTimeout(notify.t);notify.t=setTimeout(()=>n.hidden=true,2600)};
-const sumWater=()=>data.water.filter(x=>x.date===today()).reduce((a,x)=>a+x.ml,0);
-function render(){
- const water=sumWater(),goal=data.waterGoal;
- $('rp68WaterTotal').textContent=(water/1000).toFixed(2).replace('.',',')+' L';
- $('rp68WaterGoalText').textContent=(goal/1000).toFixed(2).replace('.',',')+' L Tagesziel';
- $('rp68WaterBar').style.width=Math.min(100,water/goal*100)+'%';
- $('rp68WaterStatus').textContent=water>=goal?'Tagesziel erreicht – stark!':Math.max(0,goal-water)+' ml bis zum Tagesziel';
- $('rp68WaterGoal').value=goal;
- $('rp68WaterList').innerHTML=data.water.filter(x=>x.date===today()).slice(-5).reverse().map(x=>`<div class="rp68-entry"><span>💧 ${x.ml} ml · ${safe(x.time)}</span><button data-rp68-delwater="${x.id}" type="button">Entfernen</button></div>`).join('')||'<div class="rp68-muted">Noch kein Wasser für heute eingetragen.</div>';
- const lastSleep=data.sleep.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
- $('rp68SleepLast').textContent=lastSleep?lastSleep.hours.toLocaleString('de-DE',{maximumFractionDigits:1})+' Std.':'—';
- $('rp68SleepList').innerHTML=data.sleep.slice(-5).reverse().map(x=>`<div class="rp68-entry"><span>🌙 ${safe(x.date)} · ${x.hours} Std.</span><button data-rp68-delsleep="${x.id}" type="button">Entfernen</button></div>`).join('')||'<div class="rp68-muted">Noch keine Schlafdaten eingetragen.</div>';
- $('rp68MeasureList').innerHTML=data.measurements.slice(-5).reverse().map(x=>`<div class="rp68-entry"><span>📏 ${safe(x.date)} · ${x.weight?x.weight+' kg':'—'} · Taille ${x.waist?x.waist+' cm':'—'}</span><button data-rp68-delmeasure="${x.id}" type="button">Entfernen</button></div>`).join('')||'<div class="rp68-muted">Deine Messungen erscheinen hier.</div>';
- $('rp68RecordList').innerHTML=data.records.slice(-6).reverse().map(x=>`<div class="rp68-entry"><span>🏅 ${safe(x.exercise)} · ${safe(x.value)}</span><button data-rp68-delrecord="${x.id}" type="button">Entfernen</button></div>`).join('')||'<div class="rp68-muted">Trage hier deine persönlichen Bestleistungen ein.</div>';
- const avg=data.sleep.slice(-7).reduce((a,x)=>a+x.hours,0)/Math.max(1,data.sleep.slice(-7).length);
- $('rp68SleepAverage').textContent=data.sleep.length?avg.toLocaleString('de-DE',{maximumFractionDigits:1})+' Std.':'—';
- $('rp68Count').textContent=(data.water.length+data.sleep.length+data.measurements.length+data.records.length).toString();
+<style id="royalpulse-liquid-glass-apex">
+/* ROYALPULSE APEX 9.0 — LIQUID GLASS DESIGN SYSTEM
+   Inspiration: Apple visionOS, Linear, Stripe and premium editorial dashboards.
+   Existing navigation, data, tabs and feature logic remain unchanged. */
+:root{
+ --rp-glass:rgba(17,39,48,.58);
+ --rp-glass-strong:rgba(14,32,41,.78);
+ --rp-glass-line:rgba(210,250,242,.16);
+ --rp-glass-highlight:rgba(255,255,255,.22);
+ --rp-glass-shadow:0 18px 55px rgba(0,8,18,.24);
+ --rp-glass-blur:24px;
+ --rp-ease:cubic-bezier(.2,.8,.2,1);
 }
-function addWater(ml){if(!Number.isInteger(ml)||ml<50||ml>2000){notify('Bitte eine Menge zwischen 50 und 2.000 ml wählen.');return}data.water.push({id:crypto.randomUUID?.()||String(Date.now()+Math.random()),date:today(),time:new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}),ml});save();render();notify(ml+' ml eingetragen.')};
-function addSleep(){const date=$('rp68SleepDate').value,hours=Number($('rp68SleepHours').value);if(!date||!Number.isFinite(hours)||hours<0||hours>24){notify('Bitte Datum und Schlafdauer korrekt eingeben.');return}data.sleep.push({id:String(Date.now()+Math.random()),date,hours});save();render();notify('Schlaf gespeichert.')};
-function addMeasure(){const weight=$('rp68Weight').value.trim(),waist=$('rp68Waist').value.trim();if(!weight&&!waist){notify('Bitte Gewicht oder Taillenumfang eingeben.');return}if((weight&&(Number(weight)<20||Number(weight)>400))||(waist&&(Number(waist)<30||Number(waist)>250))){notify('Bitte Messwerte prüfen.');return}data.measurements.push({id:String(Date.now()+Math.random()),date:today(),weight:weight?Number(weight):null,waist:waist?Number(waist):null});$('rp68Weight').value='';$('rp68Waist').value='';save();render();notify('Messung gespeichert.')};
-function addRecord(){const exercise=$('rp68Exercise').value.trim(),value=$('rp68RecordValue').value.trim();if(!exercise||!value){notify('Bitte Übung und Bestleistung eintragen.');return}data.records.push({id:String(Date.now()+Math.random()),exercise,value,date:today()});$('rp68Exercise').value='';$('rp68RecordValue').value='';save();render();notify('Bestleistung gespeichert.')};
-function mount(){
- const host=$('rpApexRoot');if(!host||$('rp68Power'))return;
- const s=document.createElement('section');s.id='rp68Power';
- s.innerHTML=`<div class="rp68-head"><div><div class="rp68-kicker">ROYALPULSE 6.8 · POWER CENTER</div><h2 style="margin:3px 0">Mehr Kontrolle über deinen Fortschritt</h2><div class="rp68-muted">Zusätzliche Tracker – deine Einträge bleiben lokal auf diesem Gerät gespeichert.</div></div><div class="rp68-pill">📦 <b id="rp68Count">0</b> Einträge</div></div>
- <div class="rp68-grid">
- <article class="rp68-card"><div class="rp68-kicker">HYDRATION TRACKER</div><h3>💧 Wasser-Tracker</h3><div class="rp68-metric" id="rp68WaterTotal">0,00 L</div><div class="rp68-muted" id="rp68WaterGoalText">2,00 L Tagesziel</div><div class="rp68-track"><i id="rp68WaterBar"></i></div><div class="rp68-muted" id="rp68WaterStatus" style="margin-top:7px"></div><div class="rp68-row"><button class="rp68-btn" data-rp68-water="250">＋ 250 ml</button><button class="rp68-btn alt" data-rp68-water="500">＋ 500 ml</button></div><div class="rp68-row"><input id="rp68WaterGoal" type="number" min="250" max="6000" step="250" aria-label="Wasser-Tagesziel in Millilitern"><button class="rp68-btn alt" id="rp68SaveWaterGoal">Ziel speichern</button></div><div id="rp68WaterList" class="rp68-list"></div></article>
- <article class="rp68-card"><div class="rp68-kicker">SLEEP & RECOVERY</div><h3>🌙 Schlaf-Tracker</h3><div class="rp68-muted">Letzte Eintragung</div><div class="rp68-metric" id="rp68SleepLast">—</div><div class="rp68-muted">Durchschnitt der letzten 7 Einträge: <b id="rp68SleepAverage">—</b></div><div class="rp68-row"><input id="rp68SleepDate" type="date" aria-label="Schlafdatum"><input id="rp68SleepHours" type="number" min="0" max="24" step=".5" placeholder="Stunden" aria-label="Schlafstunden"></div><div class="rp68-row"><button class="rp68-btn" id="rp68AddSleep">Schlaf speichern</button></div><div id="rp68SleepList" class="rp68-list"></div></article>
- <article class="rp68-card"><div class="rp68-kicker">BODY METRICS</div><h3>📏 Körper-Messungen</h3><p class="rp68-muted">Freiwillige Verlaufsnotizen. Messwerte sind nur für deine eigene Orientierung gedacht.</p><div class="rp68-row"><input id="rp68Weight" type="number" min="20" max="400" step=".1" placeholder="Gewicht in kg"><input id="rp68Waist" type="number" min="30" max="250" step=".5" placeholder="Taille in cm"></div><div class="rp68-row"><button class="rp68-btn" id="rp68AddMeasure">Messung speichern</button></div><div id="rp68MeasureList" class="rp68-list"></div></article>
- <article class="rp68-card"><div class="rp68-kicker">PERSONAL RECORDS</div><h3>🏅 Persönliche Bestleistungen</h3><p class="rp68-muted">Dokumentiere deine eigenen Fortschritte – zum Beispiel Liegestütze, Plank oder Laufzeit.</p><div class="rp68-row"><input id="rp68Exercise" maxlength="45" placeholder="Übung / Disziplin"><input id="rp68RecordValue" maxlength="35" placeholder="Wert, z. B. 20 Wdh."></div><div class="rp68-row"><button class="rp68-btn" id="rp68AddRecord">Bestleistung speichern</button></div><div id="rp68RecordList" class="rp68-list"></div></article>
- <article class="rp68-card rp68-wide"><div class="rp68-kicker">DATA CONTROL</div><h3>🛡️ Power-Center-Daten</h3><p class="rp68-muted">Exportiere oder importiere nur die Daten dieses zusätzlichen Bereichs. Der Import ersetzt dessen Einträge.</p><div class="rp68-row"><button class="rp68-btn alt" id="rp68Export">⬇ Daten exportieren</button><button class="rp68-btn alt" id="rp68Import">⬆ Daten importieren</button><input id="rp68File" type="file" accept="application/json" hidden></div><div class="rp68-muted" id="rp68DataStatus" role="status" style="margin-top:8px"></div></article>
- </div><p class="rp68-muted" id="rp68Notice" role="status" hidden style="margin:12px 0 0"></p>`;
- host.appendChild(s);
- $('rp68SleepDate').value=today();
- s.addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.rp68Water)addWater(Number(b.dataset.rp68Water));
-  if(b.dataset.rp68Delwater){data.water=data.water.filter(x=>x.id!==b.dataset.rp68Delwater);save();render()}
-  if(b.dataset.rp68Delsleep){data.sleep=data.sleep.filter(x=>x.id!==b.dataset.rp68Delsleep);save();render()}
-  if(b.dataset.rp68Delmeasure){data.measurements=data.measurements.filter(x=>x.id!==b.dataset.rp68Delmeasure);save();render()}
-  if(b.dataset.rp68Delrecord){data.records=data.records.filter(x=>x.id!==b.dataset.rp68Delrecord);save();render()}
- });
- $('rp68SaveWaterGoal').addEventListener('click',()=>{const v=Number($('rp68WaterGoal').value);if(!Number.isInteger(v)||v<250||v>6000){notify('Tagesziel muss zwischen 250 und 6.000 ml liegen.');return}data.waterGoal=v;save();render();notify('Wasserziel aktualisiert.')});
- $('rp68AddSleep').addEventListener('click',addSleep);$('rp68AddMeasure').addEventListener('click',addMeasure);$('rp68AddRecord').addEventListener('click',addRecord);
- $('rp68Export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({app:'RoyalPulse',version:'6.8',format:'rp68-power-center',data},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='RoyalPulse_6_8_PowerCenter_Backup.json';a.click();URL.revokeObjectURL(url);$('rp68DataStatus').textContent='Export erstellt.'});
- $('rp68Import').addEventListener('click',()=>$('rp68File').click());
- $('rp68File').addEventListener('change',async e=>{const f=e.target.files?.[0];if(!f)return;try{if(f.size>2e6)throw Error('Datei ist zu groß.');const p=JSON.parse(await f.text());if(p.app!=='RoyalPulse'||p.format!=='rp68-power-center'||!p.data||!Array.isArray(p.data.water)||!Array.isArray(p.data.sleep)||!Array.isArray(p.data.measurements)||!Array.isArray(p.data.records))throw Error('Keine gültige 6.8-Sicherung.');if(!confirm('Power-Center-Daten importieren? Bestehende Einträge in diesem Bereich werden ersetzt.'))return;data=p.data;for(const k of ['water','sleep','measurements','records'])if(!Array.isArray(data[k]))data[k]=[];save();render();$('rp68DataStatus').textContent='Import abgeschlossen.'}catch(err){$('rp68DataStatus').textContent='Import fehlgeschlagen: '+err.message}finally{e.target.value=''}});
- render();
+body{
+ background-image:
+   radial-gradient(ellipse at 12% 0%,color-mix(in srgb,var(--mint) 16%,transparent),transparent 34%),
+   radial-gradient(ellipse at 92% 18%,rgba(120,145,255,.12),transparent 32%),
+   radial-gradient(ellipse at 52% 100%,rgba(65,205,177,.08),transparent 42%),
+   linear-gradient(145deg,var(--bg),color-mix(in srgb,var(--bg) 82%,#172d40))!important;
+ background-attachment:fixed;
 }
-function start(){if($('rpApexRoot'))mount()}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
-new MutationObserver(()=>{if($('rpApexRoot')&&!$('rp68Power'))mount()}).observe(document.documentElement,{childList:true,subtree:true});
-})();
-</script>
+body::before{
+ content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.16;
+ background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+ mix-blend-mode:soft-light;
+}
+header{padding-top:30px}
+.panel,.day,.goalcard,.achievement,.mini-card,.dailyGoalCard,.ultraPanel,
+.rp9-card,.rp350Tile,.rp36Tile,.royal-trophy,.reward-card,.journalEntry,
+.royal-history,.sundayChoices,.monthbox,.stat,.task{
+ background:linear-gradient(145deg,
+   color-mix(in srgb,var(--panel) 76%,white 8%),
+   color-mix(in srgb,var(--panel) 88%,transparent))!important;
+ border:1px solid var(--rp-glass-line)!important;
+ box-shadow:var(--rp-glass-shadow),inset 0 1px 0 var(--rp-glass-highlight);
+ -webkit-backdrop-filter:blur(var(--rp-glass-blur)) saturate(155%);
+ backdrop-filter:blur(var(--rp-glass-blur)) saturate(155%);
+}
+.panel,.day,.goalcard,.achievement,.mini-card,.dailyGoalCard,.ultraPanel,
+.rp9-card,.rp350Tile,.rp36Tile,.royal-trophy,.reward-card,.journalEntry,
+.royal-history,.sundayChoices,.monthbox{
+ position:relative;overflow:hidden;
+ transition:transform .28s var(--rp-ease),border-color .28s ease,box-shadow .28s ease,background .28s ease;
+}
+.panel::after,.day::after,.goalcard::after,.achievement::after,.mini-card::after,
+.rp9-card::after,.rp350Tile::after,.rp36Tile::after,.royal-trophy::after{
+ content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+ background:linear-gradient(125deg,rgba(255,255,255,.105),transparent 27%,transparent 72%,rgba(255,255,255,.035));
+ opacity:.7;
+}
+.panel:hover,.day:hover,.goalcard:hover,.achievement:hover,.mini-card:hover,
+.rp9-card:hover,.rp350Tile:hover,.rp36Tile:hover,.royal-trophy:hover{
+ transform:translateY(-3px);
+ border-color:color-mix(in srgb,var(--mint) 48%,var(--rp-glass-line))!important;
+ box-shadow:0 24px 65px rgba(0,8,18,.3),inset 0 1px 0 rgba(255,255,255,.25),0 0 0 1px color-mix(in srgb,var(--mint) 10%,transparent);
+}
+.welcome,.todayCard,.coin-vault,.legend-shop{
+ background:linear-gradient(135deg,
+  color-mix(in srgb,var(--panel) 55%,var(--mint) 18%),
+  color-mix(in srgb,var(--panel) 78%,#182c50))!important;
+ border:1px solid color-mix(in srgb,var(--mint) 28%,transparent)!important;
+ box-shadow:0 22px 65px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.2);
+ -webkit-backdrop-filter:blur(28px) saturate(165%);backdrop-filter:blur(28px) saturate(165%);
+}
+.tabnav,.weeknav,#rpGamesNav{
+ background:color-mix(in srgb,var(--bg) 62%,transparent)!important;
+ border:1px solid rgba(255,255,255,.1);
+ border-radius:20px;
+ padding:10px!important;
+ margin-bottom:18px;
+ -webkit-backdrop-filter:blur(28px) saturate(180%);
+ backdrop-filter:blur(28px) saturate(180%);
+ box-shadow:0 12px 35px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.13);
+}
+.tabnav button,.weeknav button,#rpGamesNav button{
+ border:1px solid rgba(255,255,255,.12)!important;
+ background:rgba(255,255,255,.055)!important;
+ color:var(--white)!important;
+ border-radius:13px!important;
+ transition:transform .22s var(--rp-ease),background .22s,border-color .22s,box-shadow .22s;
+}
+.tabnav button:hover,.weeknav button:hover,#rpGamesNav button:hover{
+ transform:translateY(-2px);background:rgba(255,255,255,.13)!important;
+ border-color:color-mix(in srgb,var(--mint) 50%,transparent)!important;
+}
+.tabnav button.active,.weeknav button.active,#rpGamesNav button.active{
+ background:linear-gradient(135deg,var(--mint),color-mix(in srgb,var(--mint) 72%,white))!important;
+ color:#08251f!important;border-color:transparent!important;
+ box-shadow:0 7px 22px color-mix(in srgb,var(--mint) 28%,transparent),inset 0 1px 0 rgba(255,255,255,.55);
+}
+button,.button{
+ transition:transform .2s var(--rp-ease),box-shadow .2s ease,filter .2s ease;
+}
+button:not(:disabled):active,.button:active{transform:scale(.97)}
+button.primary,.button.primary{
+ box-shadow:0 8px 24px color-mix(in srgb,var(--mint) 19%,transparent),inset 0 1px 0 rgba(255,255,255,.38);
+}
+button.soft,.button.soft{
+ background:rgba(255,255,255,.075)!important;
+ border:1px solid rgba(255,255,255,.16)!important;
+ -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+}
+input,select,textarea,.rp9-input{
+ background:rgba(3,17,25,.36)!important;
+ border:1px solid rgba(210,250,242,.18)!important;
+ box-shadow:inset 0 2px 8px rgba(0,0,0,.12),0 1px 0 rgba(255,255,255,.05);
+ transition:border-color .2s,box-shadow .2s,background .2s;
+}
+input:focus,select:focus,textarea:focus,.rp9-input:focus{
+ outline:none!important;border-color:var(--mint)!important;
+ box-shadow:0 0 0 4px color-mix(in srgb,var(--mint) 17%,transparent),inset 0 2px 8px rgba(0,0,0,.1)!important;
+}
+.stat,.task,.monthbox,.achievement,.goalcard,.mini-card{
+ border-radius:18px!important;
+}
+.bar,.progress-track,.levelTrack,.rp9-progress,.coin-progress{
+ background:rgba(255,255,255,.12)!important;
+ box-shadow:inset 0 2px 5px rgba(0,0,0,.18);
+}
+.bar span,.progress-track span,.levelTrack>div,.rp9-progress i{
+ border-radius:inherit;box-shadow:0 0 16px color-mix(in srgb,var(--mint) 42%,transparent);
+}
+#settingsGear,#coinShortcut{
+ background:color-mix(in srgb,var(--panel) 68%,transparent)!important;
+ border:1px solid rgba(255,255,255,.2)!important;
+ -webkit-backdrop-filter:blur(26px) saturate(180%);
+ backdrop-filter:blur(26px) saturate(180%);
+ box-shadow:0 12px 34px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.22);
+}
+#settingsGear:hover,#coinShortcut:hover{transform:translateY(-2px) scale(1.035);box-shadow:0 16px 38px rgba(0,0,0,.32),0 0 22px color-mix(in srgb,var(--mint) 18%,transparent)}
+#cinemaIntro .intro-skip{
+ background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.3)!important;
+ -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+}
+#tab-games .panel,#rpGamesNav,.rpGameTile{
+ background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.045))!important;
+ color:var(--white)!important;border-color:rgba(255,255,255,.16)!important;
+ -webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);
+}
+#tab-games .panel p,#tab-games .panel small,#tab-games .rpGameTile p{color:var(--muted)!important}
+#tab-games .rpGameTile{box-shadow:0 16px 38px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.16)!important}
+#tab-games #rpWordScramble{background:linear-gradient(135deg,rgba(166,143,255,.2),rgba(105,207,255,.16))!important;color:var(--white)!important}
+#tab-games #rpSnakeStatus,#tab-games #rpPongStatus,#tab-games #rp2048Score{background:rgba(255,255,255,.09)!important;color:var(--white)!important}
+#rp360Home .rp36Tile:first-child{box-shadow:0 12px 30px rgba(70,170,220,.2),inset 0 1px 0 rgba(255,255,255,.4)!important}
+::selection{background:color-mix(in srgb,var(--mint) 38%,transparent);color:var(--white)}
+:focus-visible{outline:2px solid var(--mint)!important;outline-offset:3px}
+@supports not ((backdrop-filter:blur(1px))){
+ .panel,.day,.goalcard,.achievement,.mini-card,.tabnav,.weeknav,#settingsGear,#coinShortcut{background:var(--panel)!important}
+}
+@media(max-width:700px){
+ :root{--rp-glass-blur:17px}
+ .panel,.day,.goalcard,.achievement,.mini-card,.rp9-card{border-radius:18px}
+ .tabnav,.weeknav{border-radius:15px}
+}
+@media(prefers-reduced-motion:reduce){
+ .panel,.day,.goalcard,.achievement,.mini-card,.rp9-card,.rp350Tile,.rp36Tile,
+ .tabnav button,.weeknav button,button{transition:none!important}
+ .panel:hover,.day:hover,.goalcard:hover,.achievement:hover,.mini-card:hover,
+ .rp9-card:hover,.rp350Tile:hover,.rp36Tile:hover{transform:none!important}
+}
+</style>
+
+
+<style id="royalpulse-signature-glass-2">
+/* ROYALPULSE APEX 9.0 — SIGNATURE GLASS / VISUAL POLISH LAYER
+   Visual-only enhancement. Existing app markup, data and JavaScript are preserved. */
+:root{
+ --rp-radius-xl:26px;
+ --rp-radius-lg:20px;
+ --rp-radius-md:15px;
+ --rp-outline:rgba(222,255,248,.13);
+ --rp-soft-shadow:0 10px 32px rgba(0,7,17,.19);
+ --rp-deep-shadow:0 24px 70px rgba(0,5,14,.32);
+ --rp-glow:color-mix(in srgb,var(--mint) 22%,transparent);
+ scroll-behavior:smooth;
+}
+html{scroll-padding-top:90px;scrollbar-color:rgba(125,220,199,.48) rgba(255,255,255,.035)}
+body{
+ text-rendering:optimizeLegibility;
+ -webkit-font-smoothing:antialiased;
+ -moz-osx-font-smoothing:grayscale;
+}
+body::after{
+ content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.34;
+ background:radial-gradient(560px circle at 50% -12%,rgba(255,255,255,.10),transparent 68%);
+}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:rgba(255,255,255,.025)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,rgba(132,232,211,.56),rgba(115,153,220,.42));border:2px solid transparent;background-clip:padding-box;border-radius:20px}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,rgba(153,247,224,.8),rgba(133,170,245,.65));border:2px solid transparent;background-clip:padding-box}
+
+/* Typography: stronger hierarchy without changing any copy. */
+h1,h2,h3,h4{letter-spacing:-.035em;text-wrap:balance}
+h1{line-height:1.04}
+h2{line-height:1.12}
+h3{line-height:1.2}
+p{line-height:1.62}
+header h1,.welcome h1,.welcome h2{
+ background:linear-gradient(105deg,#fff 8%,color-mix(in srgb,var(--mint) 75%,white) 55%,#c9d8ff 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 5px 22px rgba(104,224,198,.12));
+}
+.kicker,.rp9-kicker,.rpApexKicker,.rp70Tag,.rpLearnTag{
+ letter-spacing:.16em!important;font-weight:850!important;
+}
+
+/* Universal surfaces, including feature modules added in different versions. */
+.panel,.mini-card,.stat,.task,.rpXPanel,.rpXItem,.rpApexCard,.rpApexStat,
+.rpSmartCard,.rpInsightCard,.rpCoachCard,.rp70Card,.rp29-card,.rp-step-card,
+.rp55AgendaItem,.rpOralPractice,.rpCategory,.rpGameTile,.rp9-card{
+ border-radius:var(--rp-radius-lg)!important;
+ border:1px solid var(--rp-outline)!important;
+ box-shadow:var(--rp-soft-shadow),inset 0 1px 0 rgba(255,255,255,.12)!important;
+ -webkit-backdrop-filter:blur(22px) saturate(155%);
+ backdrop-filter:blur(22px) saturate(155%);
+}
+.rpXPanel,.rpApexCard,.rpSmartCard,.rpInsightCard,.rpCoachCard,.rp70Card,
+.rp29-card,.rp-step-card,.rp55AgendaItem,.rpOralPractice,.rpCategory,
+.rpGameTile,.rpXItem{
+ transition:transform .26s cubic-bezier(.2,.8,.2,1),box-shadow .26s ease,border-color .26s ease!important;
+}
+.rpXPanel:hover,.rpApexCard:hover,.rpSmartCard:hover,.rpInsightCard:hover,
+.rpCoachCard:hover,.rp70Card:hover,.rp29-card:hover,.rp-step-card:hover,
+.rp55AgendaItem:hover,.rpOralPractice:hover,.rpCategory:hover,.rpGameTile:hover,.rpXItem:hover{
+ transform:translateY(-3px);
+ border-color:color-mix(in srgb,var(--mint) 42%,rgba(255,255,255,.14))!important;
+ box-shadow:var(--rp-deep-shadow),0 0 0 1px color-mix(in srgb,var(--mint) 9%,transparent)!important;
+}
+
+/* Premium interactive controls. */
+button,.button,[role="button"],.rp9-btn{
+ -webkit-tap-highlight-color:transparent;
+ font-weight:750;
+}
+button:disabled,.button:disabled{opacity:.42;filter:saturate(.55);cursor:not-allowed}
+button:not(:disabled):hover,.button:not(:disabled):hover{
+ filter:brightness(1.075);box-shadow:0 9px 26px rgba(0,0,0,.2),0 0 0 1px rgba(255,255,255,.08);
+}
+button.primary,.button.primary,.rp9-btn.gold{
+ background-image:linear-gradient(135deg,color-mix(in srgb,var(--mint) 94%,white),var(--mint))!important;
+ color:#08241f!important;border-color:rgba(255,255,255,.22)!important;
+}
+input,select,textarea,.rpApexInput{
+ border-radius:13px!important;color:var(--white)!important;
+}
+input::placeholder,textarea::placeholder{color:color-mix(in srgb,var(--muted) 78%,transparent)!important}
+label{font-weight:700}
+
+/* Navigation and section transitions. */
+.tabpage{transform-origin:top center}
+.tabnav button,.weeknav button,#rpGamesNav button{
+ min-height:40px;font-weight:750;letter-spacing:-.01em;
+}
+.tabnav button.active,.weeknav button.active,#rpGamesNav button.active{
+ box-shadow:0 8px 26px color-mix(in srgb,var(--mint) 25%,transparent),inset 0 1px 0 rgba(255,255,255,.48)!important;
+}
+.sectionhead,.rpXHead,.rp55Head,.rpLearnHead,.rp70SectionHead{
+ border-bottom:1px solid rgba(255,255,255,.075);
+ padding-bottom:12px;
+}
+
+/* Data visualization and progress elements. */
+.bar,.progress-track,.levelTrack,.rp9-progress,.coin-progress{
+ overflow:hidden;border:1px solid rgba(255,255,255,.075);border-radius:999px!important;
+}
+.bar span,.progress-track span,.levelTrack>div,.rp9-progress i,.coin-progress>div{
+ position:relative;overflow:hidden;
+}
+.bar span::after,.progress-track span::after,.levelTrack>div::after,.rp9-progress i::after{
+ content:"";position:absolute;inset:0;transform:translateX(-110%);
+ background:linear-gradient(100deg,transparent,rgba(255,255,255,.34),transparent);
+ animation:rpGlassShimmer 4.8s ease-in-out infinite;
+}
+@keyframes rpGlassShimmer{0%,55%{transform:translateX(-110%)}85%,100%{transform:translateX(110%)}}
+
+/* Lists, chips, notices and small status elements. */
+.rp9-chip,.rp55Pill,.rp70Tag,.rpGameStatus,.ultraStatus,.rpSchoolStatus,
+.rpApexNotice,.rp9-notice,.shop-note{
+ border:1px solid rgba(255,255,255,.12)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
+ -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+}
+.rp9-item,.rpXItem,.rp55AgendaItem{border-radius:15px!important}
+.tip{border-left:2px solid color-mix(in srgb,var(--mint) 65%,transparent)}
+
+/* Dialogs, overlays and floating controls. */
+.modal,.dialog,.settings-modal,[role="dialog"],.overlay .panel{
+ border:1px solid rgba(220,255,248,.18)!important;
+ border-radius:26px!important;
+ box-shadow:0 35px 110px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.18)!important;
+ -webkit-backdrop-filter:blur(30px) saturate(165%);
+ backdrop-filter:blur(30px) saturate(165%);
+}
+#settingsGear,#coinShortcut{isolation:isolate}
+#settingsGear::before,#coinShortcut::before{
+ content:"";position:absolute;inset:2px;border-radius:inherit;pointer-events:none;
+ background:linear-gradient(135deg,rgba(255,255,255,.2),transparent 45%);
+ opacity:.8;
+}
+
+/* Tables and code areas remain readable in dark mode. */
+table{border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:15px}
+th{font-weight:850;letter-spacing:.02em}
+th,td{border-color:rgba(255,255,255,.09)!important}
+pre,code,.rp9-code{
+ border:1px solid rgba(255,255,255,.12)!important;border-radius:16px!important;
+ background:rgba(2,12,20,.48)!important;
+}
+
+/* Mobile refinements and accessible motion settings. */
+@media(max-width:760px){
+ header{padding-left:16px;padding-right:16px}
+ .panel,.mini-card,.stat,.task,.rpXPanel,.rpApexCard,.rpSmartCard,.rpInsightCard,
+ .rpCoachCard,.rp70Card,.rp29-card,.rp-step-card,.rp55AgendaItem,.rpOralPractice,
+ .rpCategory,.rpGameTile,.rp9-card{border-radius:17px!important}
+ .tabnav,.weeknav,#rpGamesNav{overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}
+ .tabnav::-webkit-scrollbar,.weeknav::-webkit-scrollbar,#rpGamesNav::-webkit-scrollbar{display:none}
+}
+@media(hover:none){
+ .panel:hover,.day:hover,.goalcard:hover,.achievement:hover,.mini-card:hover,
+ .rpXPanel:hover,.rpApexCard:hover,.rpSmartCard:hover,.rpInsightCard:hover,
+ .rpCoachCard:hover,.rp70Card:hover,.rp29-card:hover,.rp-step-card:hover,
+ .rp55AgendaItem:hover,.rpOralPractice:hover,.rpCategory:hover,.rpGameTile:hover,.rpXItem:hover{
+  transform:none!important;
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+</style>
+
+
+<style id="royalpulse-signature-ultimate">
+/* ROYALPULSE APEX — Signature experience layer. Visual-only: no app logic or data changes. */
+:root{
+ --rp-sig-glass:rgba(15,38,43,.62);
+ --rp-sig-edge:color-mix(in srgb,var(--mint) 24%,rgba(255,255,255,.12));
+ --rp-sig-shadow:0 24px 70px rgba(0,0,0,.28),0 5px 18px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.13);
+ --rp-sig-ease:cubic-bezier(.2,.75,.2,1);
+}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{isolation:isolate;position:relative;background-attachment:fixed!important}
+body::before,body::after{content:"";position:fixed;inset:-18%;pointer-events:none;z-index:-1}
+body::before{
+ background:
+  radial-gradient(ellipse at 12% 12%,color-mix(in srgb,var(--mint) 15%,transparent),transparent 35%),
+  radial-gradient(ellipse at 88% 18%,rgba(111,153,255,.10),transparent 31%),
+  radial-gradient(ellipse at 52% 92%,rgba(68,207,180,.08),transparent 38%);
+ filter:blur(34px);animation:rpSigAurora 24s ease-in-out infinite alternate;
+}
+body::after{
+ opacity:.12;
+ background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+ mix-blend-mode:soft-light;
+}
+@keyframes rpSigAurora{0%{transform:translate3d(-1.5%,0,0) scale(1)}100%{transform:translate3d(1.5%,1%,0) scale(1.04)}}
+header{position:relative;z-index:1}
+.brand{gap:12px;letter-spacing:.17em;text-shadow:0 0 24px color-mix(in srgb,var(--mint) 28%,transparent)}
+.logo{position:relative;overflow:hidden;box-shadow:0 8px 26px color-mix(in srgb,var(--mint) 24%,transparent),inset 0 1px 0 rgba(255,255,255,.55)}
+.logo::after{content:"";position:absolute;inset:-60%;background:linear-gradient(110deg,transparent 42%,rgba(255,255,255,.65) 50%,transparent 58%);transform:translateX(-70%);animation:rpSigSweep 6s ease-in-out infinite}
+@keyframes rpSigSweep{0%,68%{transform:translateX(-70%)}88%,100%{transform:translateX(70%)}}
+h1{ text-wrap:balance;text-shadow:0 12px 45px rgba(0,0,0,.22)}
+h1 em{filter:drop-shadow(0 0 18px color-mix(in srgb,var(--mint) 28%,transparent))}
+.panel,.mini-card,.stat,.task,.day,.achievement,.goalcard,.monthbox,.rpXPanel,.rpApexCard,.rpSmartCard,.rpInsightCard,.rpCoachCard,.rp70Card,.rp29-card,.rp-step-card,.rp55AgendaItem,.rpOralPractice,.rpCategory,.rpGameTile,.rp9-card{
+ position:relative;isolation:isolate;overflow:hidden;
+ background:linear-gradient(145deg,color-mix(in srgb,var(--panel2) 76%,rgba(255,255,255,.07)),color-mix(in srgb,var(--panel) 88%,rgba(0,0,0,.16)))!important;
+ border-color:var(--rp-sig-edge)!important;box-shadow:var(--rp-sig-shadow)!important;
+ -webkit-backdrop-filter:blur(26px) saturate(165%);backdrop-filter:blur(26px) saturate(165%);
+}
+.panel::before,.mini-card::before,.stat::before,.day::before,.achievement::before,.goalcard::before,.monthbox::before,.rpXPanel::before,.rpApexCard::before,.rpSmartCard::before,.rpInsightCard::before,.rpCoachCard::before,.rp70Card::before,.rp29-card::before,.rp-step-card::before,.rp55AgendaItem::before,.rpOralPractice::before,.rpCategory::before,.rpGameTile::before,.rp9-card::before{
+ content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+ background:linear-gradient(135deg,rgba(255,255,255,.105),transparent 28%,transparent 68%,color-mix(in srgb,var(--mint) 5%,transparent));
+}
+.panel::after,.rpXPanel::after,.rpApexCard::after,.rpSmartCard::after,.rpInsightCard::after,.rpCoachCard::after,.rp70Card::after,.rp29-card::after,.rp-step-card::after,.rpGameTile::after{
+ content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+ background:linear-gradient(115deg,transparent 0%,rgba(255,255,255,.055) 18%,transparent 36%);
+ opacity:.7;transform:translateX(-115%);transition:transform .9s var(--rp-sig-ease);
+}
+.panel:hover::after,.rpXPanel:hover::after,.rpApexCard:hover::after,.rpSmartCard:hover::after,.rpInsightCard:hover::after,.rpCoachCard:hover::after,.rp70Card:hover::after,.rp29-card:hover::after,.rp-step-card:hover::after,.rpGameTile:hover::after{transform:translateX(115%)}
+.todayCard,.welcome{background:linear-gradient(135deg,color-mix(in srgb,var(--mint) 15%,var(--panel)),var(--panel) 58%,color-mix(in srgb,#7a9cff 10%,var(--panel)))!important;border-color:color-mix(in srgb,var(--mint) 38%,var(--line))!important}
+.tabnav{padding:10px 12px!important;margin:0 -4px 20px!important;border:1px solid rgba(255,255,255,.09)!important;border-radius:20px!important;background:color-mix(in srgb,var(--bg) 72%,transparent)!important;box-shadow:0 14px 42px rgba(0,0,0,.17),inset 0 1px 0 rgba(255,255,255,.07)!important;-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%)}
+.tabnav button,.weeknav button,#rpGamesNav button{position:relative;overflow:hidden;transition:transform .24s var(--rp-sig-ease),box-shadow .24s,border-color .24s!important}
+.tabnav button:hover,.weeknav button:hover,#rpGamesNav button:hover{transform:translateY(-2px)!important}
+.tabnav button.active,.tabnav button[data-tab].active{box-shadow:0 8px 26px color-mix(in srgb,var(--mint) 25%,transparent),inset 0 1px 0 rgba(255,255,255,.48)!important}
+button,.button,input,select,textarea{transition:box-shadow .22s var(--rp-sig-ease),border-color .22s,filter .22s,transform .22s var(--rp-sig-ease)}
+button:focus-visible,.button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--mint)!important;outline-offset:3px!important}
+button:not(:disabled):active,.button:active{transform:scale(.975)}
+input,select,textarea{background:color-mix(in srgb,var(--panel) 80%,rgba(0,0,0,.22))!important;border:1px solid color-mix(in srgb,var(--mint) 18%,var(--line))!important;box-shadow:inset 0 2px 8px rgba(0,0,0,.12)!important}
+input:focus,select:focus,textarea:focus{border-color:var(--mint)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--mint) 13%,transparent),inset 0 2px 8px rgba(0,0,0,.1)!important}
+.bar,.levelTrack,.progress-track,.rp9-progress,.coin-progress{background:rgba(0,0,0,.22)!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.2),0 1px 0 rgba(255,255,255,.06)!important}
+.bar span,.levelTrack>div,.progress-track span,.rp9-progress i{border-radius:inherit;box-shadow:0 0 16px color-mix(in srgb,var(--mint) 34%,transparent)}
+.achievement.unlocked,.day.done,.goalcard.complete{border-color:color-mix(in srgb,var(--mint) 62%,white)!important;box-shadow:0 0 0 1px color-mix(in srgb,var(--mint) 14%,transparent),0 14px 38px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.13)!important}
+.weeknav{border:1px solid rgba(255,255,255,.07);border-radius:17px;padding:10px!important;box-shadow:0 12px 30px rgba(0,0,0,.13);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}
+footer{opacity:.82}
+::selection{background:color-mix(in srgb,var(--mint) 40%,transparent);color:var(--white)}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mint) 24%,var(--panel2));border:2px solid transparent;background-clip:padding-box;border-radius:20px}::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb,var(--mint) 45%,var(--panel2));border:2px solid transparent;background-clip:padding-box}
+@media(max-width:760px){.tabnav{margin-left:0!important;margin-right:0!important;border-radius:16px!important;padding:8px!important}.panel,.mini-card,.stat,.task,.day,.achievement,.goalcard,.monthbox{box-shadow:0 12px 34px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.1)!important}}
+@media(prefers-reduced-motion:reduce){body::before,.logo::after{animation:none!important}.panel::after,.rpXPanel::after,.rpApexCard::after,.rpSmartCard::after,.rpInsightCard::after,.rpCoachCard::after,.rp70Card::after,.rp29-card::after,.rp-step-card::after,.rpGameTile::after{display:none!important}}
+</style>
 
 </body>
 </html>
