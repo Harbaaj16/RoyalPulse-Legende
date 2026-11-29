@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <link href="manifest.webmanifest" rel="manifest"/><link href="icons/harbaaj-180.png" rel="apple-touch-icon"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/><meta content="RoyalPulse" name="apple-mobile-web-app-title"/><meta content="#071a20" name="theme-color"/>
-<title>RoyalPulse 5.5 Premium Upgrade</title>
+<title>RoyalPulse 6.8 · Ultimate Edition</title>
 <style>
 :root{--bg:#071a20;--panel:#102a31;--panel2:#15363e;--line:#2b5057;--mint:#7af0c5;--white:#f3fbf8;--muted:#b8ceca;--yellow:#ffe09a;--red:#ffb9b9}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#12363a 0%,var(--bg) 48%);color:var(--white);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -539,6 +539,125 @@ body[data-rp250-theme="whitegold"] .tabnav,body[data-rp250-theme="whitegold"] .w
   background:#0a2026!important;color:var(--white)!important;border-color:var(--line)!important
 }
 </style>
+
+<style id="royalpulse-apex-styles">
+:root{--apex-gold:#e8c66f;--apex-mint:#79f0c4;--apex-panel:color-mix(in srgb,var(--panel,#102a31) 92%,#fff 8%)}
+#rpApexRoot{margin:0 0 18px;color:var(--white,#f3fbf8)}
+#rpApexRoot *{box-sizing:border-box}
+.rpApexHero{position:relative;overflow:hidden;padding:clamp(20px,4vw,34px);border:1px solid #d8b45b66;border-radius:26px;background:radial-gradient(circle at 90% 8%,#eacb7730,transparent 28%),radial-gradient(circle at 5% 100%,#4fe3bf20,transparent 35%),linear-gradient(135deg,#102b32,#172b3b 58%,#342b1c);box-shadow:0 20px 55px #0003}
+.rpApexHero:after{content:"";position:absolute;width:260px;height:260px;right:-110px;bottom:-150px;border:1px solid #f5d47755;border-radius:50%;box-shadow:0 0 0 22px #f5d4770b,0 0 0 46px #f5d47708;pointer-events:none}
+.rpApexEyebrow{font-size:.7rem;letter-spacing:.2em;font-weight:900;color:#f4d98e}
+.rpApexHeadline{font-size:clamp(2rem,6vw,3.8rem);line-height:1.02;letter-spacing:-.055em;font-weight:1000;margin:13px 0 8px;color:#fff8e6}
+.rpApexHeadline span{background:linear-gradient(110deg,#fff1b7,#e2b64f 48%,#fff0bd);background-clip:text;color:transparent}
+.rpApexSub{max-width:680px;color:#c5d7d4;margin:0}
+.rpApexHeroRow{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}
+.rpApexCrest{font-size:clamp(3rem,9vw,5.7rem);filter:drop-shadow(0 0 20px #e6c46b66);animation:rpApexFloat 3s ease-in-out infinite}
+@keyframes rpApexFloat{50%{transform:translateY(-8px) rotate(4deg)}}
+.rpApexLevel{margin-top:22px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px}
+.rpApexLevelBadge{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(145deg,#f9e3a2,#b78a35);color:#18242a;font-size:1.55rem;font-weight:1000}
+.rpApexLevelInfo b,.rpApexLevelInfo small{display:block}.rpApexLevelInfo small{color:#c3d4d0}
+.rpApexXP{font-variant-numeric:tabular-nums;font-weight:950;color:#ffe4a0}
+.rpApexTrack{height:10px;border-radius:30px;background:#ffffff20;overflow:hidden;margin-top:8px}
+.rpApexTrack i{height:100%;display:block;width:0;background:linear-gradient(90deg,#5de5bd,#ffe29a);border-radius:30px;transition:width .4s}
+.rpApexStats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.rpApexStat{padding:15px;border:1px solid var(--line,#ffffff20);border-radius:17px;background:var(--panel,#102a31)}
+.rpApexStat small{display:block;color:var(--muted,#b8ceca);font-size:.76rem}
+.rpApexStat b{display:block;font-size:clamp(1.25rem,3vw,1.8rem);letter-spacing:-.04em;margin-top:4px}
+.rpApexGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;margin-top:14px}
+.rpApexCard{padding:19px;border:1px solid var(--line,#ffffff20);border-radius:21px;background:var(--panel,#102a31);min-width:0}
+.rpApexCard h3{margin:3px 0 8px;font-size:1.12rem}
+.rpApexKicker{font-size:.68rem;letter-spacing:.16em;font-weight:900;color:var(--apex-gold)}
+.rpApexMuted{color:var(--muted,#b8ceca);font-size:.86rem}
+.rpApexQuest{display:flex;align-items:center;gap:11px;padding:12px;margin-top:9px;border:1px solid var(--line,#ffffff20);border-radius:14px;background:var(--panel2,#15363e);cursor:pointer}
+.rpApexQuest input{width:22px;height:22px;accent-color:var(--apex-mint);flex:0 0 auto}
+.rpApexQuest span{flex:1}.rpApexQuest small{display:block;color:var(--muted,#b8ceca);font-size:.75rem}
+.rpApexQuest.done{border-color:#65d9ad;background:#1a493b}
+.rpApexAction{border:1px solid var(--line,#ffffff20);background:var(--panel2,#15363e);color:var(--white,#fff);border-radius:12px;padding:10px 13px;font-weight:800;cursor:pointer}
+.rpApexAction.primary{background:linear-gradient(110deg,#f1d58a,#d2a84f);color:#18252a;border:0}
+.rpApexAction:disabled{opacity:.45;cursor:not-allowed}
+.rpApexRow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.rpApexInput{min-width:0;max-width:100%;background:var(--panel2,#15363e)!important;color:var(--white,#fff)!important;border:1px solid var(--line,#ffffff20)!important;border-radius:11px!important;padding:11px!important}
+.rpApexInput[type=number]{width:105px}
+.rpApexInput[type=text]{flex:1}
+.rpApexTimer{text-align:center;padding:15px 8px 8px}
+.rpApexClock{font-size:clamp(2.7rem,8vw,4.2rem);font-weight:1000;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.rpApexTimerLabel{color:var(--muted,#b8ceca);font-size:.82rem}
+.rpApexBadges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}
+.rpApexBadge{padding:12px 8px;text-align:center;border:1px solid var(--line,#ffffff20);border-radius:14px;background:var(--panel2,#15363e);opacity:.48;filter:grayscale(1)}
+.rpApexBadge.unlocked{opacity:1;filter:none;border-color:#d8b45b;background:linear-gradient(145deg,#493c20,#17372f)}
+.rpApexBadge i{display:block;font-style:normal;font-size:1.7rem}.rpApexBadge b{display:block;font-size:.75rem;margin-top:5px}.rpApexBadge small{font-size:.66rem;color:var(--muted,#b8ceca)}
+.rpApexLog{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line,#ffffff20);font-size:.84rem}
+.rpApexLog:last-child{border:0}.rpApexLog small{display:block;color:var(--muted,#b8ceca)}
+.rpApexNotice{padding:12px 14px;border:1px solid #d8b45b55;border-radius:13px;background:#d8b45b0d;color:var(--muted,#b8ceca);font-size:.82rem;margin-top:12px}
+.rpApexToast{position:fixed;z-index:10020;left:50%;bottom:24px;transform:translateX(-50%);padding:13px 18px;border:1px solid #e8c66f;border-radius:99px;background:#172b2e;color:#ffe7a5;box-shadow:0 12px 35px #0008;font-weight:850;max-width:calc(100vw - 30px);text-align:center;animation:rpApexToastIn .25s ease-out}
+@keyframes rpApexToastIn{from{opacity:0;transform:translate(-50%,12px)}to{opacity:1;transform:translate(-50%,0)}}
+.rpApexFooter{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.rpApexFooter button{font-size:.8rem}
+@media(max-width:760px){.rpApexGrid{grid-template-columns:1fr}.rpApexStats{grid-template-columns:repeat(2,minmax(0,1fr))}.rpApexHeroRow{align-items:center}.rpApexCrest{font-size:3.3rem}}
+@media(max-width:430px){.rpApexLevel{grid-template-columns:auto 1fr}.rpApexXP{grid-column:2}.rpApexBadges{grid-template-columns:repeat(2,minmax(0,1fr))}.rpApexCard{padding:15px}}
+@media(prefers-reduced-motion:reduce){#rpApexRoot *{animation:none!important;transition:none!important}}
+</style>
+
+
+<style id="rp-apex9-styles">
+#rpApex9{margin-top:16px;color:var(--white,#f3fbf8)}
+#rpApex9 *{box-sizing:border-box}
+.rp9-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.rp9-card{background:var(--panel,#102a31);border:1px solid var(--line,#ffffff20);border-radius:20px;padding:18px;min-width:0}
+.rp9-card.wide{grid-column:1/-1}
+.rp9-kicker{font-size:.67rem;letter-spacing:.16em;color:#e8c66f;font-weight:950}
+.rp9-card h3{margin:5px 0 7px;font-size:1.08rem}
+.rp9-muted{color:var(--muted,#b8ceca);font-size:.82rem}
+.rp9-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rp9-input{min-width:0;max-width:100%;padding:10px 12px!important;border-radius:11px!important;border:1px solid var(--line,#ffffff25)!important;background:var(--panel2,#15363e)!important;color:var(--white,#fff)!important}
+.rp9-input.grow{flex:1}
+.rp9-btn{border:1px solid var(--line,#ffffff25);background:var(--panel2,#15363e);color:var(--white,#fff);padding:10px 13px;border-radius:11px;font-weight:800;cursor:pointer}
+.rp9-btn.gold{background:linear-gradient(110deg,#f3d994,#c69a43);color:#17252a;border:0}
+.rp9-list{display:grid;gap:8px;margin-top:12px}
+.rp9-item{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid var(--line,#ffffff20);border-radius:13px;background:var(--panel2,#15363e)}
+.rp9-item .main{flex:1;min-width:0}.rp9-item small{display:block;color:var(--muted,#b8ceca);font-size:.72rem}
+.rp9-item button{flex:0 0 auto}
+.rp9-progress{height:8px;border-radius:20px;background:#ffffff1a;overflow:hidden;margin-top:7px}
+.rp9-progress i{height:100%;display:block;background:linear-gradient(90deg,#6fe0b8,#e8c66f);border-radius:20px}
+.rp9-chip{display:inline-flex;padding:5px 8px;border-radius:99px;background:#d9b75a1c;color:#f0d78f;font-size:.7rem;font-weight:850}
+.rp9-bars{height:140px;display:grid;grid-template-columns:repeat(7,1fr);align-items:end;gap:8px;margin-top:15px}
+.rp9-bar{display:flex;height:100%;flex-direction:column;justify-content:end;align-items:center;gap:6px}
+.rp9-bar i{width:min(28px,80%);min-height:3px;border-radius:8px 8px 2px 2px;background:linear-gradient(180deg,#f4d98d,#55d6b1)}
+.rp9-bar small{font-size:.68rem;color:var(--muted,#b8ceca)}
+.rp9-code{background:#071418;color:#c5f3df;border:1px solid #5de0b555;border-radius:14px;padding:14px;max-height:300px;overflow:auto;white-space:pre-wrap;word-break:break-word;font:12px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace}
+.rp9-code-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.rp9-empty{padding:14px;border:1px dashed var(--line,#ffffff30);border-radius:12px;color:var(--muted,#b8ceca);font-size:.82rem}
+.rp9-check{width:20px;height:20px;accent-color:#6fe0b8}
+.rp9-note{width:100%;min-height:95px;resize:vertical}
+@media(max-width:700px){.rp9-grid{grid-template-columns:1fr}.rp9-card.wide{grid-column:auto}}
+</style>
+
+
+<style id="rp68-power-style">
+#rp68Power{margin:18px 0;padding:18px;border:1px solid var(--line,#2b5057);border-radius:22px;background:linear-gradient(145deg,#102a31f5,#0a2026f5);color:var(--white,#f3fbf8)}
+#rp68Power *{box-sizing:border-box}
+.rp68-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.rp68-kicker{font-size:.72rem;letter-spacing:.13em;font-weight:900;color:var(--mint,#7af0c5)}
+.rp68-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
+.rp68-card{background:#0b242b;border:1px solid #31565c;border-radius:16px;padding:15px;min-width:0}
+.rp68-card h3{margin:2px 0 7px;font-size:1.04rem}
+.rp68-muted{color:var(--muted,#b8ceca);font-size:.84rem}
+.rp68-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.rp68-row input,.rp68-row select{flex:1;min-width:80px;width:100%;background:#071a20;color:#f3fbf8;border:1px solid #42676b;border-radius:10px;padding:10px;font:inherit}
+.rp68-btn{background:var(--mint,#7af0c5);color:#06251d;border:0;border-radius:10px;padding:10px 12px;font-weight:900;cursor:pointer}
+.rp68-btn.alt{background:#1e4249;color:#fff;border:1px solid #3b6268}
+.rp68-metric{font-size:1.8rem;font-weight:950;letter-spacing:-.04em;margin-top:8px}
+.rp68-list{display:grid;gap:7px;margin-top:10px}
+.rp68-entry{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 10px;border:1px solid #294b51;border-radius:11px;background:#071a20;font-size:.86rem}
+.rp68-entry button{padding:5px 8px;background:#39282b;color:#ffb9b9;border:1px solid #624147;border-radius:8px;cursor:pointer}
+.rp68-track{height:10px;background:#25464c;border-radius:99px;overflow:hidden;margin-top:9px}
+.rp68-track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4edda9,#ffe09a);transition:width .2s}
+.rp68-wide{grid-column:1/-1}
+.rp68-statline{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rp68-pill{background:#17383f;border:1px solid #31565c;border-radius:999px;padding:7px 10px;font-size:.78rem}
+@media(max-width:520px){#rp68Power{padding:13px}.rp68-card{padding:12px}}
+</style>
+
 </head>
 <style>
 /* RoyalPulse 3.0: UI-only Klar-Modus. Bestehende IDs und Funktionen bleiben erhalten. */
@@ -677,7 +796,59 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 <button class="rpCategory active" id="rpCategoryTrain" type="button" aria-pressed="true"><span class="rpCategoryIcon">🏋️</span><span><b>TRAINIEREN</b><small>Fitness · Trainingsplan · Erfolge</small></span><span class="rpCategoryArrow">→</span></button>
 <button class="rpCategory" id="rpCategoryLearn" type="button" aria-pressed="false"><span class="rpCategoryIcon">📚</span><span><b>LERNEN</b><small>Schule · Noten · Lernplanung</small></span><span class="rpCategoryArrow">→</span></button>
 </div>
-<nav aria-label="Trainieren – Unterbereiche" class="tabnav"><button class="active" data-tab="overview" type="button">🏠 Startseite</button><button data-tab="calendar" type="button">📅 Trainingsplan</button><button data-tab="achievements" type="button">🏆 Erfolge</button><button data-tab="analytics" type="button">📊 Statistiken</button><button data-tab="goals" type="button">🎯 Meine Ziele</button> <button data-tab="realcalendar" type="button">🗓️ Kalender</button><button data-tab="rewards" type="button">🎁 Belohnungen</button><button data-tab="holidays" type="button">🏖️ Ferien</button></nav><button aria-label="LEGEND-Münzen anzeigen" id="coinShortcut" title="Münzbereich öffnen" type="button">🪙 <span id="coinShortcutCount">0</span></button><button aria-label="Einstellungen öffnen" id="settingsGear" title="Einstellungen öffnen" type="button">⚙️</button>
+<nav aria-label="Trainieren – Unterbereiche" class="tabnav"><button class="active" data-tab="overview" type="button">🏠 Startseite</button><button data-tab="ultimate" type="button">✨ Ultimate Hub</button><button data-tab="calendar" type="button">📅 Trainingsplan</button><button data-tab="achievements" type="button">🏆 Erfolge</button><button data-tab="analytics" type="button">📊 Statistiken</button><button data-tab="goals" type="button">🎯 Meine Ziele</button> <button data-tab="realcalendar" type="button">🗓️ Kalender</button><button data-tab="rewards" type="button">🎁 Belohnungen</button><button data-tab="holidays" type="button">🏖️ Ferien</button></nav><button aria-label="LEGEND-Münzen anzeigen" id="coinShortcut" title="Münzbereich öffnen" type="button">🪙 <span id="coinShortcutCount">0</span></button><button aria-label="Einstellungen öffnen" id="settingsGear" title="Einstellungen öffnen" type="button">⚙️</button>
+
+<div class="tabpage" hidden id="tab-ultimate">
+ <section class="rp70Hero">
+  <div class="rp70Eyebrow">ROYALPULSE · VERSION 6.8 · ULTIMATE EDITION</div>
+  <div class="rp70HeroRow"><div><h1>Dein nächstes Level. 👑</h1><p>Dein persönliches Kontrollzentrum für Training, Lernen, Ziele und Erfolge.</p></div><div class="rp70Crown">👑</div></div>
+  <div class="rp70Search"><span>⌕</span><input id="rp70Search" type="search" placeholder="Bereich suchen – z. B. Kalender, Spiele, Noten …" aria-label="RoyalPulse durchsuchen"><button id="rp70SearchClear" type="button" aria-label="Suche löschen">×</button></div>
+  <div id="rp70SearchResults" class="rp70SearchResults" aria-live="polite"></div>
+  <div class="rp70Quick">
+   <button type="button" data-rp70-go="calendar">💪 Trainingsplan</button><button type="button" data-rp70-go="analytics">📊 Statistiken</button><button type="button" data-rp70-go="realcalendar">🗓️ Kalender</button><button type="button" id="rp70OpenGames">🕹️ Spiele</button><button type="button" data-rp70-go="learning">📚 Lernen</button>
+  </div>
+ </section>
+ <div class="rp70Stats">
+  <article><span>365-Tage-Fortschritt</span><b id="rp70Done">0 / 365</b><div class="rp70Track"><i id="rp70Progress"></i></div></article>
+  <article><span>Dein Rang</span><b id="rp70Rank">Bronze I</b><small id="rp70XP">0 XP gesammelt</small></article>
+  <article><span>Trainingsminuten</span><b id="rp70Minutes">0</b><small>manuell eingetragene Einheiten</small></article>
+  <article><span>Deine Einheiten</span><b id="rp70Sessions">0</b><small>insgesamt dokumentiert</small></article>
+ </div>
+ <div class="rp70Grid">
+  <section class="rp70Card rp70Wide">
+   <div class="rp70SectionHead"><div><span class="rp70Tag">JEDEN TAG EIN SCHRITT</span><h2>🎯 Tagesmissionen</h2></div><span class="rp70Date" id="rp70Today"></span></div>
+   <p class="rp70Muted">Freiwillige Mini-Ziele. Erholung zählt – du musst nicht jeden Tag trainieren.</p>
+   <div id="rp70Missions" class="rp70Missions"></div><p class="rp70Status" id="rp70MissionStatus" aria-live="polite"></p>
+  </section>
+  <section class="rp70Card">
+   <span class="rp70Tag">DEIN TAGESPLAN</span><h2>🗓️ Aufgaben & Termine</h2>
+   <div class="rp70AddTask"><input id="rp70TaskText" maxlength="90" placeholder="Neue Aufgabe …" aria-label="Neue Aufgabe"><input id="rp70TaskDate" type="date" aria-label="Fälligkeitsdatum"><button id="rp70TaskAdd" type="button">＋</button></div>
+   <div id="rp70TaskList" class="rp70TaskList"></div><p class="rp70Muted">Deine Aufgaben bleiben lokal auf diesem Gerät gespeichert.</p>
+  </section>
+  <section class="rp70Card">
+   <span class="rp70Tag">FITNESS PRO</span><h2>📈 Deine Aktivität</h2>
+   <div id="rp70ActivityChart" class="rp70Bars" aria-label="Trainingsminuten der letzten sieben Tage"></div>
+   <div class="rp70Legend"><span>Letzte 7 Tage</span><b id="rp70WeekMinutes">0 Minuten</b></div>
+   <p class="rp70Muted">Aus deinen selbst eingetragenen Trainingseinheiten – keine automatische Messung.</p>
+  </section>
+  <section class="rp70Card">
+   <span class="rp70Tag">PROFIL & SAMMLUNG</span><h2>🪄 Dein Look</h2>
+   <p class="rp70Muted">Wähle einen Akzent für deinen Ultimate Hub.</p>
+   <div class="rp70Skins"><button type="button" data-rp70-skin="gold">👑 Gold</button><button type="button" data-rp70-skin="ice">❄️ Ice</button><button type="button" data-rp70-skin="violet">💜 Violet</button><button type="button" data-rp70-skin="emerald">💚 Emerald</button></div>
+   <p class="rp70Status" id="rp70SkinStatus"></p>
+  </section>
+  <section class="rp70Card rp70Wide">
+   <div class="rp70SectionHead"><div><span class="rp70Tag">KALENDER PRO</span><h2>📅 Dein nächster Überblick</h2></div><button class="rp70TextButton" type="button" data-rp70-go="realcalendar">Kalender öffnen →</button></div>
+   <div class="rp70CalendarStrip" id="rp70WeekStrip"></div>
+  </section>
+  <section class="rp70Card rp70Wide">
+   <div class="rp70SectionHead"><div><span class="rp70Tag">ROYAL ARCADE</span><h2>🕹️ Spielzeit</h2></div><button class="rp70TextButton" id="rp70ArcadeOpen" type="button">Spiele öffnen →</button></div>
+   <p class="rp70Muted">Quiz, Wörtererraten, Memory, Snake, Pong, 2048 und weitere Arcade-Challenges findest du im Spielebereich.</p>
+  </section>
+ </div>
+ <section class="rp70BackupHint"><div><b>🛡️ Deine Daten bleiben wichtig.</b><span>Vor einem Gerätewechsel eine vollständige Sicherung erstellen.</span></div><button type="button" id="rp70BackupJump">Backup öffnen</button></section>
+</div>
+
 <div class="tabpage" id="tab-overview"><div id="rp46Proof">✓ RoyalPulse 4.6 · Startseite ohne große Kategorienboxen</div><details class="rp330Old"><summary>📋 Weitere Infos zur Startseite anzeigen</summary><section class="panel welcome"><div class="kicker">DEIN PERSÖNLICHER BEREICH</div><h2>Willkommen zurück, Harbaaj! 👋</h2><p class="tip">Dein Weg durch 365 Tage – übersichtlich, in deinem Tempo und mit Platz für Erholung.</p><div class="quicklinks"><button class="soft" data-jump="calendar" type="button">📅 Zum Trainingsplan</button><button class="soft" data-jump="achievements" type="button">🏆 Meine Erfolge</button><button class="soft" data-jump="goals" type="button">🎯 Meine Ziele</button></div></section><div class="heroGrid">
 <section class="panel">
 <div class="bigrow"><div><div class="kicker">Dein Gesamtfortschritt</div><div class="percent" id="pct">0%</div></div><div style="font-size:2.2rem">🏆</div></div>
@@ -1280,7 +1451,7 @@ $('ultraCertButton')?.addEventListener('click',()=>{
 });
 window.addEventListener('afterprint',()=>document.body.classList.remove('ultraPrinting'));
 /* Full browser-local backup: prefix-filtered app data only, never unrelated websites. */
-const prefix=/^(harbaaj[_-]|oliver[_-]|legend[_-]|harbaaj-|harbaaj-cinema)/i;
+const prefix=/^(harbaaj[_-]|oliver[_-]|legend[_-]|royalpulse[_-]|rp[_-]|harbaaj-|harbaaj-cinema)/i;
 function keys(){const arr=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(prefix.test(k))arr.push(k)}return arr}
 function download(name,data){
  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
@@ -1302,9 +1473,9 @@ file?.addEventListener('change',async()=>{
  try{
   if(file.files[0].size>15*1024*1024)throw Error('Datei ist zu groß (max. 15 MB).');
   const backup=JSON.parse(await file.files[0].text());
-  if(backup.app!=='HARBAAJ LEGEND ROYAL FITNESS'||backup.format!=='royal-full-backup'||!backup.entries||typeof backup.entries!=='object'||Array.isArray(backup.entries))throw Error('Keine gültige vollständige LEGEND-Sicherung.');
+  if(!['RoyalPulse','HARBAAJ LEGEND ROYAL FITNESS'].includes(backup.app)||!['royal-full-backup','royalpulse-device-transfer'].includes(backup.format)||!backup.entries||typeof backup.entries!=='object'||Array.isArray(backup.entries))throw Error('Keine gültige RoyalPulse-Vollsicherung.');
   const entries=Object.entries(backup.entries);
-  if(!entries.length||entries.length>150||entries.some(([k,v])=>!prefix.test(k)||typeof v!=='string'))throw Error('Ungültige oder leere Sicherung.');
+  if(!entries.length||entries.length>500||entries.some(([k,v])=>!prefix.test(k)||typeof v!=='string'))throw Error('Ungültige oder leere Sicherung.');
   status.textContent='Geprüft: '+entries.length+' App-Einträge vom '+(backup.created||'unbekannt')+'.';
   if(!confirm('Sicherung mit '+entries.length+' Einträgen wiederherstellen? Aktuelle App-Daten auf diesem Gerät werden überschrieben. Bitte vorher sichern.'))return;
   for(const [k,v] of entries)localStorage.setItem(k,v);
@@ -1317,7 +1488,7 @@ file?.addEventListener('change',async()=>{
 </script><script>
 (function(){
 'use strict';
-const APP_VERSION='5.0';
+const APP_VERSION='6.8';
 const $=id=>document.getElementById(id);
 const status=$('legendUpdateStatus');
 const button=$('legendApplyUpdate');
@@ -1334,7 +1505,7 @@ function getAppEntries(){
  const entries={};
  for(let i=0;i<localStorage.length;i++){
   const key=localStorage.key(i);
-  if(/^(harbaaj[_-]|oliver[_-]|legend[_-])/i.test(key))entries[key]=localStorage.getItem(key);
+  if(/^(harbaaj[_-]|oliver[_-]|legend[_-]|royalpulse[_-]|rp[_-])/i.test(key))entries[key]=localStorage.getItem(key);
  }
  return entries;
 }
@@ -3325,10 +3496,397 @@ footer a{color:var(--rp-accent)}
   }
 
   // Version marker; only visible labels are updated.
-  document.title = document.title.replace(/5\.3/g,'5.5');
-  ['royalCurrentVersionFooter','rp46FooterVersion'].forEach(id=>{const el=$(id);if(el)el.textContent=el.textContent.replace(/5\.3/g,'5.5');});
+  document.title = document.title.replace(/5\.3|5\.5/g,'7.0');
+  ['royalCurrentVersionFooter','rp46FooterVersion'].forEach(id=>{const el=$(id);if(el)el.textContent=el.textContent.replace(/5\.3|5\.5/g,'7.0');});
 })();
 
+</script>
+
+
+<style id="rp70Styles">
+#tab-ultimate{max-width:1180px;margin:0 auto;padding:10px 0 42px;color:var(--white,#f5f7fb)}
+.rp70Hero{position:relative;overflow:hidden;padding:clamp(20px,4vw,36px);border:1px solid #d5b65d55;border-radius:26px;background:radial-gradient(circle at 85% 15%,#b88b3c55,transparent 33%),linear-gradient(135deg,#151b2a,#252b3b 60%,#171d2c);box-shadow:0 18px 48px #0002}
+.rp70Eyebrow,.rp70Tag{font-size:.72rem;letter-spacing:.13em;font-weight:900;color:#e4bd63}
+.rp70HeroRow{display:flex;justify-content:space-between;align-items:center;gap:14px}.rp70Hero h1{font-size:clamp(1.8rem,5vw,3rem);margin:12px 0 6px;line-height:1.08}.rp70Hero p{color:#d3d9e5;margin:0}.rp70Crown{font-size:clamp(3rem,8vw,5.5rem);filter:drop-shadow(0 8px 18px #d4a83c55)}
+.rp70Search{display:flex;align-items:center;gap:10px;margin-top:22px;padding:5px 12px;border:1px solid #ffffff2a;border-radius:14px;background:#ffffff12}.rp70Search span{font-size:1.5rem}.rp70Search input{width:100%;border:0!important;outline:0!important;background:transparent!important;color:#fff!important;box-shadow:none!important;padding:12px 2px!important}.rp70Search input::placeholder{color:#c3c9d5}.rp70Search button{background:transparent;color:#fff;font-size:1.3rem;padding:5px 9px}
+.rp70SearchResults{display:none;margin-top:8px;padding:8px;border-radius:12px;background:#111827;border:1px solid #ffffff25}.rp70SearchResults:not(:empty){display:grid;gap:5px}.rp70SearchResults button{text-align:left;background:#ffffff12;color:white;border:1px solid #ffffff12;padding:10px 12px;border-radius:10px}
+.rp70Quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.rp70Quick button{background:#ffffff14;color:#fff;border:1px solid #ffffff22;border-radius:999px;padding:9px 13px;font-size:.85rem}
+.rp70Stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}.rp70Stats article,.rp70Card{background:var(--panel,#1c2433);border:1px solid var(--line,#ffffff18);border-radius:18px;padding:17px;min-width:0}.rp70Stats article{display:flex;flex-direction:column;gap:7px}.rp70Stats span,.rp70Stats small,.rp70Muted{font-size:.82rem;color:var(--muted,#aab3c2)}.rp70Stats b{font-size:1.55rem;letter-spacing:-.03em}.rp70Track{height:7px;background:#ffffff18;border-radius:20px;overflow:hidden}.rp70Track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#d9a83d,#f5d77e);border-radius:20px}
+.rp70Grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.rp70Wide{grid-column:1/-1}.rp70Card h2{font-size:1.22rem;margin:7px 0 8px}.rp70SectionHead{display:flex;justify-content:space-between;align-items:center;gap:12px}.rp70Date{font-size:.78rem;color:var(--muted,#aab3c2)}.rp70Missions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.rp70Mission{display:flex;gap:10px;align-items:center;padding:11px;border:1px solid var(--line,#ffffff18);border-radius:12px;background:var(--panel2,#ffffff08)}.rp70Mission input{width:19px;height:19px;accent-color:#d6ad4d}.rp70Mission span{font-size:.9rem}.rp70Mission.done span{text-decoration:line-through;opacity:.65}.rp70Status{font-size:.8rem;color:var(--muted,#aab3c2);min-height:1.2em;margin:10px 0 0}
+.rp70AddTask{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.rp70AddTask input{min-width:0;flex:1;padding:9px!important;border-radius:10px!important}.rp70AddTask input[type=date]{max-width:145px}.rp70AddTask button{padding:8px 14px}.rp70TaskList{display:grid;gap:7px;max-height:230px;overflow:auto}.rp70Task{display:flex;gap:8px;align-items:center;padding:9px 10px;background:var(--panel2,#ffffff08);border:1px solid var(--line,#ffffff18);border-radius:10px}.rp70Task span{flex:1;font-size:.87rem;overflow-wrap:anywhere}.rp70Task small{display:block;color:var(--muted,#aab3c2)}.rp70Task button{padding:5px 8px;background:transparent;color:var(--muted,#aab3c2)}
+.rp70Bars{height:120px;display:grid;grid-template-columns:repeat(7,1fr);align-items:end;gap:8px;margin:20px 0 8px}.rp70Bar{display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%;gap:6px}.rp70Bar i{display:block;width:min(28px,70%);min-height:3px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#f1d27a,#a77b2b)}.rp70Bar small{font-size:.68rem;color:var(--muted,#aab3c2)}.rp70Legend{display:flex;justify-content:space-between;font-size:.82rem}.rp70Skins{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}.rp70Skins button{border:1px solid var(--line,#ffffff20);background:var(--panel2,#ffffff10);color:var(--white,#fff);border-radius:11px;padding:9px 11px}.rp70Skins button[aria-pressed=true]{outline:2px solid #e1bd60}.rp70TextButton{background:transparent;color:var(--mint,#e1bd60);padding:6px}.rp70CalendarStrip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin-top:13px}.rp70Day{padding:10px 4px;text-align:center;border-radius:11px;background:var(--panel2,#ffffff08);border:1px solid var(--line,#ffffff18)}.rp70Day b,.rp70Day small{display:block}.rp70Day small{font-size:.7rem;color:var(--muted,#aab3c2)}.rp70Day.today{border-color:#dcb654;background:#dcb65418}.rp70Day.done{background:#2b9d6d25;border-color:#2b9d6d66}.rp70BackupHint{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding:15px 18px;border:1px solid #d8b45b55;border-radius:15px;background:#d8b45b0d}.rp70BackupHint b,.rp70BackupHint span{display:block}.rp70BackupHint span{font-size:.8rem;color:var(--muted,#aab3c2);margin-top:3px}.rp70BackupHint button{white-space:nowrap}
+body[data-rp70-skin="ice"] .rp70Hero{background:radial-gradient(circle at 85% 15%,#5ab9e855,transparent 33%),linear-gradient(135deg,#122337,#1c3548)}body[data-rp70-skin="violet"] .rp70Hero{background:radial-gradient(circle at 85% 15%,#a36de855,transparent 33%),linear-gradient(135deg,#21172f,#342044)}body[data-rp70-skin="emerald"] .rp70Hero{background:radial-gradient(circle at 85% 15%,#36b58b55,transparent 33%),linear-gradient(135deg,#102c27,#1b4038)}
+@media(max-width:760px){.rp70Stats{grid-template-columns:repeat(2,minmax(0,1fr))}.rp70Grid{grid-template-columns:1fr}.rp70Wide{grid-column:auto}.rp70Missions{grid-template-columns:1fr}.rp70AddTask input[type=date]{max-width:100%;flex-basis:100%}.rp70BackupHint{align-items:flex-start;flex-direction:column}.rp70CalendarStrip{gap:4px}.rp70Day{padding:8px 2px}}
+@media(prefers-reduced-motion:no-preference){.rp70Hero{animation:rp70In .45s ease-out both}.rp70Card,.rp70Stats article{transition:transform .18s ease,border-color .18s ease}.rp70Card:hover,.rp70Stats article:hover{transform:translateY(-2px);border-color:#d6ad4d66}@keyframes rp70In{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+</style>
+<script id="rp70Ultimate">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const STORE={missions:'royalpulse_70_missions_v1',tasks:'royalpulse_70_tasks_v1',skin:'royalpulse_70_skin_v1'};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const read=(k,f)=>{try{const x=JSON.parse(localStorage.getItem(k));return x??f}catch(e){return f}};
+const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
+const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const missions=[['💧','Über den Tag verteilt Wasser trinken'],['🧘','Eine bewusste Pause machen'],['🚶','Ein paar Minuten bewegen oder spazieren'],['📚','10 Minuten etwas Neues lernen']];
+const day=today(),missionState=read(STORE.missions,{});
+if(missionState.date!==day){missionState.date=day;missionState.done=[];write(STORE.missions,missionState)}
+$('rp70Today').textContent=new Date().toLocaleDateString('de-DE',{weekday:'long',day:'2-digit',month:'long'});
+function doneCount(){try{const x=JSON.parse(localStorage.getItem('oliver_dashboard_v3')||'{}');return Object.values(x||{}).filter(v=>v===true).length}catch(e){return 0}}
+function renderMissions(){
+ $('rp70Missions').innerHTML=missions.map((m,i)=>`<label class="rp70Mission ${missionState.done.includes(i)?'done':''}"><input type="checkbox" data-mission="${i}" ${missionState.done.includes(i)?'checked':''}><span>${m[0]} ${m[1]}</span></label>`).join('');
+ $('rp70MissionStatus').textContent=missionState.done.length+' von '+missions.length+' Missionen erledigt · '+missionState.done.length*20+' Bonus-XP heute';
+}
+$('rp70Missions').addEventListener('change',e=>{const i=Number(e.target.dataset.mission);if(!Number.isInteger(i)||i<0||i>=missions.length)return;missionState.done=e.target.checked?[...new Set([...missionState.done,i])]:missionState.done.filter(x=>x!==i);write(STORE.missions,missionState);renderMissions();renderStats()});
+function renderStats(){
+ const days=doneCount(),sessions=read('royalpulse_fitness_sessions_v1',[]);const valid=Array.isArray(sessions)?sessions.filter(x=>x&&x.date&&Number(x.minutes)>0):[];
+ const mins=valid.reduce((a,x)=>a+Number(x.minutes),0),xp=days*100+missionState.done.length*20;
+ const ranks=[['Bronze I',0],['Bronze II',300],['Silber I',700],['Silber II',1200],['Gold I',1800],['Gold II',2600],['Platin',3600],['Diamant',5000],['Royal Legend',7000]];
+ const rank=ranks.slice().reverse().find(x=>xp>=x[1])||ranks[0];
+ $('rp70Done').textContent=days+' / 365';$('rp70Progress').style.width=Math.min(100,days/365*100)+'%';$('rp70Rank').textContent=rank[0];$('rp70XP').textContent=xp.toLocaleString('de-DE')+' XP gesammelt';$('rp70Minutes').textContent=mins.toLocaleString('de-DE');$('rp70Sessions').textContent=valid.length;
+ const labels=['So','Mo','Di','Mi','Do','Fr','Sa'],now=new Date(),start=new Date(now);start.setDate(now.getDate()-6);let weekTotal=0;
+ const vals=Array.from({length:7},(_,i)=>{const d=new Date(start);d.setDate(start.getDate()+i);const iso=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');return {iso,label:labels[d.getDay()],minutes:valid.filter(x=>x.date===iso).reduce((a,x)=>a+Number(x.minutes),0)}});
+ vals.forEach(v=>weekTotal+=v.minutes);const max=Math.max(1,...vals.map(v=>v.minutes));
+ $('rp70ActivityChart').innerHTML=vals.map(v=>`<div class="rp70Bar" title="${v.minutes} Minuten"><i style="height:${Math.max(3,v.minutes/max*100)}%"></i><small>${v.label}</small></div>`).join('');$('rp70WeekMinutes').textContent=weekTotal+' Minuten';
+}
+function renderTasks(){
+ const tasks=read(STORE.tasks,[]);$('rp70TaskList').innerHTML=tasks.length?tasks.sort((a,b)=>(a.date||'').localeCompare(b.date||'')).map(t=>`<div class="rp70Task"><span>${t.done?'✓ ':''}${escapeHTML(t.text)}<small>${t.date?new Date(t.date+'T12:00:00').toLocaleDateString('de-DE'):'Ohne Datum'}</small></span><button type="button" data-task-done="${escapeHTML(t.id)}" aria-label="Aufgabe erledigt">${t.done?'↶':'✓'}</button><button type="button" data-task-delete="${escapeHTML(t.id)}" aria-label="Aufgabe löschen">×</button></div>`).join(''):'<p class="rp70Muted">Noch keine Aufgaben eingetragen.</p>';
+}
+$('rp70TaskAdd').addEventListener('click',()=>{const input=$('rp70TaskText'),text=input.value.trim(),date=$('rp70TaskDate').value;if(!text){input.focus();return}const tasks=read(STORE.tasks,[]);tasks.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),text,date,done:false});write(STORE.tasks,tasks);input.value='';renderTasks()});
+$('rp70TaskText').addEventListener('keydown',e=>{if(e.key==='Enter')$('rp70TaskAdd').click()});
+$('rp70TaskList').addEventListener('click',e=>{const d=e.target.dataset, tasks=read(STORE.tasks,[]);if(d.taskDelete){write(STORE.tasks,tasks.filter(t=>t.id!==d.taskDelete));renderTasks()}if(d.taskDone){const t=tasks.find(x=>x.id===d.taskDone);if(t)t.done=!t.done;write(STORE.tasks,tasks);renderTasks()}});
+function renderWeek(){
+ const base=new Date();const dayNum=(base.getDay()+6)%7;base.setDate(base.getDate()-dayNum);
+ $('rp70WeekStrip').innerHTML=Array.from({length:7},(_,i)=>{const d=new Date(base);d.setDate(base.getDate()+i);const iso=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');const n=i+1;return `<div class="rp70Day ${iso===today()?'today':''}"><small>${['Mo','Di','Mi','Do','Fr','Sa','So'][i]}</small><b>${d.getDate()}</b><small>${iso===today()?'Heute':' '}</small></div>`}).join('');
+}
+const routes=[['Startseite','overview','🏠'],['Trainingsplan','calendar','💪'],['Erfolge','achievements','🏆'],['Statistiken','analytics','📊'],['Ziele','goals','🎯'],['Kalender','realcalendar','🗓️'],['Belohnungen','rewards','🎁'],['Ferien','holidays','🏖️'],['Einstellungen','settings','⚙️'],['Lernen','learning','📚']];
+function openTab(tab){
+ if(tab==='games'){const b=$('rpCategoryGames');if(b)b.click();else $('rp70ArcadeOpen').scrollIntoView({behavior:'smooth'});return}
+ if(tab==='settings'){$('settingsGear')?.click();return}
+ const btn=document.querySelector('.tabnav button[data-tab="'+tab+'"]');if(btn){btn.click();return}
+ if(typeof window.selectTab==='function')window.selectTab(tab);
+}
+document.querySelectorAll('[data-rp70-go]').forEach(b=>b.addEventListener('click',()=>openTab(b.dataset.rp70Go)));
+function openGames(){const b=$('rpCategoryGames');if(b)b.click();else{const gameNav=document.querySelector('.rpCategory[data-category="games"],#rpCategoryGames');gameNav?.click()}}
+$('rp70OpenGames').addEventListener('click',openGames);$('rp70ArcadeOpen').addEventListener('click',openGames);
+$('rp70BackupJump').addEventListener('click',()=>openTab('settings'));
+const index=[...routes,['Spiele','games','🕹️'],['Wörtererraten','games','🔤'],['Quiz','games','❓'],['Fitness-Tracking','analytics','📈'],['Noten','learning','📝']];
+$('rp70Search').addEventListener('input',e=>{const q=e.target.value.trim().toLocaleLowerCase('de');const res=$('rp70SearchResults');if(!q){res.innerHTML='';return}const matches=index.filter(x=>x[0].toLocaleLowerCase('de').includes(q)).slice(0,7);res.innerHTML=matches.length?matches.map((x,i)=>`<button type="button" data-search-index="${i}">${x[2]} ${x[0]} →</button>`).join(''):'<span class="rp70Muted">Kein passender Bereich gefunden.</span>';res._matches=matches});
+$('rp70SearchResults').addEventListener('click',e=>{const i=e.target.dataset.searchIndex;if(i===undefined)return;const x=$('rp70SearchResults')._matches[Number(i)];if(x)openTab(x[1]);$('rp70Search').value='';$('rp70SearchResults').innerHTML=''});
+$('rp70SearchClear').addEventListener('click',()=>{$('rp70Search').value='';$('rp70SearchResults').innerHTML='';$('rp70Search').focus()});
+const skin=read(STORE.skin,'gold');document.body.dataset.rp70Skin=skin;
+function skinUI(){document.querySelectorAll('[data-rp70-skin]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.rp70Skin===document.body.dataset.rp70Skin)))}
+document.querySelectorAll('[data-rp70-skin]').forEach(b=>b.addEventListener('click',()=>{document.body.dataset.rp70Skin=b.dataset.rp70Skin;write(STORE.skin,b.dataset.rp70Skin);skinUI();$('rp70SkinStatus').textContent='Design gespeichert.'}));skinUI();
+$('rp70BackupJump').addEventListener('click',()=>{setTimeout(()=>{document.getElementById('ultraBackupDownload')?.scrollIntoView({behavior:'smooth',block:'center'})},200)});
+renderMissions();renderTasks();renderWeek();renderStats();
+const ultimateBtn=document.querySelector('.tabnav button[data-tab="ultimate"]');
+if(ultimateBtn)ultimateBtn.addEventListener('click',()=>{document.querySelectorAll('.tabpage[id^="tab-"]').forEach(p=>p.hidden=p.id!=='tab-ultimate');document.querySelectorAll('.tabnav button').forEach(b=>b.classList.toggle('active',b===ultimateBtn));$('tab-info')?.setAttribute('hidden','');window.scrollTo({top:0,behavior:'smooth'});renderStats()});
+document.addEventListener('click',e=>{if(e.target.closest('.tabnav button')&&e.target.closest('.tabnav button')!==ultimateBtn)setTimeout(()=>{if($('tab-ultimate')&&!$('tab-ultimate').hidden)$('tab-ultimate').hidden=true},0)});
+})();
+</script>
+
+
+<script id="royalpulse-apex-engine">
+(()=>{'use strict';
+const KEY='royalpulse_apex_80_data';
+const $=id=>document.getElementById(id);
+const today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+const safeRead=(key,fallback)=>{try{const v=JSON.parse(localStorage.getItem(key));return v==null?fallback:v}catch(_){return fallback}};
+const safeWrite=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true}catch(_){toast('Speicher voll oder blockiert – bitte Backup prüfen.');return false}};
+const fresh=()=>({version:1,quests:{},checkins:[],logs:[],focusSessions:0,backupAt:null});
+let data=safeRead(KEY,fresh());
+if(!data||typeof data!=='object'||Array.isArray(data))data=fresh();
+data.quests=data.quests&&typeof data.quests==='object'?data.quests:{};
+data.checkins=Array.isArray(data.checkins)?data.checkins:[];
+data.logs=Array.isArray(data.logs)?data.logs:[];
+const quests=[['🚶','Bewegung','Eine passende Bewegungseinheit oder einen Spaziergang einplanen',30],['🧠','Wissen','15 Minuten konzentriert lernen oder etwas Neues üben',30],['🌙','Regeneration','Bewusst Pause machen und Erholung priorisieren',30]];
+const tiers=[['Rookie',0,'🌱'],['Rising',150,'⚡'],['Pro',500,'🔥'],['Elite',1200,'💎'],['Master',2500,'👑'],['Apex',5000,'🏆'],['Legend',10000,'🌟']];
+const badges=[['🌅','Erster Schritt','Ersten Tag abschließen',d=>d.checkins.length>=1],['🔥','Dreier-Serie','3 Tage in Folge',d=>streak(d)>=3],['⚡','Eine Woche','7 Tage in Folge',d=>streak(d)>=7],['🏋️','Trainingsstart','Erste Einheit eintragen',d=>d.logs.length>=1],['📈','Konstanz','10 Einheiten dokumentieren',d=>d.logs.length>=10],['🧠','Fokus-Profi','5 Fokus-Sessions beenden',d=>d.focusSessions>=5],['👑','Apex-Rang','5.000 XP erreichen',d=>xpTotal(d)>=5000],['🌟','Legendär','10.000 XP erreichen',d=>xpTotal(d)>=10000],['🛡️','Backup bereit','Erstes Backup erstellen',d=>!!d.backupAt]];
+function persist(){safeWrite(KEY,data)}
+function toast(msg){let old=$('rpApexToast');if(old)old.remove();const n=document.createElement('div');n.id='rpApexToast';n.className='rpApexToast';n.setAttribute('role','status');n.textContent=msg;document.body.appendChild(n);setTimeout(()=>n.remove(),2600)}
+function dayQuest(){return data.quests[today()]||[]}
+function xpTotal(d){let total=0;Object.values(d.quests||{}).forEach(a=>{if(Array.isArray(a))total+=a.length*30;if(Array.isArray(a)&&a.length===3)total+=10});total+=(d.logs||[]).length*15;total+=(d.focusSessions||0)*20;return total}
+function streak(d){const set=new Set(d.checkins||[]);let n=0;const dt=new Date();const key=x=>[x.getFullYear(),String(x.getMonth()+1).padStart(2,'0'),String(x.getDate()).padStart(2,'0')].join('-');if(!set.has(key(dt)))dt.setDate(dt.getDate()-1);while(set.has(key(dt))){n++;dt.setDate(dt.getDate()-1)}return n}
+function levelInfo(xp){let i=0;for(let n=0;n<tiers.length;n++)if(xp>=tiers[n][1])i=n;const current=tiers[i],next=tiers[i+1];return {current,next,progress:next?Math.min(100,(xp-current[1])/(next[1]-current[1])*100):100,remaining:next?Math.max(0,next[1]-xp):0}}
+function weekMinutes(){const now=new Date(),start=new Date(now);start.setDate(now.getDate()-6);start.setHours(0,0,0,0);return data.logs.filter(x=>{const d=new Date(x.date+'T12:00:00');return d>=start&&d<=now}).reduce((a,x)=>a+Number(x.minutes||0),0)}
+function streakText(n){return n===1?'Tag in Folge': 'Tage in Folge'}
+function render(){
+ const root=$('rpApexRoot');if(!root)return;
+ const xp=xpTotal(data),level=levelInfo(xp),questsDone=dayQuest(),chain=streak(data);
+ $('rpApexLevelName').textContent=level.current[0];$('rpApexLevelIcon').textContent=level.current[2];$('rpApexXP').textContent=xp.toLocaleString('de-DE')+' XP';
+ $('rpApexLevelProgress').style.width=level.progress+'%';$('rpApexNext').textContent=level.next?level.remaining.toLocaleString('de-DE')+' XP bis '+level.next[0]:'Höchster Rang erreicht';
+ $('rpApexStreak').textContent=chain;$('rpApexQuestCount').textContent=questsDone.length+'/3';$('rpApexMinutes').textContent=weekMinutes().toLocaleString('de-DE');
+ $('rpApexQuests').innerHTML=quests.map((q,i)=>`<label class="rpApexQuest ${questsDone.includes(i)?'done':''}"><input type="checkbox" data-apex-quest="${i}" ${questsDone.includes(i)?'checked':''}><span><b>${q[0]} ${q[1]}</b><small>${q[2]}</small></span><strong>+${q[3]} XP</strong></label>`).join('');
+ const finished=questsDone.length===3,already=data.checkins.includes(today());
+ $('rpApexCheckin').disabled=!finished||already;$('rpApexCheckin').textContent=already?'✓ Tagesabschluss gespeichert':finished?'🏁 Tag abschließen · +100 XP':'Noch '+(3-questsDone.length)+' Missionen offen';
+ $('rpApexBadges').innerHTML=badges.map(b=>`<div class="rpApexBadge ${b[3](data)?'unlocked':''}"><i>${b[0]}</i><b>${b[1]}</b><small>${b[2]}</small></div>`).join('');
+ $('rpApexLogList').innerHTML=data.logs.length?data.logs.slice(-5).reverse().map(x=>`<div class="rpApexLog"><span><b>${escapeText(x.type)}</b><small>${new Date(x.date+'T12:00:00').toLocaleDateString('de-DE')} · ${Number(x.minutes)} Min.</small></span><strong>+15 XP</strong></div>`).join(''):'<p class="rpApexMuted">Noch keine Einheiten erfasst. Trage dein Training hier ein.</p>';
+ $('rpApexSessionCount').textContent=data.logs.length;$('rpApexFocusCount').textContent=data.focusSessions;
+}
+function escapeText(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function mount(){
+ const hub=$('tab-ultimate');if(!hub||$('rpApexRoot'))return;
+ const root=document.createElement('section');root.id='rpApexRoot';
+ root.innerHTML=`
+ <section class="rpApexHero">
+  <div class="rpApexHeroRow"><div><div class="rpApexEyebrow">ROYALPULSE · 6.8 PERFORMANCE SYSTEM</div><div class="rpApexHeadline">PLAY AT <span>YOUR PEAK.</span></div><p class="rpApexSub">Dein persönliches Performance-Cockpit. Kleine Schritte, echte Konstanz und Fortschritt, den du selbst dokumentierst.</p></div><div class="rpApexCrest" aria-hidden="true">👑</div></div>
+  <div class="rpApexLevel"><div class="rpApexLevelBadge" id="rpApexLevelIcon">🌱</div><div class="rpApexLevelInfo"><b id="rpApexLevelName">Rookie</b><small id="rpApexNext">Dein nächstes Level wartet</small><div class="rpApexTrack"><i id="rpApexLevelProgress"></i></div></div><div class="rpApexXP" id="rpApexXP">0 XP</div></div>
+ </section>
+ <div class="rpApexStats">
+  <article class="rpApexStat"><small>🔥 Aktuelle Serie</small><b><span id="rpApexStreak">0</span> Tage</b></article>
+  <article class="rpApexStat"><small>🎯 Heutige Missionen</small><b id="rpApexQuestCount">0/3</b></article>
+  <article class="rpApexStat"><small>⏱️ Training diese Woche</small><b><span id="rpApexMinutes">0</span> Min.</b></article>
+  <article class="rpApexStat"><small>🏋️ Einheiten erfasst</small><b id="rpApexSessionCount">0</b></article>
+ </div>
+ <div class="rpApexGrid">
+  <section class="rpApexCard"><div class="rpApexKicker">DAILY PERFORMANCE</div><h3>🎯 Deine drei Missionen</h3><p class="rpApexMuted">Du entscheidest selbst, was heute realistisch ist. Erholung ist ein echter Teil des Fortschritts.</p><div id="rpApexQuests"></div><div class="rpApexRow"><button class="rpApexAction primary" id="rpApexCheckin" disabled>Tag abschließen</button><span class="rpApexMuted" id="rpApexQuestHint">30 XP pro Mission · 100 XP Tagesbonus</span></div></section>
+  <section class="rpApexCard"><div class="rpApexKicker">FOCUS MODE</div><h3>⏳ Fokus-Timer</h3><p class="rpApexMuted">Eine konzentrierte Session ohne Ablenkung. Standard: 25 Minuten.</p><div class="rpApexTimer"><div class="rpApexClock" id="rpApexClock">25:00</div><div class="rpApexTimerLabel" id="rpApexTimerLabel">Bereit für deine nächste Fokus-Session</div><div class="rpApexRow" style="justify-content:center"><button class="rpApexAction primary" id="rpApexTimerStart">▶ Start</button><button class="rpApexAction" id="rpApexTimerReset">↺ Reset</button></div></div><div class="rpApexNotice">Nach vollständig beendeten 25 Minuten erhältst du 20 XP. Der Timer läuft nur in diesem geöffneten Tab.</div></section>
+  <section class="rpApexCard"><div class="rpApexKicker">TRAINING JOURNAL</div><h3>🏋️ Einheit dokumentieren</h3><p class="rpApexMuted">Trage eine absolvierte Einheit ein. Die Daten fließen in deine Apex- und RoyalPulse-Statistiken ein.</p><div class="rpApexRow"><input class="rpApexInput" id="rpApexTrainingType" type="text" maxlength="45" placeholder="z. B. Krafttraining, Spaziergang"><input class="rpApexInput" id="rpApexTrainingMinutes" type="number" min="1" max="600" placeholder="Min."><button class="rpApexAction primary" id="rpApexTrainingAdd">＋ Speichern</button></div><div class="rpApexRow"><b id="rpApexFocusCount">0</b><span class="rpApexMuted">Fokus-Sessions abgeschlossen</span></div></section>
+  <section class="rpApexCard"><div class="rpApexKicker">RECENT ACTIVITY</div><h3>📈 Deine letzten Einheiten</h3><div id="rpApexLogList"></div></section>
+  <section class="rpApexCard" style="grid-column:1/-1"><div class="rpApexKicker">ACHIEVEMENT COLLECTION</div><h3>🏆 Deine Apex-Auszeichnungen</h3><p class="rpApexMuted">Auszeichnungen werden automatisch freigeschaltet, sobald du die jeweilige Leistung erreichst.</p><div class="rpApexBadges" id="rpApexBadges"></div></section>
+ </div>
+ <div class="rpApexFooter"><span class="rpApexMuted">🔒 Apex-Daten werden lokal in diesem Browser gespeichert.</span><div class="rpApexRow" style="margin:0"><button class="rpApexAction" id="rpApexExport">⬇ Apex-Backup</button><button class="rpApexAction" id="rpApexImportBtn">⬆ Backup laden</button><input id="rpApexImportFile" type="file" accept="application/json,.json" hidden></div></div>
+ <div class="rpApexNotice">Hinweis: XP, Rang und Serien sind ein persönliches Motivationssystem – keine medizinische oder sportwissenschaftliche Leistungsbewertung. Es gibt keine globale Rangliste und keinen garantierten „Platz 1“.</div>`;
+ const first=hub.querySelector('.rp70Hero');hub.insertBefore(root,first||hub.firstChild);
+ root.addEventListener('change',e=>{const i=e.target.dataset.apexQuest;if(i===undefined)return;const arr=dayQuest();const n=Number(i);data.quests[today()]=e.target.checked?[...new Set([...arr,n])]:arr.filter(x=>x!==n);persist();render()});
+ $('rpApexCheckin').addEventListener('click',()=>{if(dayQuest().length!==3||data.checkins.includes(today()))return;data.checkins.push(today());data.checkins=[...new Set(data.checkins)].sort();persist();render();toast('Tagesabschluss geschafft · +100 Bonus-XP!')});
+ $('rpApexTrainingAdd').addEventListener('click',addTraining);
+ $('rpApexTrainingMinutes').addEventListener('keydown',e=>{if(e.key==='Enter')addTraining()});
+ $('rpApexExport').addEventListener('click',exportBackup);
+ $('rpApexImportBtn').addEventListener('click',()=>$('rpApexImportFile').click());
+ $('rpApexImportFile').addEventListener('change',importBackup);
+ setupTimer();render();
+}
+function addTraining(){
+ const type=$('rpApexTrainingType').value.trim()||'Training',minutes=Number($('rpApexTrainingMinutes').value);
+ if(!Number.isInteger(minutes)||minutes<1||minutes>600){toast('Bitte eine Dauer zwischen 1 und 600 Minuten eingeben.');return}
+ const item={date:today(),minutes,type};
+ data.logs.push(item);persist();
+ try{const old=safeRead('royalpulse_fitness_sessions_v1',[]);const arr=Array.isArray(old)?old:[];arr.push({date:item.date,minutes:item.minutes,type:item.type,source:'apex80'});localStorage.setItem('royalpulse_fitness_sessions_v1',JSON.stringify(arr))}catch(_){}
+ $('rpApexTrainingType').value='';$('rpApexTrainingMinutes').value='';render();toast('Training gespeichert · +15 XP');
+}
+let timerSeconds=1500,timerInterval=null;
+function setupTimer(){
+ const clock=$('rpApexClock'),label=$('rpApexTimerLabel'),start=$('rpApexTimerStart');
+ const paint=()=>{clock.textContent=String(Math.floor(timerSeconds/60)).padStart(2,'0')+':'+String(timerSeconds%60).padStart(2,'0')};
+ start.addEventListener('click',()=>{if(timerInterval){clearInterval(timerInterval);timerInterval=null;start.textContent='▶ Weiter';label.textContent='Pausiert';return}start.textContent='Ⅱ Pause';label.textContent='Fokus läuft';timerInterval=setInterval(()=>{timerSeconds--;paint();if(timerSeconds<=0){clearInterval(timerInterval);timerInterval=null;timerSeconds=0;start.textContent='✓ Abgeschlossen';start.disabled=true;label.textContent='Session abgeschlossen';data.focusSessions=(data.focusSessions||0)+1;persist();render();toast('Fokus-Session abgeschlossen · +20 XP');}},1000)});
+ $('rpApexTimerReset').addEventListener('click',()=>{clearInterval(timerInterval);timerInterval=null;timerSeconds=1500;paint();start.disabled=false;start.textContent='▶ Start';label.textContent='Bereit für deine nächste Fokus-Session'});
+}
+function exportBackup(){
+ const keys=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&(/^(royalpulse|harbaaj_|oliver_dashboard|rp_)/i.test(k)))keys.push(k)}
+ const payload={format:'RoyalPulse-Apex-Backup',version:1,createdAt:new Date().toISOString(),data:{}};
+ keys.forEach(k=>{try{payload.data[k]=localStorage.getItem(k)}catch(_){}});
+ payload.data[KEY]=JSON.stringify({...data,backupAt:new Date().toISOString()});
+ const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='RoyalPulse-Apex-Backup-'+today()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1200);
+ data.backupAt=new Date().toISOString();persist();render();toast('Backup-Datei wurde erstellt.');
+}
+function importBackup(e){
+ const file=e.target.files&&e.target.files[0];if(!file)return;
+ const reader=new FileReader();reader.onload=()=>{try{const p=JSON.parse(String(reader.result));if(p.format!=='RoyalPulse-Apex-Backup'||!p.data||typeof p.data!=='object')throw new Error('Format');if(!confirm('Backup laden? Vorhandene RoyalPulse-Daten auf diesem Gerät können überschrieben werden.'))return;Object.entries(p.data).forEach(([k,v])=>{if(/^(royalpulse|harbaaj_|oliver_dashboard|rp_)/i.test(k)&&typeof v==='string'){try{localStorage.setItem(k,v)}catch(_){}}});data=safeRead(KEY,fresh());toast('Backup geladen. Die Seite wird aktualisiert.');setTimeout(()=>location.reload(),650)}catch(_){toast('Diese Datei ist kein gültiges RoyalPulse-Backup.')}finally{e.target.value=''}};reader.readAsText(file);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
+})();
+</script>
+
+
+<script id="royalpulse-apex9-engine">
+(()=>{'use strict';
+const ROOT='rpApex9',KEY='royalpulse_apex9_data';
+const $=id=>document.getElementById(id);
+const read=(k,f)=>{try{const x=JSON.parse(localStorage.getItem(k));return x??f}catch(_){return f}};
+const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(_){notify('Speicher nicht verfügbar. Bitte Backup erstellen.');return false}};
+const dateKey=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let state=read(KEY,{goals:[],habits:[],notes:'',customTasks:[],coins:0,spent:[],challenge:{week:dateKey(),minutes:0}});
+state.goals=Array.isArray(state.goals)?state.goals:[];
+state.habits=Array.isArray(state.habits)?state.habits:[];
+state.customTasks=Array.isArray(state.customTasks)?state.customTasks:[];
+state.spent=Array.isArray(state.spent)?state.spent:[];
+state.challenge=state.challenge||{week:dateKey(),minutes:0};
+if(state.challenge.week!==dateKey()){state.challenge={week:dateKey(),minutes:0}}
+const rewards=[{id:'rest',name:'Extra Erholung',desc:'Eine bewusste Pause ohne schlechtes Gewissen',cost:100,icon:'🌿'},{id:'movie',name:'Filmabend',desc:'Zeit für einen Lieblingsfilm',cost:180,icon:'🎬'},{id:'hobby',name:'Hobby-Zeit',desc:'30 Minuten für etwas, das Spaß macht',cost:150,icon:'🎨'},{id:'treat',name:'Kleine Belohnung',desc:'Eine kleine, passende Freude',cost:250,icon:'🎁'}];
+function notify(message){let el=$('rp9Toast');if(!el){el=document.createElement('div');el.id='rp9Toast';el.style.cssText='position:fixed;z-index:10030;left:50%;bottom:22px;transform:translateX(-50%);background:#142d2c;color:#ffe7a5;border:1px solid #e8c66f;border-radius:30px;padding:12px 18px;box-shadow:0 10px 30px #0008;font-weight:800;max-width:90vw;text-align:center';document.body.appendChild(el)}el.textContent=message;el.hidden=false;clearTimeout(notify.t);notify.t=setTimeout(()=>el.hidden=true,2400)}
+function persist(){write(KEY,state)}
+function xp(){try{const a=JSON.parse(localStorage.getItem('royalpulse_apex_80_data')||'{}');let q=0;Object.values(a.quests||{}).forEach(x=>q+=(Array.isArray(x)?x.length:0)*30);return q+(a.checkins||[]).length*100+(a.logs||[]).length*15+(a.focusSessions||0)*20}catch(_){return 0}}
+function renderGoals(){
+ const box=$('rp9Goals');if(!box)return;
+ box.innerHTML=state.goals.length?state.goals.map(g=>{const pct=Math.min(100,Math.round(g.current/g.target*100));return `<div class="rp9-item"><div class="main"><b>${esc(g.title)}</b><small>${g.current} / ${g.target} ${esc(g.unit)} · ${pct}%</small><div class="rp9-progress"><i style="width:${pct}%"></i></div></div><button class="rp9-btn" data-goal-add="${g.id}" aria-label="Fortschritt erhöhen">+1</button><button class="rp9-btn" data-goal-delete="${g.id}" aria-label="Ziel löschen">×</button></div>`}).join(''):'<div class="rp9-empty">Noch kein Ziel angelegt. Starte mit einem kleinen, messbaren Ziel.</div>';
+}
+function renderHabits(){
+ const box=$('rp9Habits');if(!box)return;
+ const key=dateKey();
+ box.innerHTML=state.habits.length?state.habits.map(h=>`<label class="rp9-item"><input class="rp9-check" type="checkbox" data-habit="${h.id}" ${h.days.includes(key)?'checked':''}><span class="main"><b>${esc(h.name)}</b><small>${h.days.length} erfolgreiche Tage erfasst</small></span><button type="button" class="rp9-btn" data-habit-delete="${h.id}">×</button></label>`).join(''):'<div class="rp9-empty">Noch keine Gewohnheiten. Beispiele: Lesen, Spaziergang, Dehnen oder Lernzeit.</div>';
+}
+function renderTasks(){
+ const box=$('rp9Tasks');if(!box)return;
+ box.innerHTML=state.customTasks.length?state.customTasks.map(t=>`<div class="rp9-item"><input class="rp9-check" type="checkbox" data-task="${t.id}" ${t.done?'checked':''}><span class="main"><b style="${t.done?'text-decoration:line-through;opacity:.65':''}">${esc(t.text)}</b><small>${t.done?'Erledigt':'Offen'} · +10 Motivationspunkte bei Abschluss</small></span><button class="rp9-btn" data-task-delete="${t.id}">×</button></div>`).join(''):'<div class="rp9-empty">Deine persönlichen Aufgaben erscheinen hier.</div>';
+}
+function renderRewards(){
+ const box=$('rp9Rewards');if(!box)return;
+ $('rp9Coins').textContent=state.coins;
+ box.innerHTML=rewards.map(r=>`<div class="rp9-item"><span style="font-size:1.5rem">${r.icon}</span><span class="main"><b>${r.name}</b><small>${r.desc}</small></span><span class="rp9-chip">${r.cost} Coins</span><button class="rp9-btn" data-reward="${r.id}" ${state.coins<r.cost?'disabled':''}>Einlösen</button></div>`).join('');
+}
+function renderChart(){
+ const box=$('rp9Chart');if(!box)return;
+ const logs=read('royalpulse_fitness_sessions_v1',[]),items=Array.isArray(logs)?logs:[];
+ const now=new Date(),days=Array.from({length:7},(_,i)=>{const d=new Date(now);d.setDate(now.getDate()-6+i);const key=dateKey(d);return {key,label:['So','Mo','Di','Mi','Do','Fr','Sa'][d.getDay()],minutes:items.filter(x=>x.date===key).reduce((a,x)=>a+Number(x.minutes||0),0)}});
+ const max=Math.max(1,...days.map(x=>x.minutes));
+ box.innerHTML=days.map(x=>`<div class="rp9-bar" title="${x.minutes} Minuten"><i style="height:${Math.max(3,x.minutes/max*100)}%"></i><small>${x.label}</small></div>`).join('');
+}
+function render(){
+ renderGoals();renderHabits();renderTasks();renderRewards();renderChart();
+ const notes=$('rp9Notes');if(notes&&document.activeElement!==notes)notes.value=state.notes||'';
+ $('rp9Xp').textContent=xp().toLocaleString('de-DE');
+ $('rp9Challenge').textContent=state.challenge.minutes;
+ $('rp9ChallengeBar').style.width=Math.min(100,state.challenge.minutes/150*100)+'%';
+ $('rp9ChallengeStatus').textContent=Math.max(0,150-state.challenge.minutes)+' Minuten bis zum Wochenziel';
+}
+function mount(){
+ const host=$('rpApexRoot');if(!host||$(ROOT))return;
+ const section=document.createElement('section');section.id=ROOT;
+ section.innerHTML=`
+ <div class="rp9-grid">
+  <section class="rp9-card"><div class="rp9-kicker">PERSONAL TARGETS</div><h3>🎯 Deine Ziele</h3><p class="rp9-muted">Mach aus großen Vorhaben kleine, messbare Schritte.</p><div class="rp9-row"><input id="rp9GoalName" class="rp9-input grow" maxlength="60" placeholder="Ziel, z. B. 12 Spaziergänge"><input id="rp9GoalTarget" class="rp9-input" type="number" min="1" max="10000" value="12" style="width:82px"><input id="rp9GoalUnit" class="rp9-input" maxlength="15" value="Mal" style="width:70px"><button id="rp9GoalAdd" class="rp9-btn gold">＋ Ziel</button></div><div id="rp9Goals" class="rp9-list"></div></section>
+  <section class="rp9-card"><div class="rp9-kicker">HABIT BUILDER</div><h3>🌱 Gewohnheiten</h3><p class="rp9-muted">Hake jeden Tag ab, an dem du deine Gewohnheit umgesetzt hast.</p><div class="rp9-row"><input id="rp9HabitName" class="rp9-input grow" maxlength="45" placeholder="Neue Gewohnheit"><button id="rp9HabitAdd" class="rp9-btn gold">＋ Hinzufügen</button></div><div id="rp9Habits" class="rp9-list"></div></section>
+  <section class="rp9-card"><div class="rp9-kicker">WEEKLY CHALLENGE</div><h3>⚡ Wochen-Challenge</h3><p class="rp9-muted">Sammle 150 Trainingsminuten in sieben Tagen – in deinem Tempo.</p><div style="font-size:2rem;font-weight:950"><span id="rp9Challenge">0</span><small style="font-size:.9rem"> / 150 Min.</small></div><div class="rp9-progress"><i id="rp9ChallengeBar" style="width:0%"></i></div><div id="rp9ChallengeStatus" class="rp9-muted" style="margin-top:7px">150 Minuten bis zum Wochenziel</div><div class="rp9-notice rp9-muted" style="margin-top:10px">Deine erfassten Einheiten werden automatisch berücksichtigt, wenn du sie im Apex-Trainingsjournal einträgst.</div></section>
+  <section class="rp9-card"><div class="rp9-kicker">REWARD STORE</div><h3>🎁 Belohnungs-Shop</h3><p class="rp9-muted">Verdiene Coins durch Aufgaben und löse sie für bewusste Pausen oder Freizeit ein. Coins sind ein Motivationssystem, keine Währung.</p><div class="rp9-chip">Deine Coins: <b id="rp9Coins">0</b></div><div id="rp9Rewards" class="rp9-list"></div></section>
+  <section class="rp9-card"><div class="rp9-kicker">PERSONAL TASKS</div><h3>📝 Eigene Aufgaben</h3><p class="rp9-muted">Deine persönliche To-do-Liste mit einem Klick zum Abhaken.</p><div class="rp9-row"><input id="rp9TaskName" class="rp9-input grow" maxlength="90" placeholder="Aufgabe hinzufügen"><button id="rp9TaskAdd" class="rp9-btn gold">＋ Aufgabe</button></div><div id="rp9Tasks" class="rp9-list"></div></section>
+  <section class="rp9-card"><div class="rp9-kicker">ACTIVITY INTELLIGENCE</div><h3>📊 Aktivität der letzten 7 Tage</h3><p class="rp9-muted">Trainingsminuten aus deinem bestehenden RoyalPulse-Trainingsprotokoll.</p><div id="rp9Chart" class="rp9-bars"></div></section>
+  <section class="rp9-card wide"><div class="rp9-kicker">YOUR PRIVATE SPACE</div><h3>✍️ Notizen & Wochenreflexion</h3><p class="rp9-muted">Was lief gut? Was möchtest du nächste Woche anders machen?</p><textarea id="rp9Notes" class="rp9-input rp9-note" maxlength="4000" placeholder="Deine Gedanken, Erfolge und nächsten Schritte …"></textarea><div class="rp9-row"><span class="rp9-muted">Wird automatisch lokal gespeichert.</span><span class="rp9-chip"><span id="rp9Xp">0</span> Apex-XP</span></div></section>
+  <section class="rp9-card wide"><div class="rp9-kicker">SCRIPT LAB · OPEN SOURCE VIEW</div><h3>💻 Ein Blick in den neuen JavaScript-Code</h3><p class="rp9-muted">Hier kannst du direkt in der App sehen, wie die neuen Funktionen aufgebaut sind. Der Code ist Teil dieser HTML-Datei.</p><pre class="rp9-code" id="rp9CodeView"></pre><div class="rp9-code-tools"><span class="rp9-muted">JavaScript · RoyalPulse 6.8 · lokale Datenlogik</span><button class="rp9-btn" id="rp9CopyCode">Code kopieren</button></div></section>
+ </div>`;
+ host.appendChild(section);
+ $('rp9GoalAdd').addEventListener('click',()=>{const title=$('rp9GoalName').value.trim(),target=Number($('rp9GoalTarget').value),unit=$('rp9GoalUnit').value.trim()||'Einheiten';if(!title||!Number.isInteger(target)||target<1||target>10000){notify('Bitte Ziel und gültigen Zielwert eingeben.');return}state.goals.push({id:cryptoId(),title,target,unit,current:0});$('rp9GoalName').value='';persist();render()});
+ $('rp9HabitAdd').addEventListener('click',()=>{const name=$('rp9HabitName').value.trim();if(!name)return;state.habits.push({id:cryptoId(),name,days:[]});$('rp9HabitName').value='';persist();render()});
+ $('rp9TaskAdd').addEventListener('click',()=>{const text=$('rp9TaskName').value.trim();if(!text)return;state.customTasks.push({id:cryptoId(),text,done:false});$('rp9TaskName').value='';persist();render()});
+ $('rp9Notes').addEventListener('input',e=>{state.notes=e.target.value;persist()});
+ section.addEventListener('change',e=>{const d=e.target.dataset;if(d.habit){const h=state.habits.find(x=>x.id===d.habit);if(h){const key=dateKey();h.days=e.target.checked?[...new Set([...h.days,key])]:h.days.filter(x=>x!==key);if(e.target.checked)state.coins+=5;persist();render()}}if(d.task){const t=state.customTasks.find(x=>x.id===d.task);if(t){if(!t.done&&e.target.checked)state.coins+=10;t.done=e.target.checked;persist();render()}}});
+ section.addEventListener('click',e=>{const d=e.target.dataset;
+  if(d.goalAdd){const g=state.goals.find(x=>x.id===d.goalAdd);if(g){g.current=Math.min(g.target,g.current+1);if(g.current===g.target)state.coins+=25;persist();render()}}
+  if(d.goalDelete){state.goals=state.goals.filter(x=>x.id!==d.goalDelete);persist();render()}
+  if(d.habitDelete){state.habits=state.habits.filter(x=>x.id!==d.habitDelete);persist();render()}
+  if(d.taskDelete){state.customTasks=state.customTasks.filter(x=>x.id!==d.taskDelete);persist();render()}
+  if(d.reward){const r=rewards.find(x=>x.id===d.reward);if(r&&state.coins>=r.cost&&confirm('Belohnung "'+r.name+'" für '+r.cost+' Coins einlösen?')){state.coins-=r.cost;state.spent.push({id:r.id,date:dateKey(),cost:r.cost});persist();render();notify('Belohnung eingelöst. Gönn dir die Pause!')}}
+ });
+ const sourceCode=`// RoyalPulse 6.8 – Beispiel: sichere lokale Speicherung
+const STORAGE_KEY = 'royalpulse_apex9_data';
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? JSON.parse(raw) : { goals: [], habits: [] };
+  } catch (error) {
+    console.warn('Gespeicherte Daten konnten nicht gelesen werden.', error);
+    return { goals: [], habits: [] };
+  }
+}
+
+function saveState(state) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    return true;
+  } catch (error) {
+    console.error('Speichern fehlgeschlagen.', error);
+    return false;
+  }
+}
+
+// Fortschritt eines Ziels als Prozentwert berechnen
+function progressPercent(current, target) {
+  if (!Number.isFinite(target) || target <= 0) return 0;
+  return Math.min(100, Math.round(current / target * 100));
+}
+
+// Eine Gewohnheit für heute abhaken
+function markHabitDone(habit, date) {
+  if (!habit.days.includes(date)) habit.days.push(date);
+  return habit;
+}`;
+ $('rp9CodeView').textContent=sourceCode;
+ $('rp9CopyCode').addEventListener('click',()=>{const value=$('rp9CodeView').textContent;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(value).then(()=>notify('Code kopiert.')).catch(()=>notify('Kopieren im Browser nicht erlaubt.'))}else notify('Bitte Code markieren und kopieren.')});
+ render();
+}
+function cryptoId(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
+function syncChallenge(){
+ const logs=read('royalpulse_fitness_sessions_v1',[]),items=Array.isArray(logs)?logs:[],now=new Date(),monday=new Date(now);monday.setDate(now.getDate()-(now.getDay()+6)%7);monday.setHours(0,0,0,0);
+ state.challenge.minutes=items.filter(x=>{const d=new Date(x.date+'T12:00:00');return d>=monday&&d<=now}).reduce((a,x)=>a+Number(x.minutes||0),0);persist();
+}
+function start(){const hub=$('rpApexRoot');if(!hub)return;syncChallenge();mount();render()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+const observer=new MutationObserver(()=>{if($('rpApexRoot')&&!$(ROOT))start()});
+observer.observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
+
+
+<script id="rp68-power-engine">
+(()=>{'use strict';
+const KEY='royalpulse_68_power_center_v1';
+const $=id=>document.getElementById(id);
+const today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+const safe=(v)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fresh=()=>({waterGoal:2000,water:[],sleep:[],measurements:[],records:[]});
+let data;
+try{data=JSON.parse(localStorage.getItem(KEY)||'null')}catch{data=null}
+if(!data||typeof data!=='object'||Array.isArray(data))data=fresh();
+for(const k of ['water','sleep','measurements','records'])if(!Array.isArray(data[k]))data[k]=[];
+if(!Number.isFinite(data.waterGoal)||data.waterGoal<250)data.waterGoal=2000;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(data));return true}catch(e){alert('Speichern nicht möglich: '+e.message);return false}};
+const notify=(m)=>{let n=$('rp68Notice');if(!n)return;n.textContent=m;n.hidden=false;clearTimeout(notify.t);notify.t=setTimeout(()=>n.hidden=true,2600)};
+const sumWater=()=>data.water.filter(x=>x.date===today()).reduce((a,x)=>a+x.ml,0);
+function render(){
+ const water=sumWater(),goal=data.waterGoal;
+ $('rp68WaterTotal').textContent=(water/1000).toFixed(2).replace('.',',')+' L';
+ $('rp68WaterGoalText').textContent=(goal/1000).toFixed(2).replace('.',',')+' L Tagesziel';
+ $('rp68WaterBar').style.width=Math.min(100,water/goal*100)+'%';
+ $('rp68WaterStatus').textContent=water>=goal?'Tagesziel erreicht – stark!':Math.max(0,goal-water)+' ml bis zum Tagesziel';
+ $('rp68WaterGoal').value=goal;
+ $('rp68WaterList').innerHTML=data.water.filter(x=>x.date===today()).slice(-5).reverse().map(x=>`<div class="rp68-entry"><span>💧 ${x.ml} ml · ${safe(x.time)}</span><button data-rp68-delwater="${x.id}" type="button">Entfernen</button></div>`).join('')||'<div class="rp68-muted">Noch kein Wasser für heute eingetragen.</div>';
+ const lastSleep=data.sleep.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
+ $('rp68SleepLast').textContent=lastSleep?lastSleep.hours.toLocaleString('de-DE',{maximumFractionDigits:1})+' Std.':'—';
+ $('rp68SleepList').innerHTML=data.sleep.slice(-5).reverse().map(x=>`<div class="rp68-entry"><span>🌙 ${safe(x.date)} · ${x.hours} Std.</span><button data-rp68-delsleep="${x.id}" type="button">Entfernen</button></div>`).join('')||'<div class="rp68-muted">Noch keine Schlafdaten eingetragen.</div>';
+ $('rp68MeasureList').innerHTML=data.measurements.slice(-5).reverse().map(x=>`<div class="rp68-entry"><span>📏 ${safe(x.date)} · ${x.weight?x.weight+' kg':'—'} · Taille ${x.waist?x.waist+' cm':'—'}</span><button data-rp68-delmeasure="${x.id}" type="button">Entfernen</button></div>`).join('')||'<div class="rp68-muted">Deine Messungen erscheinen hier.</div>';
+ $('rp68RecordList').innerHTML=data.records.slice(-6).reverse().map(x=>`<div class="rp68-entry"><span>🏅 ${safe(x.exercise)} · ${safe(x.value)}</span><button data-rp68-delrecord="${x.id}" type="button">Entfernen</button></div>`).join('')||'<div class="rp68-muted">Trage hier deine persönlichen Bestleistungen ein.</div>';
+ const avg=data.sleep.slice(-7).reduce((a,x)=>a+x.hours,0)/Math.max(1,data.sleep.slice(-7).length);
+ $('rp68SleepAverage').textContent=data.sleep.length?avg.toLocaleString('de-DE',{maximumFractionDigits:1})+' Std.':'—';
+ $('rp68Count').textContent=(data.water.length+data.sleep.length+data.measurements.length+data.records.length).toString();
+}
+function addWater(ml){if(!Number.isInteger(ml)||ml<50||ml>2000){notify('Bitte eine Menge zwischen 50 und 2.000 ml wählen.');return}data.water.push({id:crypto.randomUUID?.()||String(Date.now()+Math.random()),date:today(),time:new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}),ml});save();render();notify(ml+' ml eingetragen.')};
+function addSleep(){const date=$('rp68SleepDate').value,hours=Number($('rp68SleepHours').value);if(!date||!Number.isFinite(hours)||hours<0||hours>24){notify('Bitte Datum und Schlafdauer korrekt eingeben.');return}data.sleep.push({id:String(Date.now()+Math.random()),date,hours});save();render();notify('Schlaf gespeichert.')};
+function addMeasure(){const weight=$('rp68Weight').value.trim(),waist=$('rp68Waist').value.trim();if(!weight&&!waist){notify('Bitte Gewicht oder Taillenumfang eingeben.');return}if((weight&&(Number(weight)<20||Number(weight)>400))||(waist&&(Number(waist)<30||Number(waist)>250))){notify('Bitte Messwerte prüfen.');return}data.measurements.push({id:String(Date.now()+Math.random()),date:today(),weight:weight?Number(weight):null,waist:waist?Number(waist):null});$('rp68Weight').value='';$('rp68Waist').value='';save();render();notify('Messung gespeichert.')};
+function addRecord(){const exercise=$('rp68Exercise').value.trim(),value=$('rp68RecordValue').value.trim();if(!exercise||!value){notify('Bitte Übung und Bestleistung eintragen.');return}data.records.push({id:String(Date.now()+Math.random()),exercise,value,date:today()});$('rp68Exercise').value='';$('rp68RecordValue').value='';save();render();notify('Bestleistung gespeichert.')};
+function mount(){
+ const host=$('rpApexRoot');if(!host||$('rp68Power'))return;
+ const s=document.createElement('section');s.id='rp68Power';
+ s.innerHTML=`<div class="rp68-head"><div><div class="rp68-kicker">ROYALPULSE 6.8 · POWER CENTER</div><h2 style="margin:3px 0">Mehr Kontrolle über deinen Fortschritt</h2><div class="rp68-muted">Zusätzliche Tracker – deine Einträge bleiben lokal auf diesem Gerät gespeichert.</div></div><div class="rp68-pill">📦 <b id="rp68Count">0</b> Einträge</div></div>
+ <div class="rp68-grid">
+ <article class="rp68-card"><div class="rp68-kicker">HYDRATION TRACKER</div><h3>💧 Wasser-Tracker</h3><div class="rp68-metric" id="rp68WaterTotal">0,00 L</div><div class="rp68-muted" id="rp68WaterGoalText">2,00 L Tagesziel</div><div class="rp68-track"><i id="rp68WaterBar"></i></div><div class="rp68-muted" id="rp68WaterStatus" style="margin-top:7px"></div><div class="rp68-row"><button class="rp68-btn" data-rp68-water="250">＋ 250 ml</button><button class="rp68-btn alt" data-rp68-water="500">＋ 500 ml</button></div><div class="rp68-row"><input id="rp68WaterGoal" type="number" min="250" max="6000" step="250" aria-label="Wasser-Tagesziel in Millilitern"><button class="rp68-btn alt" id="rp68SaveWaterGoal">Ziel speichern</button></div><div id="rp68WaterList" class="rp68-list"></div></article>
+ <article class="rp68-card"><div class="rp68-kicker">SLEEP & RECOVERY</div><h3>🌙 Schlaf-Tracker</h3><div class="rp68-muted">Letzte Eintragung</div><div class="rp68-metric" id="rp68SleepLast">—</div><div class="rp68-muted">Durchschnitt der letzten 7 Einträge: <b id="rp68SleepAverage">—</b></div><div class="rp68-row"><input id="rp68SleepDate" type="date" aria-label="Schlafdatum"><input id="rp68SleepHours" type="number" min="0" max="24" step=".5" placeholder="Stunden" aria-label="Schlafstunden"></div><div class="rp68-row"><button class="rp68-btn" id="rp68AddSleep">Schlaf speichern</button></div><div id="rp68SleepList" class="rp68-list"></div></article>
+ <article class="rp68-card"><div class="rp68-kicker">BODY METRICS</div><h3>📏 Körper-Messungen</h3><p class="rp68-muted">Freiwillige Verlaufsnotizen. Messwerte sind nur für deine eigene Orientierung gedacht.</p><div class="rp68-row"><input id="rp68Weight" type="number" min="20" max="400" step=".1" placeholder="Gewicht in kg"><input id="rp68Waist" type="number" min="30" max="250" step=".5" placeholder="Taille in cm"></div><div class="rp68-row"><button class="rp68-btn" id="rp68AddMeasure">Messung speichern</button></div><div id="rp68MeasureList" class="rp68-list"></div></article>
+ <article class="rp68-card"><div class="rp68-kicker">PERSONAL RECORDS</div><h3>🏅 Persönliche Bestleistungen</h3><p class="rp68-muted">Dokumentiere deine eigenen Fortschritte – zum Beispiel Liegestütze, Plank oder Laufzeit.</p><div class="rp68-row"><input id="rp68Exercise" maxlength="45" placeholder="Übung / Disziplin"><input id="rp68RecordValue" maxlength="35" placeholder="Wert, z. B. 20 Wdh."></div><div class="rp68-row"><button class="rp68-btn" id="rp68AddRecord">Bestleistung speichern</button></div><div id="rp68RecordList" class="rp68-list"></div></article>
+ <article class="rp68-card rp68-wide"><div class="rp68-kicker">DATA CONTROL</div><h3>🛡️ Power-Center-Daten</h3><p class="rp68-muted">Exportiere oder importiere nur die Daten dieses zusätzlichen Bereichs. Der Import ersetzt dessen Einträge.</p><div class="rp68-row"><button class="rp68-btn alt" id="rp68Export">⬇ Daten exportieren</button><button class="rp68-btn alt" id="rp68Import">⬆ Daten importieren</button><input id="rp68File" type="file" accept="application/json" hidden></div><div class="rp68-muted" id="rp68DataStatus" role="status" style="margin-top:8px"></div></article>
+ </div><p class="rp68-muted" id="rp68Notice" role="status" hidden style="margin:12px 0 0"></p>`;
+ host.appendChild(s);
+ $('rp68SleepDate').value=today();
+ s.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.rp68Water)addWater(Number(b.dataset.rp68Water));
+  if(b.dataset.rp68Delwater){data.water=data.water.filter(x=>x.id!==b.dataset.rp68Delwater);save();render()}
+  if(b.dataset.rp68Delsleep){data.sleep=data.sleep.filter(x=>x.id!==b.dataset.rp68Delsleep);save();render()}
+  if(b.dataset.rp68Delmeasure){data.measurements=data.measurements.filter(x=>x.id!==b.dataset.rp68Delmeasure);save();render()}
+  if(b.dataset.rp68Delrecord){data.records=data.records.filter(x=>x.id!==b.dataset.rp68Delrecord);save();render()}
+ });
+ $('rp68SaveWaterGoal').addEventListener('click',()=>{const v=Number($('rp68WaterGoal').value);if(!Number.isInteger(v)||v<250||v>6000){notify('Tagesziel muss zwischen 250 und 6.000 ml liegen.');return}data.waterGoal=v;save();render();notify('Wasserziel aktualisiert.')});
+ $('rp68AddSleep').addEventListener('click',addSleep);$('rp68AddMeasure').addEventListener('click',addMeasure);$('rp68AddRecord').addEventListener('click',addRecord);
+ $('rp68Export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({app:'RoyalPulse',version:'6.8',format:'rp68-power-center',data},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='RoyalPulse_6_8_PowerCenter_Backup.json';a.click();URL.revokeObjectURL(url);$('rp68DataStatus').textContent='Export erstellt.'});
+ $('rp68Import').addEventListener('click',()=>$('rp68File').click());
+ $('rp68File').addEventListener('change',async e=>{const f=e.target.files?.[0];if(!f)return;try{if(f.size>2e6)throw Error('Datei ist zu groß.');const p=JSON.parse(await f.text());if(p.app!=='RoyalPulse'||p.format!=='rp68-power-center'||!p.data||!Array.isArray(p.data.water)||!Array.isArray(p.data.sleep)||!Array.isArray(p.data.measurements)||!Array.isArray(p.data.records))throw Error('Keine gültige 6.8-Sicherung.');if(!confirm('Power-Center-Daten importieren? Bestehende Einträge in diesem Bereich werden ersetzt.'))return;data=p.data;for(const k of ['water','sleep','measurements','records'])if(!Array.isArray(data[k]))data[k]=[];save();render();$('rp68DataStatus').textContent='Import abgeschlossen.'}catch(err){$('rp68DataStatus').textContent='Import fehlgeschlagen: '+err.message}finally{e.target.value=''}});
+ render();
+}
+function start(){if($('rpApexRoot'))mount()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+new MutationObserver(()=>{if($('rpApexRoot')&&!$('rp68Power'))mount()}).observe(document.documentElement,{childList:true,subtree:true});
+})();
 </script>
 
 </body>
