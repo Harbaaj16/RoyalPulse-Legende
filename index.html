@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <link href="manifest.webmanifest" rel="manifest"/><link href="icons/harbaaj-180.png" rel="apple-touch-icon"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/><meta content="RoyalPulse" name="apple-mobile-web-app-title"/><meta content="#071a20" name="theme-color"/>
-<title>RoyalPulse 7.4 · Three Minute App Film</title>
+<title>RoyalPulse 5.0 · Royal Edition</title>
 <style>
 :root{--bg:#071a20;--panel:#102a31;--panel2:#15363e;--line:#2b5057;--mint:#7af0c5;--white:#f3fbf8;--muted:#b8ceca;--yellow:#ffe09a;--red:#ffb9b9}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#12363a 0%,var(--bg) 48%);color:var(--white);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -1053,7 +1053,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 <article class="rp-life-card rp-life-quote"><span class="rp-life-kicker">KLEINER IMPULS</span><h3>Du musst nicht alles auf einmal schaffen.</h3><p>Wähle eine wichtige Sache, erledige sie in deinem Tempo und gönn dir danach eine Pause.</p><div class="rp-life-shortcuts"><button data-life-open="learning" type="button">📚 Lernen</button><button data-life-open="training" type="button">🏃 Training</button><button data-life-open="checkin" type="button">📔 Tagebuch</button></div></article>
 </div>
 <div class="rp-life-footer">🔒 Deine Alltagseinträge bleiben lokal in diesem Browser. Exportiere regelmäßig ein Backup, wenn du sie behalten möchtest.</div>
-</div><div id="rp46Proof">✓ RoyalPulse 4.6 · Startseite ohne große Kategorienboxen</div><details class="rp330Old"><summary>📋 Weitere Infos zur Startseite anzeigen</summary><section class="panel welcome"><div class="kicker">DEIN PERSÖNLICHER BEREICH</div><h2>Willkommen zurück, Harbaaj! 👋</h2><p class="tip">Dein Weg durch 365 Tage – übersichtlich, in deinem Tempo und mit Platz für Erholung.</p><div class="quicklinks"><button class="soft" data-jump="calendar" type="button">📅 Zum Trainingsplan</button><button class="soft" data-jump="achievements" type="button">🏆 Meine Erfolge</button><button class="soft" data-jump="goals" type="button">🎯 Meine Ziele</button></div></section><div class="heroGrid">
+</div><div id="rp46Proof">✓ RoyalPulse 5.0 · Startseite ohne große Kategorienboxen</div><details class="rp330Old"><summary>📋 Weitere Infos zur Startseite anzeigen</summary><section class="panel welcome"><div class="kicker">DEIN PERSÖNLICHER BEREICH</div><h2>Willkommen zurück, Harbaaj! 👋</h2><p class="tip">Dein Weg durch 365 Tage – übersichtlich, in deinem Tempo und mit Platz für Erholung.</p><div class="quicklinks"><button class="soft" data-jump="calendar" type="button">📅 Zum Trainingsplan</button><button class="soft" data-jump="achievements" type="button">🏆 Meine Erfolge</button><button class="soft" data-jump="goals" type="button">🎯 Meine Ziele</button></div></section><div class="heroGrid">
 <section class="panel">
 <div class="bigrow"><div><div class="kicker">Dein Gesamtfortschritt</div><div class="percent" id="pct">0%</div></div><div style="font-size:2.2rem">🏆</div></div>
 <div class="bar"><span id="bar"></span></div>
@@ -1233,7 +1233,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 (()=>{const root=document.getElementById('rpLearningMap');if(!root)return;
 const sections=[...document.getElementById('tab-learning').children].filter(x=>x.tagName==='SECTION'&&!['rpLearningMap'].includes(x.id));
 root.querySelectorAll('[data-map-target]').forEach(btn=>btn.addEventListener('click',()=>{
- const n=Number(btn.dataset.mapTarget),target=sections[n];
+ const n=Number(btn.dataset.mapTarget),target=sections[n-1];
  if(target){target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
  const nav=document.getElementById('rpLearningNav');nav?.querySelectorAll('button').forEach(b=>b.classList.toggle('active',Number(b.dataset.learnSection)===n));
  }
@@ -1502,7 +1502,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 </section>
 
 </main>
-<footer>Trainingsvideos lassen sich im Trainingsplan abspielen; beim Start wird eine Verbindung zu YouTube hergestellt. Videos können extern gesperrt sein oder sich ändern. Häkchen bleiben lokal in diesem Browser; andere Personen mit Zugriff auf dein Gerät könnten sie sehen. Sicherung exportieren, wenn du deinen Fortschritt behalten möchtest. <br/><a href="https://www.youtube.com/@oliversjostrom" rel="noopener" target="_blank">Oliver Sjöström – YouTube-Kanal</a><div aria-label="Aktuelle App-Version" class="legend-footer-version" id="royalCurrentVersionFooter">Aktuelle Version: 6.2</div><div id="rp46FooterVersion">👑 RoyalPulse · Version 6.2</div></footer>
+<footer>Trainingsvideos lassen sich im Trainingsplan abspielen; beim Start wird eine Verbindung zu YouTube hergestellt. Videos können extern gesperrt sein oder sich ändern. Häkchen bleiben lokal in diesem Browser; andere Personen mit Zugriff auf dein Gerät könnten sie sehen. Sicherung exportieren, wenn du deinen Fortschritt behalten möchtest. <br/><a href="https://www.youtube.com/@oliversjostrom" rel="noopener" target="_blank">Oliver Sjöström – YouTube-Kanal</a><div aria-label="Aktuelle App-Version" class="legend-footer-version" id="royalCurrentVersionFooter">Aktuelle Version: 5.0</div><div id="rp46FooterVersion">👑 RoyalPulse · Version 6.2</div></footer>
 <script>
 const vids={
  chest:["Brust, Schultern & Bauch – 30 Min","https://www.youtube.com/watch?v=Sv_2w3v1N_k"],
@@ -3549,7 +3549,7 @@ const main=document.querySelector('main'),train=document.getElementById('rpCateg
 if(!main||!train||!learn||!trainNav||!learnNav)return;
 // Add the third top-level category without changing the existing Training or Learning areas.
 let gamesBtn=document.getElementById('rpCategoryGames');
-if(!gamesBtn){gamesBtn=document.createElement('button');gamesBtn.type='button';gamesBtn.className='rpCategory';gamesBtn.id='rpCategoryGames';gamesBtn.setAttribute('aria-pressed','false');gamesBtn.innerHTML='<span class="rpCategoryIcon">🎮</span><span><b>SPIELEN</b><small>Minispiele · Quiz · Denkspiele</small></span><span class="rpCategoryArrow">→</span>';document.querySelector('.rpCategorySwitch')?.appendChild(gamesBtn);}
+if(!gamesBtn){gamesBtn=document.createElement('button');gamesBtn.type='button';gamesBtn.className='rpCategory';gamesBtn.id='rpCategoryGames';gamesBtn.setAttribute('aria-pressed','false');gamesBtn.innerHTML='<span class="rpCategoryIcon">🎮</span><span><b>SPIELEN</b><small>Minispiele · Quiz · Denkspiele</small></span><span class="rpCategoryArrow">→</span>';document.querySelector('.rpCategorySwitch')?.appendChild(gamesBtn);}gamesBtn.remove();
 let gamesNav=document.getElementById('rpGamesNav');if(!gamesNav){gamesNav=document.createElement('nav');gamesNav.id='rpGamesNav';gamesNav.setAttribute('aria-label','Spiele – Unterbereiche');gamesNav.hidden=true;gamesNav.innerHTML='<button class="active" data-game-tab="home">🎮 Übersicht</button><button data-game-tab="memory">🧠 Memory</button><button data-game-tab="quiz">❓ Quiz</button><button data-game-tab="2048">🔢 2048</button><button data-game-tab="reaction">⚡ Reaktion</button>';learnNav.insertAdjacentElement('afterend',gamesNav);}
 let page=document.getElementById('tab-games');if(!page){page=document.createElement('section');page.className='tabpage';page.id='tab-games';page.hidden=true;main.appendChild(page);}
 page.innerHTML=`<section class="panel"><div class="kicker" style="color:#6652a8">ROYALPULSE ARCADE</div><h2>🎮 Willkommen im Spielebereich</h2><p>Eine kleine Pause mit Denkspielen, Memory und Quiz. Deine Spielstände bleiben auf diesem Gerät gespeichert.</p><div class="rpGameGrid"><div class="rpGameTile"><b>🧠 Memory</b><p>Finde alle passenden Kartenpaare und trainiere dein Gedächtnis.</p><button class="primary" data-open-game="memory">Memory spielen</button></div><div class="rpGameTile"><b>❓ Wissensquiz</b><p>Beantworte kurze Fragen aus verschiedenen Wissensgebieten.</p><button class="primary" data-open-game="quiz">Quiz starten</button></div><div class="rpGameTile"><b>🔢 2048</b><p>Kombiniere gleiche Zahlen und erreiche möglichst hohe Werte.</p><button class="primary" data-open-game="2048">2048 spielen</button></div></div><p class="tip">Spiele sind freiwillig und als kurze Pause gedacht – ohne Ranglisten oder Zeitdruck.</p></section>
@@ -6357,5 +6357,66 @@ body.mode-light .tabnav{background:var(--panel)!important;color:var(--white)!imp
 })();
 </script>
 
+
+<style id="royalpulse-navigation-smooth-fix">
+html{scroll-behavior:smooth}
+#rpLearningNav{scroll-behavior:smooth;scroll-snap-type:x proximity;overscroll-behavior-x:contain}
+#rpLearningNav button{scroll-snap-align:start;transition:background-color .16s ease,border-color .16s ease,box-shadow .16s ease,transform .16s ease!important}
+#tab-learning>.panel{scroll-margin-top:18px}
+@media(prefers-reduced-motion:reduce){
+ html,#rpLearningNav{scroll-behavior:auto!important}
+ #rpLearningNav button{transition:none!important}
+}
+</style>
+<script id="royalpulse-navigation-active-scroll-fix">
+(()=>{'use strict';
+const nav=document.getElementById('rpLearningNav');
+if(!nav||nav.dataset.activeScrollFix)return;
+nav.dataset.activeScrollFix='1';
+nav.addEventListener('click',e=>{
+ const button=e.target.closest('button[data-learn-section]');
+ if(!button)return;
+ requestAnimationFrame(()=>{
+   button.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest',inline:'nearest'});
+ });
+});
+})();
+</script>
+
+
+<style id="royalpulse50-refresh">
+/* RoyalPulse 5.0: focused landing page and RoyalOS hand-off */
+#rpCategoryStudio{display:none!important}
+#rpCategorySwitch .rpCategoryStudio{display:none!important}
+#rpCategorySwitch button#rpCategoryStudio{display:none!important}
+#tab-games{display:none!important}
+button[data-tab="games"],a[data-tab="games"],#rpGamesNav{display:none!important}
+#tab-overview #rpWelcome50{display:grid;place-items:center;min-height:clamp(180px,30vh,300px);padding:26px;text-align:center;border-radius:26px;background:radial-gradient(circle at 18% 12%,#254b50,transparent 45%),linear-gradient(135deg,#07151c,#102a35 60%,#101b2c);border:1px solid rgba(126,232,204,.35);box-shadow:0 16px 42px #0005;margin:18px 0;color:#f4f8fa}
+#rpWelcome50 h1{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.05em;margin:8px 0;color:#f4f8fa}
+#rpWelcome50 p{max-width:560px;color:#b9c9d0;line-height:1.6;margin:0 auto}
+#rpWelcome50 .rpWelcomeCrown{font-size:2.4rem}
+#rpWelcome50 .rpWelcomeTag{font-size:.72rem;letter-spacing:.2em;font-weight:900;color:#7160a8}
+</style>
+<script id="royalpulse50-startup">
+(function(){
+ const KEY='royalpulse50_intro_month';
+ function showWelcome(){
+  const home=document.getElementById('tab-overview');
+  if(!home||document.getElementById('rpWelcome50'))return;
+  const welcome=document.createElement('section');
+  welcome.id='rpWelcome50';
+  welcome.innerHTML='<div><div class="rpWelcomeCrown">♛</div><div class="rpWelcomeTag">ROYALPULSE 5.0</div><h1>Willkommen</h1><p>Dein Bereich für Training, Lernen und persönliche Fortschritte.</p></div>';
+  home.prepend(welcome);
+ }
+ function introEveryTwoMonths(){
+  const now=new Date(), stamp=now.getFullYear()+'-'+Math.floor(now.getMonth()/2);
+  try{const prev=localStorage.getItem(KEY);if(prev!==stamp){localStorage.setItem(KEY,stamp);document.documentElement.classList.add('rp50-show-intro');setTimeout(()=>document.documentElement.classList.remove('rp50-show-intro'),4200);}}catch(e){}
+ }
+ function init(){showWelcome();introEveryTwoMonths();}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
 </body>
 </html>
+<style id="rp50-corrected-visibility">#rpWelcome50{display:none!important}#tab-overview:not([hidden]) #rpWelcome50{display:grid!important}#rpCategoryStudio,#rpCategoryGames,#rpGamesNav,#tab-games,#tab-studio,[data-tab="games"],[data-tab="studio"],[data-rp70-go="games"],#rp70OpenGames,#rp70ArcadeOpen{display:none!important}</style>
